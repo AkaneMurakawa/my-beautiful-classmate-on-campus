@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>忆校园之我的美女同学</title>
+<meta name="description" content="上官明峰校园长篇小说《忆校园之我的美女同学》在线阅读。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+/* ===== 主题变量 ===== */
+:root{
+  --serif:"Noto Serif SC","Songti SC","Source Han Serif SC","SimSun",serif;
+  --sans:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  --kai:"Kaiti SC","STKaiti","KaiTi","楷体","Noto Serif SC","Songti SC",serif;
+  --read-family:var(--serif);
+  --read-size:18px;
+  --read-chars:29;
+  --wrap:1120px;
+}
+html[data-theme="paper"]{
+  --bg:#f8f5ee; --bg-deep:#f0ebdf; --card:#fffdf7;
+  --ink:#221f1b; --ink2:#5e564a; --ink3:#948a7a;
+  --line:#e5dccb; --line-soft:#efe8da;
+  --accent:#a03c2b; --accent2:#bd5a44; --accent-soft:#f3e3dd;
+  --nav-bg:rgba(248,245,238,.82);
+  --cover-a:#33414c; --cover-b:#1a2228;
+  --shadow:0 1px 2px rgba(70,50,25,.05),0 18px 44px -24px rgba(70,50,25,.35);
+}
+html[data-theme="sepia"]{
+  --bg:#efe5d1; --bg-deep:#e7dbc3; --card:#fbf4e4;
+  --ink:#2b2318; --ink2:#5f5241; --ink3:#9a8a72;
+  --line:#ddcfb4; --line-soft:#e8dcc6;
+  --accent:#9a4326; --accent2:#b4603c; --accent-soft:#eeddca;
+  --nav-bg:rgba(239,229,209,.84);
+  --cover-a:#3a352c; --cover-b:#221e19;
+  --shadow:0 1px 2px rgba(80,55,20,.07),0 18px 44px -24px rgba(80,55,20,.4);
+}
+html[data-theme="night"]{
+  --bg:#14161a; --bg-deep:#101216; --card:#1b1e24;
+  --ink:#cec7ba; --ink2:#9a9385; --ink3:#6d675d;
+  --line:#2b2f36; --line-soft:#23262c;
+  --accent:#c4755c; --accent2:#d88b71; --accent-soft:#2a2320;
+  --nav-bg:rgba(20,22,26,.84);
+  --cover-a:#2a3138; --cover-b:#12161a;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 44px -24px rgba(0,0,0,.7);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  transition:background .35s ease,color .35s ease;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(1100px 520px at 12% -8%,rgba(178,140,88,.10),transparent 62%),
+    radial-gradient(900px 460px at 102% 4%,rgba(110,132,156,.09),transparent 60%);
+}
+::selection{background:var(--accent-soft);color:var(--accent)}
+a{color:inherit}
+img{max-width:100%}
+[hidden]{display:none !important}
+button{font:inherit;color:inherit}
+
+/* ===== 顶栏 ===== */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;gap:clamp(10px,2.4vw,28px);
+  height:60px;padding:0 clamp(14px,4vw,38px);
+  background:var(--nav-bg);
+  -webkit-backdrop-filter:blur(14px) saturate(1.2);
+  backdrop-filter:blur(14px) saturate(1.2);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 1 auto;min-width:0}
+.brand-seal{
+  display:grid;place-items:center;flex:none;
+  width:26px;height:26px;border-radius:3px;
+  background:var(--accent);color:#fdf6ea;
+  font-family:var(--serif);font-size:14px;font-weight:600;
+  box-shadow:0 2px 6px -2px rgba(120,45,30,.6);
+}
+.brand-text{
+  font-family:var(--serif);font-size:14.5px;letter-spacing:.06em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink);
+}
+.nav{display:flex;gap:clamp(12px,2vw,24px);margin-left:auto}
+.nav a{
+  font-size:13px;letter-spacing:.1em;color:var(--ink3);text-decoration:none;
+  padding:4px 0;position:relative;transition:color .2s;
+}
+.nav a:hover{color:var(--ink)}
+.nav a.is-on{color:var(--accent)}
+.nav a.is-on::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--accent);
+}
+.tools{display:flex;align-items:center;gap:6px;flex:none}
+.tool{
+  display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;
+  border:1px solid transparent;border-radius:6px;background:transparent;
+  color:var(--ink2);font-size:13px;cursor:pointer;transition:.2s;
+}
+.tool:hover{background:var(--bg-deep);color:var(--accent)}
+.tool:disabled{opacity:.35;cursor:default}
+.fs-val{
+  font-size:11px;color:var(--ink3);min-width:18px;text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.seg{display:flex;gap:2px;padding:2px;border:1px solid var(--line);border-radius:999px;margin-left:4px}
+.seg button{
+  border:0;background:transparent;border-radius:999px;padding:3px 8px;
+  font-size:11px;letter-spacing:.06em;color:var(--ink3);cursor:pointer;transition:.2s;
+}
+.seg button:hover{color:var(--ink)}
+.seg button.is-on{background:var(--accent);color:#fdf6ea}
+.tool-set{font-size:12.5px;letter-spacing:.02em}
+.tool-set.is-on{color:var(--accent);background:var(--bg-deep)}
+
+/* 阅读设置面板 */
+.settings{
+  position:absolute;right:clamp(14px,4vw,38px);top:calc(100% + 7px);z-index:60;
+  width:242px;padding:14px 14px 12px;border-radius:12px;
+  background:var(--card);border:1px solid var(--line);
+  box-shadow:0 20px 44px -24px rgba(50,35,15,.5),0 2px 6px -3px rgba(50,35,15,.15);
+  animation:pop .18s ease both;
+}
+@keyframes pop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.set-row{display:flex;align-items:center;gap:9px;margin-bottom:13px}
+.set-label{flex:none;width:2.8em;font-size:11px;letter-spacing:.1em;color:var(--ink3);white-space:nowrap}
+.set-unit{font-size:10.5px;color:var(--ink3)}
+.stepper{
+  display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;
+  background:var(--bg);overflow:hidden;
+}
+.stepper button{
+  display:grid;place-items:center;width:26px;height:30px;border:0;background:transparent;
+  color:var(--ink2);font-size:14px;line-height:1;cursor:pointer;transition:.18s;
+}
+.stepper button:hover{background:var(--bg-deep);color:var(--accent)}
+.stepper input{
+  width:44px;height:30px;border:0;background:transparent;text-align:center;outline:none;
+  font-family:var(--sans);font-size:13px;color:var(--ink);
+  font-variant-numeric:tabular-nums;
+  -webkit-appearance:textfield;appearance:textfield;
+}
+.stepper input::-webkit-outer-spin-button,
+.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.fonts,.widths{display:flex;flex:1;gap:4px}
+.fonts button,.widths button{
+  flex:1;padding:5px 0;border:1px solid var(--line);border-radius:7px;background:transparent;
+  font-size:11.5px;line-height:1.6;color:var(--ink2);cursor:pointer;transition:.2s;
+}
+.fonts button[data-font="serif"]{font-family:var(--serif)}
+.fonts button[data-font="sans"]{font-family:var(--sans)}
+.fonts button[data-font="kai"]{font-family:var(--kai)}
+.fonts button:hover,.widths button:hover{border-color:var(--accent);color:var(--accent)}
+.fonts button.is-on,.widths button.is-on{background:var(--accent);border-color:var(--accent);color:#fdf6ea}
+.set-reset{
+  width:100%;margin-top:2px;padding:6px;border:0;border-radius:7px;background:var(--bg);
+  font-size:11px;letter-spacing:.1em;color:var(--ink3);cursor:pointer;transition:.2s;
+}
+.set-reset:hover{color:var(--accent)}
+.bar{
+  position:absolute;left:0;bottom:-1px;height:2px;width:0;
+  background:linear-gradient(90deg,var(--accent2),var(--accent));
+  transition:width .12s linear;
+}
+
+/* ===== 通用 ===== */
+main{position:relative;z-index:1}
+.eyebrow{
+  display:flex;align-items:center;gap:10px;
+  font-size:11.5px;letter-spacing:.28em;color:var(--ink3);text-transform:uppercase;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);opacity:.7}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  padding:.82em 1.55em;border-radius:999px;border:1px solid transparent;
+  font-size:13.5px;letter-spacing:.1em;text-decoration:none;cursor:pointer;
+  transition:transform .2s,background .2s,border-color .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fdf6ea;box-shadow:0 12px 26px -14px rgba(140,55,35,.9)}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);color:var(--ink2);background:transparent}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.view-head{max-width:var(--wrap);margin:0 auto;padding:clamp(34px,6vw,64px) clamp(16px,5vw,38px) 0}
+.view-head h1{
+  font-family:var(--serif);font-weight:600;letter-spacing:.05em;
+  font-size:clamp(24px,3.4vw,32px);margin:.7em 0 .3em;
+}
+.view-head .sub{margin:0;color:var(--ink3);font-size:13px;letter-spacing:.08em}
+
+/* ===== 首页 hero ===== */
+.hero{position:relative;overflow:hidden}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(200px,268px) minmax(0,32rem);
+  justify-content:center;
+  gap:clamp(30px,5vw,64px);align-items:center;
+  max-width:var(--wrap);margin:0 auto;
+  padding:clamp(40px,7vw,84px) clamp(16px,5vw,38px) clamp(28px,4vw,48px);
+}
+/* 书封 */
+.book{
+  position:relative;width:100%;aspect-ratio:3/4.15;
+  padding:16px;border-radius:3px 7px 7px 3px;
+  background-color:var(--cover-b);
+  background-image:
+    linear-gradient(90deg,rgba(8,11,15,.70) 0%,rgba(9,13,17,.34) 13%,rgba(9,13,17,.04) 34%,rgba(9,13,17,0) 50%),
+    linear-gradient(180deg,rgba(9,13,17,.18) 0%,rgba(9,13,17,0) 48%,rgba(7,10,13,.55) 100%),
+    url("assets/portrait.jpg");
+  background-size:cover,cover,cover;
+  background-position:center,center,center 12%;
+  background-repeat:no-repeat;
+  color:#e9dfc8;
+  box-shadow:0 30px 60px -32px rgba(40,28,12,.7),0 4px 14px -8px rgba(40,28,12,.4),inset 0 1px 0 rgba(255,255,255,.07);
+  transform:rotate(-.6deg);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;
+}
+.book:hover{transform:rotate(0) translateY(-4px);box-shadow:0 40px 70px -34px rgba(40,28,12,.75),0 8px 20px -10px rgba(40,28,12,.45)}
+.book::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:15px;border-radius:3px 0 0 3px;
+  background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.06) 55%,rgba(0,0,0,.28));
+}
+.book::after{
+  content:"";position:absolute;inset:11px;border:1px solid rgba(206,181,140,.32);border-radius:2px;pointer-events:none;
+}
+.book-inner{
+  position:relative;height:100%;display:flex;flex-direction:column;
+  align-items:flex-start;justify-content:space-between;padding:13px 0 9px 4px;
+}
+.book-kicker{
+  font-size:9px;letter-spacing:.4em;text-indent:.4em;
+  color:rgba(232,216,186,.78);text-shadow:0 1px 2px rgba(0,0,0,.5);
+}
+.book-title{
+  writing-mode:vertical-rl;margin:auto 0;font-family:var(--serif);font-weight:600;
+  font-size:clamp(14px,1.55vw,18px);letter-spacing:.14em;line-height:1.35;
+  color:#f6eddb;text-shadow:0 1px 2px rgba(0,0,0,.65),0 0 16px rgba(0,0,0,.5);white-space:nowrap;
+}
+.seal{
+  align-self:flex-end;
+  width:38px;height:38px;border-radius:2px;
+  background:#a03c2b;color:#fdf3e3;
+  display:grid;grid-template-columns:1fr 1fr;place-items:center;
+  font-family:var(--serif);font-size:11px;line-height:1;letter-spacing:0;
+  box-shadow:inset 0 0 0 1px rgba(255,240,220,.35);
+  transform:rotate(-2deg);opacity:.92;
+}
+.hero-text h1{
+  font-family:var(--serif);font-weight:600;letter-spacing:.03em;
+  font-size:clamp(30px,4.9vw,54px);line-height:1.28;margin:.45em 0 .55em;
+}
+.hero-text .lede{
+  font-family:var(--serif);font-size:clamp(14.5px,1.5vw,16.5px);
+  line-height:1.95;color:var(--ink2);margin:0 0 1.6em;max-width:31em;
+}
+.meta-row{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;
+  font-size:12px;letter-spacing:.1em;color:var(--ink3);margin-bottom:1.9em;
+}
+.meta-row span{display:inline-flex;align-items:center;gap:8px}
+.meta-row span+span::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--line);margin-right:6px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.resume{
+  display:flex;align-items:center;gap:10px;margin-top:22px;
+  font-size:12.5px;color:var(--ink3);letter-spacing:.04em;
+}
+.resume b{color:var(--accent);font-weight:500}
+
+/* 引语 */
+.quote-band{
+  max-width:var(--wrap);margin:0 auto;padding:0 clamp(16px,5vw,38px) clamp(30px,5vw,56px);
+}
+.quote-band blockquote{
+  margin:0;padding:clamp(20px,3.4vw,30px) clamp(20px,4vw,40px);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  font-family:var(--serif);font-size:clamp(15px,1.7vw,18px);line-height:2;
+  color:var(--ink2);text-align:center;letter-spacing:.04em;
+}
+.quote-band blockquote cite{
+  display:block;margin-top:.9em;font-style:normal;font-size:11.5px;
+  letter-spacing:.24em;color:var(--ink3);
+}
+
+/* 首页目录预览 */
+.section{max-width:var(--wrap);margin:0 auto;padding:clamp(20px,4vw,40px) clamp(16px,5vw,38px) clamp(40px,6vw,72px)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-head h2{
+  font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);font-weight:600;
+  letter-spacing:.1em;margin:0;
+}
+.more{font-size:12.5px;letter-spacing:.1em;color:var(--ink3);text-decoration:none}
+.more:hover{color:var(--accent)}
+
+/* ===== 目录 ===== */
+.toc-body{max-width:var(--wrap);margin:0 auto;padding:26px clamp(16px,5vw,38px) clamp(50px,8vw,90px)}
+.toc-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
+.search{
+  display:flex;align-items:center;gap:8px;flex:1 1 240px;max-width:340px;
+  padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);
+  transition:border-color .2s;
+}
+.search:focus-within{border-color:var(--accent)}
+.search input{
+  flex:1;min-width:0;border:0;background:transparent;outline:none;
+  font-family:var(--sans);font-size:13px;color:var(--ink);
+}
+.search input::placeholder{color:var(--ink3)}
+.search svg{flex:none;opacity:.45}
+.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px)}
+.toc-item{
+  display:flex;align-items:baseline;gap:14px;
+  padding:12px 2px;border-bottom:1px solid var(--line-soft);
+  text-decoration:none;color:var(--ink);transition:color .2s,border-color .2s;
+}
+.toc-item:hover{color:var(--accent);border-color:var(--accent)}
+.toc-no{
+  flex:none;min-width:3.2em;font-family:var(--serif);font-size:11.5px;
+  letter-spacing:.08em;color:var(--ink3);font-variant-numeric:tabular-nums;
+}
+.toc-name{
+  font-family:var(--serif);font-size:15.5px;letter-spacing:.03em;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.toc-chars{margin-left:auto;flex:none;font-size:10.5px;color:var(--ink3);letter-spacing:.04em;opacity:.75}
+.toc-item.is-now .toc-name{color:var(--accent)}
+.toc-item.is-now .toc-no{color:var(--accent)}
+.toc-item.is-read .toc-no::after{content:"·";margin-left:4px;color:var(--accent)}
+.toc-empty{padding:40px 0;color:var(--ink3);font-size:13px}
+
+/* ===== 阅读 ===== */
+.reader{
+  /* 栏宽 = 每行字数 × 字号，配合"宽度"设置；默认 29 字，与初版 36rem 视觉一致 */
+  width:100%;
+  max-width:calc(var(--read-chars) * var(--read-size) + 2 * clamp(20px,5vw,30px));
+  margin:0 auto;
+  padding:clamp(26px,5vw,58px) clamp(20px,5vw,30px) clamp(60px,9vw,110px);
+}
+.chapter-head{text-align:center;margin:0 auto clamp(26px,4vw,44px)}
+.ch-no{
+  font-family:var(--serif);font-size:11.5px;letter-spacing:.34em;
+  color:var(--accent);opacity:.9;
+}
+.ch-title{
+  font-family:var(--serif);font-weight:600;letter-spacing:.08em;
+  font-size:clamp(23px,3.6vw,32px);line-height:1.4;margin:.6em 0 1em;
+}
+.ch-rule{position:relative;height:1px;width:56px;margin:0 auto;background:var(--line)}
+.ch-rule::after{
+  content:"";position:absolute;left:50%;top:-2.5px;width:5px;height:5px;
+  transform:translateX(-50%) rotate(45deg);background:var(--accent);opacity:.8;
+}
+.prose{
+  font-family:var(--read-family);font-size:var(--read-size);line-height:2.05;
+  letter-spacing:.012em;text-align:justify;color:var(--ink);
+  word-break:break-word;
+}
+.prose p{margin:0 0 .9em;text-indent:2em}
+.prose p.lead{text-indent:0}
+.prose p.lead::first-letter{
+  float:left;font-size:2.5em;line-height:1.05;font-weight:600;
+  color:var(--accent);margin:.06em .14em 0 0;
+}
+.prose h3{
+  font-family:var(--serif);font-size:1em;font-weight:600;letter-spacing:.4em;
+  color:var(--accent);text-align:center;margin:2.4em 0 1.5em;text-indent:0;
+}
+.reader-foot{
+  margin-top:clamp(40px,6vw,64px);padding-top:26px;border-top:1px solid var(--line);
+}
+.reader-nav{display:flex;gap:10px;align-items:stretch}
+.rnav{
+  flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:3px;
+  padding:13px 16px;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;background:var(--card);transition:.22s;
+}
+.rnav:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.rnav-k{font-size:10.5px;letter-spacing:.16em;color:var(--ink3)}
+.rnav-t{
+  font-family:var(--serif);font-size:13.5px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.rnav.next{text-align:right;align-items:flex-end}
+.rnav.toc{flex:0 0 auto;align-items:center;justify-content:center;padding-left:20px;padding-right:20px}
+.rnav.is-off{opacity:.4;pointer-events:none}
+.reader-hint{
+  margin-top:22px;text-align:center;font-size:11px;letter-spacing:.14em;color:var(--ink3);opacity:.75;
+}
+
+/* ===== 关于 ===== */
+.about-body{max-width:44rem;margin:0 auto;padding:26px clamp(16px,5vw,38px) clamp(60px,9vw,100px)}
+.about-body h2{
+  font-family:var(--serif);font-size:16px;letter-spacing:.16em;font-weight:600;
+  margin:2.4em 0 .9em;padding-bottom:.5em;border-bottom:1px solid var(--line-soft);
+}
+.about-body h2:first-child{margin-top:0}
+.about-body p{
+  font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink2);margin:0 0 1em;
+}
+.about-body a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.about-body .pull{
+  margin:1.6em 0;padding:16px 0 16px 20px;border-left:2px solid var(--accent);
+  color:var(--ink);font-size:16px;letter-spacing:.03em;
+}
+.about-body .sign{
+  margin-top:1.8em;text-align:right;letter-spacing:.12em;color:var(--ink3);
+}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:1.4em 0}
+.fact{background:var(--card);padding:14px 16px}
+.fact dt{font-size:10.5px;letter-spacing:.16em;color:var(--ink3);margin-bottom:5px}
+.fact dd{margin:0;font-family:var(--serif);font-size:14px}
+
+/* ===== 页脚 ===== */
+.foot{
+  position:relative;z-index:1;border-top:1px solid var(--line);
+  padding:28px clamp(16px,5vw,38px) 34px;text-align:center;
+  font-size:11.5px;letter-spacing:.14em;color:var(--ink3);
+}
+.foot .dot{margin:0 .6em;opacity:.5}
+
+/* 入场 */
+.view{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:860px){
+  .toc-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:34px;justify-items:center;text-align:center}
+  .hero-text .lede{margin-left:auto;margin-right:auto}
+  .eyebrow{justify-content:center}
+  .meta-row,.actions,.resume{justify-content:center}
+  .book{max-width:220px}
+}
+@media (max-width:620px){
+  .topbar{height:54px;gap:8px}
+  .brand-text{display:none}
+  .settings{width:228px;right:12px}
+  .nav{gap:14px;margin-left:auto}
+  .nav a[data-nav="home"]{display:none}
+  .seg{margin-left:2px}
+  .seg button{padding:3px 7px}
+  .hero-text .lede{text-align:left;max-width:26em}
+  .nav a{font-size:12px}
+  .hero-text h1{font-size:30px}
+  .prose{font-size:calc(var(--read-size) * .96)}
+  .prose p{text-indent:2em}
+  .rnav-t{max-width:38vw}
+  .reader-hint{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="返回首页">
+    <span class="brand-seal">忆</span>
+    <span class="brand-text">忆校园之我的美女同学</span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#/" data-nav="home">首页</a>
+    <a href="#/toc" data-nav="toc">目录</a>
+    <a href="#/about" data-nav="about">关于</a>
+  </nav>
+  <div class="tools">
+    <button class="tool tool-set" id="setBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="阅读设置">Aa</button>
+    <div class="seg" role="group" aria-label="阅读主题">
+      <button type="button" data-theme-btn="paper">纸</button>
+      <button type="button" data-theme-btn="sepia">暖</button>
+      <button type="button" data-theme-btn="night">夜</button>
+    </div>
+  </div>
+  <div class="settings" id="settings" hidden>
+    <div class="set-row">
+      <span class="set-label">字号</span>
+      <div class="stepper">
+        <button type="button" id="fsDown" aria-label="减小字号">−</button>
+        <input id="fsInput" type="number" inputmode="numeric" min="14" max="36" step="1" value="18" aria-label="正文字号，单位像素">
+        <button type="button" id="fsUp" aria-label="增大字号">+</button>
+      </div>
+      <span class="set-unit">px</span>
+    </div>
+    <div class="set-row">
+      <span class="set-label">字体</span>
+      <div class="fonts">
+        <button type="button" data-font="serif">宋体</button>
+        <button type="button" data-font="sans">黑体</button>
+        <button type="button" data-font="kai">楷体</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <span class="set-label">宽度</span>
+      <div class="widths">
+        <button type="button" data-width="29" title="窄栏，约 29 字/行">窄</button>
+        <button type="button" data-width="38" title="中等，约 38 字/行">中</button>
+        <button type="button" data-width="47" title="宽栏，约 47 字/行">宽</button>
+      </div>
+    </div>
+    <button class="set-reset" id="setReset" type="button">恢复默认设置</button>
+  </div>
+  <div class="bar" id="readBar"></div>
+</header>
+
+<main>
+  <!-- ===== 视图：首页 ===== -->
+  <section class="view" id="view-home">
+    <div class="hero">
+      <div class="hero-grid">
+        <div class="book" aria-hidden="true">
+          <div class="book-inner">
+            <span class="book-kicker">校园小说</span>
+            <h2 class="book-title">忆校园之我的美女同学</h2>
+            <span class="seal"><span>上</span><span>官</span><span>明</span><span>峰</span></span>
+          </div>
+        </div>
+        <div class="hero-text">
+          <div class="eyebrow">校园长篇 · 2014</div>
+          <h1>忆校园之<br>我的美女同学</h1>
+          <p class="lede">
+            2007 年，我没考上区里的实验中学，去了镇上的「名稀中学」。开学前一天，我在宿舍楼下第一次见到林月——她说，学长，你擦一下汗吧。
+          </p>
+          <div class="meta-row" id="heroMeta"></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#/read/1" id="startBtn">开始阅读</a>
+            <a class="btn btn-ghost" href="#/toc">章节目录</a>
+          </div>
+          <div class="resume" id="resume" hidden></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="quote-band">
+      <blockquote>
+        如果可以选择平静，我也不愿活在黑暗中。一起来回忆校园生活。
+        <cite>上官明峰 · 自序</cite>
+      </blockquote>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <h2>章节</h2>
+        <a class="more" href="#/toc" id="allCount">查看全部</a>
+      </div>
+      <div class="toc-grid" id="homeToc"></div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：目录 ===== -->
+  <section class="view" id="view-toc" hidden>
+    <div class="view-head">
+      <div class="eyebrow">CONTENTS</div>
+      <h1>章节目录</h1>
+      <p class="sub" id="tocSub"></p>
+    </div>
+    <div class="toc-body">
+      <div class="toc-tools">
+        <label class="search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="tocSearch" type="search" placeholder="搜索章节名" autocomplete="off">
+        </label>
+      </div>
+      <div class="toc-grid" id="tocList"></div>
+      <p class="toc-empty" id="tocEmpty" hidden>没有找到相关章节。</p>
+    </div>
+  </section>
+
+  <!-- ===== 视图：阅读 ===== -->
+  <section class="view" id="view-read" hidden>
+    <article class="reader">
+      <div class="chapter-head">
+        <div class="ch-no" id="chNo"></div>
+        <h1 class="ch-title" id="chTitle"></h1>
+        <div class="ch-rule"></div>
+      </div>
+      <div class="prose" id="prose"></div>
+      <div class="reader-foot">
+        <nav class="reader-nav" id="readerNav"></nav>
+        <p class="reader-hint">← → 翻章　·　Esc 回目录</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== 视图：关于 ===== -->
+  <section class="view" id="view-about" hidden>
+    <div class="view-head">
+      <div class="eyebrow">ABOUT</div>
+      <h1>关于这本书</h1>
+    </div>
+    <div class="about-body">
+      <dl class="facts" id="facts"></dl>
+      <h2>缘起</h2>
+      <p>《忆校园之我的美女同学》写的是一个 2007 年入学的小镇少年的初中三年：宿舍挤二十个人、饭票和菜钱分开交、军训、晚自修、被人堵在楼道里，也替人扛过事。作者写这些，是想把那些人再找回来一次。</p>
+      <p>书里的名字大多是真的，事情也大半是真的；至于那些吹过的牛、没敢说出口的话，算是作者替当年的自己补上的。</p>
+      <p class="pull">「如果可以选择平静，我也不愿活在黑暗中。一起来回忆校园生活。」</p>
+      <h2>后来</h2>
+      <p>2014 年 7 月 1 日，小说发布在 17K，作者 ID 为「上官明峰」，一直写到第三十一章「风平浪静的日子」停笔。</p>
+      <p>后来作品被平台屏蔽，申诉无果，作者把全文存进了自己的仓库，一放就是十来年。这次重新整理成网页，只是希望它还能被安安静静地读完。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>忆校园之我的美女同学</span><span class="dot">·</span><span>上官明峰</span><span class="dot">·</span><span>2014</span>
+</footer>
+
+<script>
+/* ===== 数据 ===== */
+const BOOK = {"title":"忆校园之我的美女同学","author":"上官明峰","year":2014,"chapters":[{"no":"序","title":"前言","text":["我开着奥迪行驶在中山区，看着这些年离开之后变化了多少。从大学开始，已经有两年没有回来了。当初初中和高中的同学也不知道在哪里了，心里满是失落感与思念，那份回忆里缺少的是你们啊。","我看着眼前空荡荡的一片，竟然忍不住哭了起来，兄弟们，这么多年，你们过的怎么样？还好吗？你们现在又在哪里？","想起那时，冲哥带着我冲出人群，硬狠狠地帮我扛了我一刀，浑身留着血却还是坚持保护着我，想起来心里就是一阵感动。后来他就被人追杀，我帮他逃出了省，却不知道他后来怎么样了。不知道有多久没有再见到他，或许五年了吧。","我路过一片工地，看着他们，我想起了当年的自己，如果我也一直混下去，会不会也像他们那样一事无成。我隐约看见了冲哥，他成了工人，戴着工人的安全帽，浑身全是灰尘。我从车窗往外看到了他，他正抽着烟和一群工人坐在工地上，和一帮人打斗地主。这家伙真的变了，此时的他没有了当初的年少轻狂，反而是岁月带给他的沧桑和无奈，如今有了老婆和孩子，再也不像从前一样打打杀杀，动不动就说砍死你，反而是为了家庭而生计。我也感慨，是啊，当初我们曾说的年少梦想都不在了，想当初还想开酒吧，网吧，一度的想成为黑社会老大，可是后来的一些事情反而让我们觉得累了。这种打架的日子过的是多么艰辛，我问过自己，这真的是我想要的嘛？","我开着车过去，问他过的好吗，他拍打去身上的灰尘，我下去紧紧抱住他，兄弟情永远都不变，无论他现在是否有钱，我们依旧是兄弟。如今时间不再青春，我们也不再年少，不再说那些年轻热血的话，也不再说着那些冲动和难以实现的梦想，当再次相遇，只是一句，兄弟最近好吗？走吧，我介绍另一份好工作给你，不要再这受苦了。兄弟，这些年委屈你了。再多话永远只是简短的一句，我们是永远的好兄弟。在失恋时陪伴着永远是兄弟，在危险面前陪伴的也永远的兄弟。兄弟，我们是一辈子的兄弟。","「前言」","毕业后你不是我的，钟声都响了，教室已经空了，偷睡的书桌，看过的小说，他们都睡着了。","毕业后你不是我的，也该想想以后了，我们的世界，开始不完整，再渐渐陌生，心隐隐痛。","有时会突然想起和你一起说话的日子，想起我们传纸条的时候，想起我们一起翘课玩耍的日子，我们一起吃饭，一起回家。还有情人节的夜晚……这些我永远都会记得。","不知道你是否还喜欢着我？","我却依然喜欢着你。","每一次我都害怕在街上遇见你，只因怕触动内心的的回忆，怕看见你和别人在一起。紧抱着的希望，在你不再联系时转刻间成为绝望。","我们曾经喜欢的人如今在哪里？","你说，我们不可能了。我们分手吧。","我说，嗯，祝你幸福。","如果可以选择忘记，我不愿痛苦的活着。如果可以选择开始，我不愿颓废的结束。我忘不了你，所以选择沉浸在游戏中。我用这种颓废的人生证明着我多喜欢你，只希望你能看到没有你我少了快乐。","「自序」","我依然是那个玩游戏的我。"],"chars":1140},{"no":"01","title":"偶然","text":["“如果说上天要我来到这个世界上是为了拯救美女，那么我愿意为了她牺牲一切，只为了今世的情结。”我走在学校的路上，听到了一个胖子贱贱贱地说道，一副人畜无害的样子。","看他也是那种很蠢的样子，长的又肥又矮，还真以为自己是美女救世主啊。我当时要是有块砖头，真他妈地想砸过去。","他还独自感慨，这世界上像我这么有风度和浪漫的人，估计已经绝种了啊。我呵呵一笑，这个世界上的胖子竟然自恋到如此地步，自恋的人在全球已经上升到875％，全球连起来可绕地球2圈。这个绝种好啊，这样就不会危害社会了。","2007年小考结束了，我没有考上区里的实验中学，而是来到了镇里的“名稀中学”，听说挺乱的，还捅死过人，那时候的我什么也不懂，胆小怕事。如今听同学说起心里还是害怕的很，不过我想只要我安分点就可以了，我不惹别人他还能打我不成，怎么看我这脸还算可以，看起来一点也不刁的样子，抱着这样的心思我松了口气。其实我的成绩在小学也算可以，只是那时候讨厌学习，经常和同学去河里玩，所以不是很优秀的那种，不过对于实验中学我也没有什么兴趣，毕竟那里学费贵，而且离我家又远，又没有熟人，更重要的是叶琳姐在这里。她是我姐的朋友，比我大一届。以后我就可以天天找她玩了。想想还是这里好。","开学前一天我就来报名了，因为家有点远，所以我选择了在学校住。中午我来到学校，把东西铺好，然后我爸就给了我100块，然后说了几句话就开摩托车走了。其实100块一个是买菜的伙食费，另一个是饭票。那学校不像现在可以刷卡，要买饭票，而菜的话要给现金，想想挺麻烦，而且菜又不怎么样，基本上没油没盐，都是被学校赚了，学校真是贱的。","我爸走了之后，我就去买饭票了，那里已经挤满了人，都是初一的小屁孩们。每个人脸上都是一副笑脸，满怀期待和新鲜感。有几个装逼的，就一只脚弯曲，另一只脚伸直，然后头斜着在那站着，一副很吊的样子。那时候很流行留斜刘海，那几个男的就用嘴吹头发，摆着自认为很帅的post。","我站在那里慢慢等着，初二初三的学姐学长经过时，都是一副震惊的样子，感慨初一的真是没见过世面，至于排的那么长吗？又有不少男的在搜索着有没有猎物，脸上表现的全是裸的色相，真不想说他们，太给我们男生丢脸了。我后面的女生就在那里讨论起来，说着女生爱说的话题，讨论着初中的新生活，聊着一起玩的事。后来她们又聊起了男生，这时候作为男生正义的化身，我必须承担起保卫男生尊严和人格的伟大任务，我仔细地听着她们说什么。","一个声音想起，说：“你看那个男生长的好难看啊。”","另一个女生就说：“是啊。你看那个更是，简直太猥琐了。”","我无语了，长的丑也不是他们的错啊，他们其实也是挺伟大的，最起码给生活增添了笑柄不是吗，那些丑女就要交给他们了，所以说他们活的也不容易啊。","一个女生就说：“男的长得丑的我真的没胃口，长得帅的又不靠谱，这世界是怎么了？”","另一个女生说：“嘿嘿，那你可以找个女生啊。”","那个女生就说：“要找你自己去找。男生真是花心。”","她们说到这个，我实在有些受不了，不要因为一些男的而把所有男生归位一类好嘛。我瞪了她们一眼，她们心虚地在那傻笑，互相怪对方。","“看，你刚才说的被人家听到了。”","另一个女生就说，他还蛮帅的吗。","我听到这句话还是很高兴了，就静静排队等待。等了很久才买到饭票，真是麻烦。买了饭票，我就先回宿舍休息一下了，站的那么久实在有些累了。","我走进宿舍，没有一个人是认识，也是因为人还没有来齐，所以没有认识的，听说有个小学同学跟我同班，他应该会跟我一个宿舍。","这时，有人叫我一声，“明峰，那么早来啊。”","我说是啊，早点来熟悉环境。他傻笑了一下，而且是很贱的那种，我真有种不想认识他的感觉。","这人叫胡一伟，外号猥琐。从小就跟我一起，挺贱的，而且真特么抠门。","因为学校比较贫穷，所以一个宿舍虽然不大，但是要住二十个人，分上下两层，一共十张床位，自然得两个人一起睡。所以我只好和他共一张床，说实话，我有洁癖，真的不想和他一起，可是没有办法，我也不去想了。我们选了一个靠在最里面门右边的上铺，风气还不错，宿舍虽然看起来很脏，但是起码不会有浓浓的脚臭味。这时他也把东西丢上床来，然后就很贱的爬上来。看着他那么贱，我就是想打他，怎么着呢，来咬我啊。我白了他一眼然后坐在床上休息，思考初中到底会怎么样。","猥琐把他的包挂了起来，然后说：“这初中比我们小学大多了，而且又有食堂，教室也蛮大的，真不错。明峰，你去过教室没有？听说我们班有47人，那么多啊。”","我听了就烦，说：“不知道，等下我就去找教室，这个学校教室也就两栋，一栋是重点班，一栋是普通班，学校一个年级才十个班，我们在重点班702班应该很容易找到的。”","他很贱的笑了一下，说有没有靓妹啊？我没有回答，觉得这初中三年还是低调着好，别找了个有男朋友的，结果被人打。","想着，我走出了宿舍，打算熟悉一下环境。其实是为了去看美女，满足一下眼睛的需求。要是这个学校没有美女，实在是天亡我也，这样我还不如自杀得了。我们宿舍在201，旁边202是三班的。可以说是蛮低的，一共有五楼，有男女两栋，又因为女生比较多，所以我们男生宿舍那栋一楼是留给女生的，当初我还暗想着有空得去女生宿舍看看，反正那么近，得去扣几个妹子来。","一下到宿舍一楼，就看见初一的好多女生陆续进了宿舍，其中有几个还蛮漂亮的，但是太高傲了，像公主那样，估计也不是我这种屌丝可以追的。这时我就看到了一辆小车开了进来，也不知道那叫什么，总之能在我们镇里开小车的也没有几个，当时我就暗骂一声，你他妈的很有钱啊，炫耀什么，等哥有钱了开辆法拉利给你看看。","这时车上下来了一个女生，身材面条，细嫩雪白的皮肤，一张小巧的脸，眼角的边幅呈现一种独特的魅力，宛若牡丹花绽放般的芬芳，如月的微笑让我心动不已。第一眼就把我迷住了，我想这难道就是一见钟情。我痴痴地望着她走过来。不过差不多她到了的时候，我赶紧收住了色相，就假装是学长，真是太贱了，不过要的就是这么贱，我一直都相信机会是自己争取的，永远不是留给等待的人的，难道还想用自己的魅力去征服她，真是可笑。这种事情都是先下手为强，你去晚了人家只能抱歉地和你说，对不起，我已经有男朋友。","我走过去说：“同学，有什么可以帮你的吗？你在哪个宿舍？我帮你把东西搬进去吧。”","可能她爸还真以为我是来接待的，所以她还没回答，她爸直接说了声谢谢，就在旁边的102。我暗想，这不就是在我宿舍下面一层，我艹，以后有机会了。不过也只是想想。我帮她把东西搬了进去，还铺好了床，她的床真的很香，我看着她说没有什么事，我就先走了。","她笑的很可爱，说：“等一下，学长你擦一下汗吧。对了，我叫林月，今天谢谢你了。”","我接过她给的纸，擦了一下，真香。我说：“这没什么，都是同学吗，互相帮助是应该的。我叫邱明峰，很高兴认识你。”对于美女，我从来不掩饰自己的真名。我说：“那没什么我先走了，林月同学，还有叔叔，再见。”","我离开了她的宿舍，感觉像是吃了仙丹一样高兴，看来这学校还是有靓妹的。我心里高兴的不得了，然后又继续熟悉新环境的，说白了也是为了去找靓妹。","在宿舍楼下到去前面有个一排水龙头，那是给学生宿舍没水时装的，说起来这学校环境真是差啊。在宿舍门前就是两个大篮球场合并起来，然后前面有个舞台，估计就是集中时用的，因为除此之外，我再也找不到什么空地了。重点班教室离宿舍很近，旁边有个小卖部，我去买了瓶水就去找教室了。教室这时已经很多人了，都在那里聊天，我一个人也无聊，就趴在桌子上睡觉了。想想以后就得住校了，初中生活开始了，不知不觉我就睡着了。"],"chars":3042},{"no":"02","title":"再次相遇","text":["我在教室睡地迷迷糊糊，这时感觉教室安静了一些，估计是因为班主任来了，我也慢慢坐了起来，揉了一下眼镜。我看了一下旁边，没想到竟然是猥琐和我同桌，想想还是他好一点，起码我们两个认识。","这时候这家伙已经和前后桌的女生聊的热火朝天了，妈蛋，趁着我睡觉，自己一个人在这扣妹，你行啊你。猥琐也发现我睡醒了，说睡的舒服没。我白了他一眼说这桌子那么硬，你说舒服没。因为旁边有女生，我不敢爆粗口，这会影响形象。","突然，旁边的女生都笑了，猥琐后面一个肥点的女生指着我的脸说，“都流口水了，快擦擦吧。”","我尴尬地接过了纸，擦了一下。这时我才发现我后面的竟然是林月，当时可我把高兴了。显然她也是刚发现是我，因为刚才我一直趴着睡觉，她也没有发现是我。","我微笑的看了她一下说没想到我们竟然是同班啊。","她嘟了一下嘴说：“哼哼，是没想到，你竟然骗我你是学长，竟然也是新生，真是可恶。”","我说：“这怎么能怪我呢，我可没有承认我是学长，是你爸自己认为的，怪我干嘛。我也只是熟悉一下环境，遇到一些事情就会主动帮忙。”","她坏笑着说：“是吗？该不会是想进女生宿舍偷看吧。”这种事打死我也不会承认，我说随便你怎么想，既然你那么认为，我也不好说什么，早知道不帮你了。我还故意装出一副生气的样子。","她可能以为我真生气了，赶紧笑着说：“开玩笑呢，这都没听出来啊。那我明天请你吃饭，算是感谢你好不好？”我点了点说，那好吧。","旁边的猥琐这时就赶紧打断我们，这家伙真他妈的贱，没看见老子正高兴嘛，你妈的还不滚。","他呆滞地说：“怎么，明峰，你们两个认识？”旁边的那个女胖子也问你们认识啊，看起来很熟的样子。我们对望了一眼，我说算是蛮熟的吧，她也点了点头，说嗯，是啊。","旁边的女胖子这时就不乐意了，郁闷地说：“唉，原来你们认识啊，我本以为我还有希望呢，看来帅哥都让人抢了。”我说我们只是普通朋友而已，没有什么。同学，这个学校帅哥多的是，比如我旁边的这位胡一伟同学，有没有亮到你的眼。","这时猥琐忙着点了点，摆出一个自认为很帅的post，说：“我以为我隐藏的很好了，看来还是被你发现了。不过明峰你可以崇拜我，但千万不要爱上我哦。我可不是基佬。”我当时就骂他，你他妈才是基佬，我才没有你那么恶心。","旁边的女胖子也劝我说：“别生气了，帅哥，你旁边的那个除了贱点，还真不帅。对了，你叫明峰是吗？我叫秦楚楚，叫我楚楚就可以了。”","猥琐这时就不高兴了，说楚楚，你怎么这样的，好歹我们也是认识，他这一来，你就不理我了。我白了他一眼，说不用管他。林月也说对，不用管他。","这时我才仔细看看她，留着平刘海，散发着一股淡淡的清香，她的脸很白，嘴也很小巧，然后人忍不住想亲一下。她眼睛很迷人，我和对视了一眼，赶紧收了回来。她真的很漂亮，宛如空中皎洁的明月，又如盛开的樱花，可是可触不可摸。","楚楚用手在我眼前晃了晃，问：“明峰，你想什么呢，是不是在想我们月月啊。”","我啊了一下，赶紧解释说：“没有，我只是想初一第一个星期要军训吧，真不知道会怎么样，有点期待。”我偷偷的看了一下林月，发现她的脸微微红了一下。","猥琐说管他怎么样呢，顶多就是晒黑点，又没有什么。我说，我可不想晒黑，不然我回到家估计我妈也认不出我来了。林月也应声说是啊，我也不想晒黑，晒黑多难看啊。楚楚说我们女生最怕黑了，看来明天要涂多点防晒霜了。","猥琐就很贱地说：“明峰，女生怕晒黑没什么，你一个大男生还怕什么，你又不是女的。黑才显得健康，你看我多健康啊。”","我说：“你才是女的，你以为我是你啊，你看那非洲人那么黑看起来多难看，不想说你。而且白才干净好没。其实说真的什么黑的显得健康，我可是不觉得是这样，白点还好看点，要健康我还是自己去锻炼好点。”我转移了话题，转过头问林月，林月，看你家是开小车来的，你家那么有钱，而且你成绩又那么好，怎么还来这种学校啊。","猥琐也说：“是啊，你怎么会来这种学校啊。猥琐又说楚楚，看你家也像是有钱的，那你又来这个学校。吃饱撑着没事做啊。”老实说，猥琐真不会说话，哪有这样说女生的。其实楚楚也算是蛮可爱的，就是有点胖，长得也算可以，大大咧咧，很开放，不过不是我喜欢的类型，我隐约感觉猥琐喜欢上她了，这家伙也算是蛮有眼光的，不过人家楚楚不给他脸面。","楚楚白了他一眼，说：“我爸妈这是让我来这里受点苦，不然以后做什么事随随便便就放弃。我知道他们也是为了我好。我家就在中山区的现代家人一栋702，正好是我们班702，呵呵。有空来我家玩啊，恰巧月月就在我家旁边，我们可是从小一起长大的，你们可不要欺负她啊。”我和猥琐点了点了，说肯定不会。","我说：“对了，林月，你为什么会来这里啊？”林月当时表情有点不好意思，但还是告诉了我们，她说其实她爸有个朋友卖电脑的，他的儿子叫陈晓，很喜欢我，老缠着我，可是我根本就不喜欢，现在看着他就烦，而且他还很色，经常想和我做那种xx事情，我告诉了我爸，可他没有说什么，告诉我小孩子那不是这样。后来他有一次想亲我没成功，结果被我爸骂了一顿，从那以后，我就很害怕，就告诉我爸我不要和他在一个学校，所以就来这里了。同时也是为了锻炼一下自己。说起来，我来这里的原因怪那个的。","我安慰她说，这没有什么，又不是你的错。她也不再说什么，感觉我们关系近了一步。","同时她的话也深深提醒，刺痛了我，我们差距实在了太大了，她各方面都很好，而我只是一个普通家庭的孩子。一直以来我都想做好，可是我所得到的只有成绩好而已，很多事情在别人看起来都是错的，比起那些有钱人，我什么也不是，什么也不会，他们可以轻易得到别人想得到的东西，可以请别人来教他们很多自己想学的。他们可以穿着很优雅，很有气质。很多大人和老师都说读书是唯一的出路，我们比不上那些有钱家庭，所以只有努力读书，以后才会过得更好，那些有钱人没有经历过困难，远远没有我们坚强。你只有好好学习，以后才会有好的工作，下一代才不会像你爸那样，这样才有出息。可是我知道，根本就不是这样，我们是用青春才换来好的工作，而那时虽然我们有好的生活，可是修养和品味根本比不上别人，青春的回忆没有留下什么值得留恋的，就只有学习，那真是一种遗憾。我心里开始抱怨命运如此不公，竟然让我有如此强烈的想要得到荣耀，为何让我出生在一个普通家庭。想到这，我的心不免有些难过。我告诉自己，我要改变，我要学很多东西，而不只是学习好而已，我要做我喜欢的事，学我想学的，玩我所玩的。我告诉自己我要变得更强，我一定要追到她。","之后，班主任来教室了，简单介绍了一下，叫我们去搬了新书，然后发完后就开始同学之间的自我介绍。班主任是个男的，初中时在我眼里觉得他是蛮高的，他的嘴边有条白色的长胡子，啤酒肚，头发也是那种中分的发型，看起来真不怎么样。","他说：“同学们，以后我就是你们班主任了，我叫黄小刚，教你们数学的，有什么事就打我电话18378446722。现在同学们自我介绍一下，介绍好的就选做班干了。”接下来就是同学自我介绍，到我时，我就看着林月，我上去刚开始还笑了一下，明显觉得我干嘛一直看着她，我做了一个简短而又不失场合的介绍，惹得下面一片掌声和欢笑，我很享受这种感觉。后来林月上去时，下面男生一片尖叫，有些还大声说美女，有没有男朋友？她害羞的摇了摇头，又有人问美女留qq。班主任这才说吵什么，开始可能觉得学生闹一下没关系，这时候明显是觉得他们闹得过头了。林月的介绍也很好，而且声音也好听，所以她也赢得了比我更多的掌声。","后面我和林月当了副班长和班长。班主任这时告诉我们，明天开始要军训了，希望大家做好准备。"],"chars":3032},{"no":"03","title":"硬是要装逼","text":["下课后，我们就回宿舍休息了，保安一直在那吹哨，可是压根没有人管他。大家兴高采烈的，像是捡到宝那样。","一回到宿舍，就有一个比较外向的人唱起情歌来，我们叫他——情歌王。虽然我们不认识，但是他那副好像情圣的样子，好像被人伤的很深，全宿舍的人都哈哈大笑起来了。","一开始宿舍里的人没有自我介绍，而是说着一些笑话，彼此之间增进一下友谊。后来我们说起了校园的鬼故事，情歌王就发出一些可怕的声音吓我们，可是大家都表现着一副没有什么的表情。猥琐这家伙就装纯了，讲的自己很怕的样子，像个女生那样，真是贱，还叫情歌王别讲了。越是这样，情歌王就是要讲，宿舍里的人听的都很兴奋。后来他们就聊起了女生，情歌王还讲了很多黄色故事，整体突出一个色字，我们宿舍的人甘拜下风，他牛。","可是我却无心听他说的，心里却是想着今天下午遇到的那个女生────林月。整栋宿舍开始沸沸扬扬的讲话，后来一阵闹腾之后，也静下来了，我也不知何时睡着了。","第二天，保安很早就吹哨了，大家很快就起来了，在宿舍前面的篮球场集合了。学校一个年级也就十个班，三个重点班，七个普通班。一个班五十左右，一个年级就五百人，总共就一千五左右。这个篮球场还是容得下的。校长简单说了几句，无非就是欢迎新生之类的，还说接下来就是一个星期的军训了，希望大家能坚持住，也有很多同学是中山区的，没吃过苦，可以锻炼一下自己。有什么问题可以报告给老师或者领导。接下来就是欢迎我们武警大队的各位教官们。","看着教官们那气魄，真把我镇住了，真是厉害。整齐的步伐一看就是有当兵的范。我暗想着跟人家学两招也好啊，到时候被人打时也有还手的机会，要不然学几招逃跑的也行啊。想到这里，我就决定要跟教官聊聊。","我们的教官姓张，没有告诉我们他的名字，他高大强壮，皮肤有些黑，一身正气的样子，看起来有种特种兵的感觉。一开始我们教官就大声喝道：“初一的小屁孩们，你们给我听好了，从今以后，我就是你们的教官了。我不管你是什么千金大少爷还是千金大小姐，对于我的命令，只有服从。所有人都给我严肃点，立正的时候谁要是动了，可别怪教官我没提醒你会怎么样。”说着，他一拳打在旁边的树上，那树顿时摇晃的厉害，我暗想这张教官是用了多大力啊，也没知道手痛没。可是人家看都不看手一下，直接就说开始训练了。大家心里都被泼了凉水，这星期有得受了，不过忍忍就过去了。","训练开始了，教官说：“都给我过这边来，高矮顺序，男女各自排好，在树荫下能有什么成效，要练就得在太阳下练。顶不住的可以说一声，那样的话也没有面子是吧，不想当窝囊废的赶紧过来，我只给你们一分钟的时间，不然后果自负。”大家可能是被吓尿了，发挥了超出以往的能力，竟然还没到一分钟就完成了。","张教官说：“不错，四十一秒，比我想象的好多了，不过训练现在才刚开始。”我们倒吸了一口凉气，这得什么时候是个头啊。开始是练习左右转，立正之类，接下来才是严酷的站军姿，张教官喊到立正，稍息，立正，原地不动三十分钟。","当时我就暗地妈他，你他妈的当教官很吊啊，至于那么认真吗，还真以为把我们能训练成特种兵啊。妈的，你是存心虐我们是没，害得老子在这里暴晒，自己却在树荫下乘凉，真是贱。然后很多同学都在那里小声骂了起来，但是也是敢言不敢动。才过去几分钟，就有女生喊到，教官，有人晕倒了。张教官这时也很快赶了过来，我就嘀咕着说妈的，闹出人命看你怎么负责。等教官剥开人群一看，果然有人晕倒了，而且也不是装的，我一看，竟然是林月。我忙着过去扶她，心里挺担心的。","可是我还没走过去教官就喊了一声，说：“吵什么啊，想偷懒是没，赶紧给我站回去，要是觉得自己也是个女的话，你也可以晕倒去旁边休息。”当时年少都很冲动，我也不管，直接就走了过去，然后问林月还好吗。","教官直接就骂我，说：“你叫什么名字，这里没有你的事，赶紧滚回去。”我知道他话还没有说绝，还没说我是女的，但他的态度让我很不爽。可能这种事情对于他发生了多吧。我看到旁边的同学都是在看我笑话，可能除了楚楚和林月之外。我要是这时候认怂就太没面子了，年轻时哪个不冲动，哪个不爱面子。我说：“报告教官，这是我同学，她晕倒了我作为副班长有义务送她去休息。而且教官什么叫滚回去，我不懂，请教官明示。”旁边的同学这时就忍不住笑了，看我一脸正经的样子，我自己都忍不住笑了。","教官可能觉得我损了他的面子，瞪了一下周围的人，可我并没有恶意，他就骂道：“叫什么名字，我是教官，叫你干什么就得服从，这是命令。而且这件事我会自己处理。你要是想偷懒觉得过意的去就去休息，要不承认你是女生也可以，我批准你到旁边休息。”我看他越来越不顺眼，他妈的，你至于说的那么难听没，可是打又打不过，只有憋着闷气。","我不服说道：“报告教官，我有意见。我们只是初一的学生，不是你们的兵，我们的主要任务是学习，我们只要保证身体好就行了，不必训练得像特种兵那样。我同学晕倒了，我关心她是应该的，教官说话不要那么难听。我没有偷懒，也不是女生。”当时我就一股劲把心里想的大声说了出来。","教官指了指我，然后上下摇了下头，说：“行，小子有种，其他人解散，你在这继续站。”我没有吭声，就站在那里，我知道这时说什么也是多余的，看着周围的人的嘲笑，我心里不免有些愤怒，但是现在我要证明自己，不然真的被他们看扁了。其实也不能怪他们，所谓事不关己高高挂起，他们跟我又不熟，自然想看我笑话找点乐趣。这社会的人就是这么自私，这就是现实，无法改变的人心叵测和自私的社会，你永远不知道谁会背叛你，谁才是你最真的朋友。想到这里，我心里有些怨恨他们，也从心底告诉自己不要轻信别人，凡事留三分。","时间才过去十分钟，我就坚持不下去，说实话，这天气够热的，而且我身子也不算强壮，但还是咬着牙一分一秒坚持住了。林月也恢复过来了，她和楚楚他们慢慢走了过来，也许是刚刚才恢复吧，显得还是有些虚弱。","猥琐一开口说：“明峰，看你逞什么英雄，现在有你好受的了。”我没好气地说了声滚蛋。楚楚也白了他一眼，说你怎么那么贱呢，人家都这样了，你还落井下石，有没有人性啊。猥琐这时也识相的沉默了，不然我还真想打他一顿。","林月也关切问我，“要不要紧啊，要不我跟教官说一声，毕竟这件事是因为我才害你受累的。我看你还是不要在这站了，不然会中暑的。”","我淡淡说，“不用了。”我不想被别人看扁，尤其是看我笑话的人。“林月，你和楚楚先去休息吧。放心，挺不住我会说一声的。”她们也不再说些什么，只是担心的离开了。","在这期间，我们班的其他人都在那休息，很多人都在那笑，不过女生还是露出了担心的眼神，我算是欣慰了。我偷偷望了一下，有几个女生就在那里聊天，而男的则是在追逐打闹。有几个调皮的男生还想以为自己很厉害，去和教官聊天，还问教官有没有女朋友，当时我就觉得这话听起来那么怪的，人家没有女朋友，你还当人家女朋友啊，难不成你是基佬，想想真是恶心了我一脸。不过人家教官也根本没有鸟他，直接叫他滚蛋。那人本想炫耀自己多吊，结果直接被人教官给了一个冷脸，说起来够丢人的。","感觉时间过的很慢，汗从我脸庞一滴一滴滑落，我没有用手擦拭，身上有些地方很痒，却不能用手去抓，只能体会到那种无奈和难受的感觉涌进我的心里，一种欲罢不能的痛苦。我觉得时间仿佛停止住了，耳边听不到任何声音，只有自己内心的恐惧和害怕，从来没有感觉世界如此的寂静，浑身难受得好想在瞬间结束，这种痛苦实在是难以忍受。我的头也开始眩晕起来，我原以为自己只要坚持三十分钟就可以了，这有什么难，却不知现实让我如此无奈，我感觉自己真的坚持不下去，有一种想解脱放弃的冲动。但是我不断拼命告诉自己坚持住。时间就这样被我抛在脑后，我看着附近的人群，已经麻木的忘记了疲惫。","终于时间到了，教官说可以休息了。当时我麻木的没有听见，随后松了一口气，脚开始麻木的有些难受，那种麻木让人有些抓狂，我赶紧在地上乱踢了几下。林月过来扶住了我，问我没事吧。我说：“没事，你自己去站三十分钟试一下，超累的好没。”说着，我只感觉头晕晕的，眼前也突然变白了，又慢慢变暗了，那时我还有知觉，只是看不清眼前的东西，就这样我倒在了林月怀里，身上的汗水蘸湿了她的衣服。","随后我隐约听见她在那里喊，教官，快过来，明峰晕倒了。我听着挺开心的，躺在她怀里好舒服。不久后我就醒来了，教官也不再说什么，还当众向我道歉，说刚才说的话对于明峰同学有些难听，不过事实也证明他是条汉子。现在他就可以休息了，大家继续训练，现在站五分钟就可以了。看得出来，张教官也是蛮好的，一开始也只是给我们一个下马威，并没有真要我们站三十分钟，都怪我自己太贱，当什么正义英雄，想想还真是有些活该。","不知不觉我发现自己慢慢喜欢上林月，是真的喜欢，而不只是她的外貌，今天也算值得了。后面想到你们之间的差距，心里又难受了一阵子。训练没多久，我也加入了队伍，跟着一起训练，一上午下来够累的，总算可以休息了。"],"chars":3571},{"no":"04","title":"午饭时的小幸福","text":["上午军训结束后，我和林月她们就来吃饭了，这次没有让猥琐一起，毕竟那家伙太贱，而且很抠门，真不喜欢和这么蠢的人一起，妈的，老坏我大事。我们各自回到宿舍换了一身干净的衣服，我还洗了一下头，觉得清爽多了，看起来白白净净的，心里蛮高兴的。下到去楚楚和林月都还没来，我就在她们宿舍门口等。 几分钟后，她们就很优雅的走了出来，今天林月穿了一条白色的连衣裙，而楚楚穿着白色的上衣和超短裤，挺性感的。","我开玩笑的说：“月月，今天打扮的那么漂亮，你让我们男生怎么受得了啊。”楚楚用手敲打了我头一下，我不明的看了她一眼，说：“你打我干嘛。”","楚楚说：“月月是你叫的吗，这才多少天啊，就这么叫了。我们家月月魅力大，自然是怎么也掩饰不了，是你们男生自己色，真是太贱了。”我暗想要的就是这么贱，说实在的，爱美之心，人皆有之。欣赏美本身就不是一种错，错的是糟蹋美的人。","我说：“得得得，你家月月行了吧。我跟那些男生又可不一样，我可没有那么随便。不过今天你们俩确实挺漂亮的。”林月笑了笑，盯着我的眼睛问：“是吗，真的很好看吗。”她这样看着我，瞬间就觉得不好意思了，有种被电到的感觉。不过不看白不看，几秒后我赶紧看其他东西，傻笑说：“是啊，真的很好看。和两位美女共享午餐真是我的荣幸。”楚楚马上露出一副得意的样子，说：“那是，你也看看我们是谁，长得这么漂亮陪你吃饭指不定有多少男生羡慕呢。”我应和说，是啊，是啊。林月这时才打住说：“走吧，不然一下初三的来了只能喝汤了。”我点了点头，说了声那走吧。","学校的食堂其实并不大，而且只有一层，二楼是当杂物的，三楼是教师宿舍。而且没有桌子，要吃饭只能自己回宿舍或者去教室，树荫下的小石桌那些地方。可想而知这名稀中学是有多么贫穷。","来到食堂时，人也不多，大多是初一军训提前解散的学生，我们先去打了饭。楚楚在前，林月在中间，我自然在后面了，还有几个人时，突然一帮人从后面挤了过来，我猜可能是初三的吧，可是竟然是初一的一些还没解散的班级，一解散就马上冲了过来了。","我暗骂道，妈的，好像没吃过饭啊，挤个卵啊。当然我也不敢骂出来，毕竟我是新来的初一新生，被人打就难搞了。而且我也没有打过架，其实也就是三脚猫的功夫，也不强壮什么的。想想多一事不如少一事，我在后面护着林月，尽量不让后面的人挤上来。而后面那帮人实在是太贱了，在那起哄，一个劲的推，实在是无聊加幼稚。不过要的就是这么贱，我实在是挡不住了，后面的人直接把我和林月挤在了一起，我下面立即就顶了起来，我可以闻到她身上真的好香，身体很柔软，这样贴在在她身上很舒服。","她说：“后面的人怎么这么没修养的，一直在那推，真是的。”我贴在她耳边说：“你没事吧。你不用理他们，初一的哪个不是那种贪玩爱起哄的。等下就到你了，忍一下就可以了。”说到这个忍字，我下面再也忍不住了。后面不知道哪位兄弟直接来了个大推，我直接就顶在了林月身上。我感动的都快痛哭流涕，不解释好兄弟啊。我挺害怕的，怕她觉得我是那种的人，其实也没有什么丢人，就是被人看到挺那个啥的。我们两个谁也不说话。","楚楚这时就扭过头问我：“明峰，你和月月在干嘛呢。真是烦死了，后面的人有没有修养啊。”我惊了一下，说没干嘛啊，你忍忍吧。这次我也害怕了下面也软了，突然林月就笑了，我问她笑什么呢。她说没什么啊。这时我才想到该不会她是笑我下面的jj竟然不行了吧，我他妈的是不想把气氛搞的那么尴尬好没，你要想我艹你绝对让你舒舒服服。当然我不敢，她是如此纯洁，以至于我不想玷污她，我只希望她是自愿的。我想她一定没有介意刚才的事，她也知道我是身不由己的，我松了口气。","可能食堂的叔叔见惯了这种事情，后面一直挤也没有人说，不久后我们也终于如愿以偿的打到了饭。我暗骂这学校是有多差啊，打个饭就这样了，那上课岂不是也乱套了。后来我们去打了一份青菜，两份肉菜。因为林月说好请我吃饭的，所以她就亲自帮我打了菜。","楚楚就起哄了，说：“明峰，你好幸福啊。唉，谁又帮我打菜啊。”还故意瞄了我一眼。我鸡皮疙瘩都起来了，说真的楚楚蛮可爱的，就是太肥了，我一向不喜欢肥的女生，不过要是给我还是要的。林月白了她一眼，说：“楚楚，你想什么呢，我只是感谢那天他帮我搬东西。我们只是普通朋友，你要不乐意，我也帮你打。”她说话的时候表情很自然，我知道她心里就是这样想的，人家怎么可能喜欢我呢，是我自己太自恋了。我还以为我有机会，原来人家只是把我当朋友而已。我是真的有点难受了，我苦笑了一下，说：“楚楚，那我帮你打行了吧。”还没等她答应，我直接就拿过她的饭盒去了。她们也不再说什么。","打完饭后我们就找了一张树荫下的石桌坐了下来。其实这个学校很多人都是回宿舍吃的，有些也只是吃教室吃，石桌也有十多个，只是很少人来。我也不清楚为什么会这样，可能是因为他们觉得回宿舍边讲话边吃饭比较好吧。我挺反感这样的，觉得有石桌吃饭得多浪漫啊。我是农村的，但我还是挺注意形象的，可能有些人觉得我装逼，又不是城里人搞什么，可我就是想与众不同，为的是当然是泡妞了，虽然很贱，但是我喜欢。要的就是这么贱。","我和林月一边吃饭，一边聊天，我看她时，吃饭都不张口大嘴吃，吃着饭也不说话，楚楚也一样，当时气氛也算有些尴尬。还好我吃饭的时候也不喜欢张大嘴巴的，太没形象了。我就低着头在那吃饭，没多久楚楚就笑我，你吃饭的样子好好笑啊。我说：“怎么，我脸上有饭粒吗？”我忙拍了一下脸，一脸无辜的看着她们。林月也看了过来，她们两个就在那里一起笑了。我问，别笑了，你们在笑什么，有那么好笑的吗。还是林月止住笑声，用手轻轻把我鼻子上的饭粒挥去，说你这吃相就像是猪一样。楚楚也说，是啊，刚才你的样子超好笑的。我不乐意地说，我要是猪的话，那你们就是母猪。林月说，那我们家的公猪吃饭还真是好笑。我忍不住也想把饭粒弄到她的脸上，她马上反应过来，赶紧闪开了，楚楚也明白了我的意图，也跑来了。我喊到，我家的母猪你们别跑啊。林月说快过来啊，这里。楚楚还做了个鬼脸，说诶，追不到，追不到，哈哈。","我们就这样追逐在校园的角落，在欢乐中回到了宿舍。"],"chars":2451},{"no":"05","title":"教室的晚自修","text":["第一天的军训很累，四点二十分钟就结束了，我们也回到宿舍去洗澡了。","宿舍一共就两个洗澡间，而且一共二十个人，这学校他妈的是闹那样，穷成这样。猥琐这家伙说他贱还真是贱，他第一个冲到了宿舍，因为钥匙那时我们是放在窗口的，所以他立马就打开门，说我第一个先洗，我要在右边。","一位挺强壮的，个头不高的说，我要在左边。我看了一下床位表，他叫林冲。果然名如其人，就像《水浒传》的林冲一样，我想他的名字也应该是这样来的吧。他身上的肌肉发达，看起来一身正气的样子。","然后接着一帮人把桶摆在了洗澡间门左右边，算是排队吧。我也不管什么，一个人站在走廊休息，等他们洗完我再洗。","后来，有个叫刘正的人就走过来跟我说话，他的头发卷得真厉害，是天然卷那种，而且很浓厚，配上他那张黝黑的脸就显得特别难看。他比我高点，骨头也硬硬的，他告诉我他经常在家干农活，没像我什么也不用做，那么白。最逗的是他的眼睛，小的迷成一条缝，笑起来根本就像是在闭着眼睛。我说，你的眼睛真小。他说有时候他睡觉老师也不知道，真是太爽了。他有个成了我们班的笑点，就是他严重的八字脚，太逗了，他立正时两只脚尖都不能碰到。别人就给他起了个外号，叫脚马马。每次有和他不熟的人说起时他都会骂回去，眼镜都红了，看得出来他是真急了。我和他聊天时也很客气，没有什么隐藏的，他说的话很多，还问我有没有靓妹介绍给他。我说，还是算了吧，就你这样估计也扣不到。他这时就自恋的说，唉，想不到我英俊潇洒，玉树临风，风流倜傥赛潘安的刘正，竟然落到如此地步。怎么说我也是人见人爱，花见花开，车见车爆胎，鬼见鬼发呆的风流少年，看来我的缘分未到啊。我白了他一眼，吐槽说，得，打住。就你，别恶心我了。后来我们又聊了一下别的，感觉这个人挺好讲的，就是有点太直白和自恋，不过那时候哪个男的不自恋，怎么说自恋也是自信的一种。","这时，有个人出来就喊了声，脚马马，到你洗澡了。他走了过去，骂了声，操你妈，你才是脚马马。那人也识相的不再说什么，不然我估计这要打起来，却不知今晚就有人要打我。","因为是夏天，大家洗澡都很磨蹭，等差不多六点十分时我才进去洗澡。因为六点三十分要到教室，所以我洗完澡就直接去了。","去到教室时，吵得不行，也没有班干管，其他班也是如此。说实话大家这样聊天熟悉一下也好。看来重点班也不是像别人说的那样，个个认真学习，被老师吹的那么假，想想我就放心了，毕竟我也是比较懒的，不喜欢死读书，我也告诉自己要变强。","我去到座位后，就看见猥琐今天梳了个斜刘海，因为他两旁边是秃的，所以看起来就像是汉奸。我拍了一下他的头，说你搞个汉奸头干嘛。他没好气的把头转到了一边，说：“别动，破坏我发型了。头可断，血可流，发型不能乱。”我说，得了吧，就你那发型。他就说，讲的你的很好看那样。我说，总比你的好看。说真的，那时我留着斜刘海，而且比较厚，挺好看，加上现在头发还很湿，也是蛮帅的。楚楚就说：“明峰，你发型明显比他好看多了。胡一伟，你赶紧把你那汉奸头弄掉，看起来超不爽的。”他赶紧说，是你们不识相，我这发型超帅的好没。然后说完就滚一边去了。看来还是楚楚治得了他。","我转过头和林月聊了没多久，这时脚马马就过来了，我说：“刘正，你过来干嘛。”因为在美女面前，我还是没有叫他外号，毕竟得留点面子给他。他就说：“你看这不是无聊吗，在座位上也没有事做，你看我同桌那样谁受得了。”说着还用手指了一下，他同桌就是学霸那种类型，人家根本就只知道读书，鸟都不鸟他一下。其实这家伙更想过来看的是美女。楚楚说：“这是谁啊，长的那么黑的，头发好卷啊。”我说，这是刘正，和我一个宿舍的。然后对脚马马说，这是林月，这是楚楚。这小子眼睛立马放亮了，看来不怀好意啊。","我们就在那里谈起了学校军训的事情，说起来今天的事情我想肯定有很多人笑话我。林月还说谢谢我今天帮她。我说没什么。楚楚又问了我，“对了，明峰，你qq是什么，回头我加一下你q。”","我尴尬地摇了摇头说我没有qq。那时候我家没有电脑，也没有去网吧玩，哪里会申请有什么qq，唯一去网吧还是有一次跟我哥去，不过只是他玩，我在旁边看着就睡着开了。楚楚说，没事。林月就说，要不这周末回去我帮你申请个qq吧。我马上就答应了，虽然可能自己现在没怎么上，可是不代表以后啊，到那时也可以和林月在q上聊天，多爽啊。刘正也贱贱说了声，那也帮我申请一个吧。她说了声嗯。","我心里怪难受，看来她也只是把我当别人一样对待。我有时候告诉自己配不上她，可是越是这样，我就越想得到她，我根本就放不下她，漂亮的女生总是容易受到别人的喜爱，我也喜欢漂亮的女生，所以我根本就不想放弃，我一定要追到她。","第一节课下课后，我们就站在走廊上，因为是三楼，所以夜里的风景好美，风拂过她的秀发，感觉她就像是画中的人，好美。我就这样静静看着她。后来感觉周围有很多人看了过来，我才收住。唉，我感慨这世间美女总是那么吸引别人眼熟啊。不过很多人也只是看看而已，根本就不敢正面看过来，或许这重点班的人还是有点自知的吧。","林月突然这时拉着我的手，指着天空，说：“看，那是流星，快点许愿吧。楚楚，你也快点。”她闭上了眼睛，我也闭上了眼睛，默默在心里许下了一个愿望。说起来上天真是眷顾我，这他妈的竟然会有流星，看来以后我得多烧香拜佛了。","她就这样抓着我的手，我能感受到她手里的温度，她的手很细，滑滑的，第一次牵女生的手让我脸红起来。许完愿，她就问我许了什么愿。可能她也发现我脸红，随后松开了我的手。我紧张地说：“不告诉你。你先告诉我许的什么愿，我就告诉你。”","她调皮地眨一下眼，说：“那我也不告诉你。对了，楚楚，你许的是什么愿。”","楚楚说：“我希望找到一个长得帅的，对我好的人。”我笑她说真是花痴。她说这是现实好吗。哪个女的不是想这样。我说在我看来林月就不是这样。我不敢看她，生怕她会否定我，只是她淡淡说了声嗯。我也明白这社会上的女的就是这么现实，也提醒自己以后要注意点。","我说那希望你能实现你的愿望。她说谢谢。上课铃打铃了，我们就回到了教室。"],"chars":2427},{"no":"06","title":"有人要打我","text":["第二节晚自修，班主任来讲了几句话，就走了，他也知道我们现在才开始军训，没那么快适应。普通班那里吵得更严重，有几个还在那里喊，靓妹，看过来啊。还有人说靓妹，给个qq吧。","我暗骂这帮人是有多贱啊，这么不要脸在那喊，不过要的就是那么贱，你难道还想靠自己魅力吸引美女上门啊，那都是扯蛋，但这确实过头了。这普通班二楼就有女生在走廊回道，靓仔，我qq是542839677，快加我qq啊，今晚我们在q上聊。我操，这一看就是。那男的还说，那等着我。对了，你骚没的。那女的还贱贱的说，我可是很纯洁的，没你那么骚。","因为我们是重点班，所以全都待在教室讲话，没敢出去，一听到他们的对话就笑翻了。我也不管外面了，这么骚的女的被人操了活该，趁着这机会，我还不如跟林月聊天。猥琐也很识相滚到了一边去，有几个纪律比较差的这时也出到走廊那偷听。当然脚马马也不肯放过这个机会了。我和林月有说有笑的，她说觉得我人挺好的，我暗想有机会了。楚楚也说，觉得你比其他男生好多了，遗憾的是我没有诱惑到你。我想她这是闹哪样啊，该不会想我吧，虽然很贱，但是我就喜欢这么贱。不过一想到林月，我马上放弃了这个念头。唉，其实也怪班上的很多人不是逗逼就是学霸，或者是那种色鬼，还有就是很内向的，所以才会显现出我比较好。想到这，我挺开心的。","可是没多久，外面就有几个人在教室外乱喊了，这个班有没有靓妹啊。我想他们应该是普通班的吧，卧槽，这普通班的就是刁，竟然敢厚着脸皮公众这样。","有个黄毛的在中间，旁边有两个是留着非主流发型的，都遮住左眼了，头发也遮住了时不时还甩两下，用嘴往上吹。我看了就觉得不爽，可是打不过人家，自己也没有后台，只能认怂了。他们就走到门口，互相挽着肩膀，笑的很猥琐，说：“你们班有没有靓妹啊。”说完他还望了一眼，笑了一下。班上没有一个敢讲话的，都怕惹到他们。外面走廊的也没有说什么，突然黄毛就走到外面对一个人说了几句话，估计他们认识。然后又看了一下里面，我猜想应该是看见有靓妹，然后想问人家叫什么呢。我也没多想。","这时领导就吹起了哨子，说：“你们那栋楼的吵什么呢，还有那几个，赶快回教室。”当时是安静了许多，黄毛也走了，教室的人松了口气。外面走廊的也回来了。大家又开始讲话了 。","脚马马这时就过来，还望了周围，一副很谨慎的样子，然后凑在我耳边说：“刚才那个黄毛说第二节课下课大课间要打你，说看你很不爽，说你抢到她女神了。”她说的女神可能就是林月，我暗想老子招你惹你了，不就是和她说了几句话你就看我不爽了，还是看着老子长得帅不爽啊，我自恋的认为原来长得帅也有错啊。我操，就你那样还想追林月，滚蛋去吧。我当时心里怪害怕的，我这才刚来就有人想打我了，而且从小就怕别人欺负。我就想到底怎么办好。","林月拍了我一下，说你们在说什么呢。我苦笑了一下说，谈点事情，你们先聊啊。脚马马也看出我内心是害怕的，他能告诉我就不错了，也算是兄弟。不过我也不指望他到时候会帮我。我心里很复杂，我在想事到如今，告诉老师是没有用的，老师来了，他们肯定不会打我，那我岂不是耍了老师。要不然就是老师骂他们一顿，这以后估计我就不用出校门了。要不跟他们打，先下手为强是硬道理，我用凳子来，顶多就是被挨顿打。不过想起来就是害怕，打起来肯定很痛，想到打架的情景我心里就很紧张和激动。","这时脚马马才小声说：“要不下课后去躲一下。”我暗骂自己真是太蠢了，连这个都没想到。我说去哪里躲。他说就领导办公室楼梯路口的二楼处，因为办公室是和重点班教室一栋的，但是左边是那些办公室，还有一些多媒体教室，电脑室之类，其他就是教室了。我说那行。他就安慰我说，没关系的，怕什么要不等下我陪你去躲一下。我心不在焉地说了声嗯。","下课后，我们就直接冲出了教室，马上就跑了，教室里的人还吓了一跳。我们躲在办公楼转角处的楼梯上，我心里很紧张，想想这种事情还是第一次遇到，挺害怕的。脚马马说，别害怕，他们不会来的。我颤抖地说：“嗯，应该不会来的，谢谢你啊。”打从这时候起，我就把他当成了兄弟。他看得出来我很紧张，所以就跟我讲了一下话，说小时候我也没有打过架，那时我也很怕别人打我。不过那时候我哥挺照顾我的，所以没人敢打我。我说，我也没有打过架啊，是那帮人自己无聊。他呵呵一笑说，管那种人干嘛，他们就是这样，别惹他们就好。我说也是。后来我们也聊了其他，上课铃响后，我们才迟迟回去。","林月就关切问我，刚才你那么快去干嘛呢。刚才的事在我心里还有些阴影，我也怕她担心。就说刚才去找熟人了。她说原来是这样啊，那我先看书了。然后也不再说什么，第三节自修时，普通班就回去了，而我们重点班要在教室自习，这时大家都安静了下来。我根本没有心情看新发的课本，就在那想着刚才的事，挺害怕的。猥琐就问我，明天去普通班找一下靓妹，去没？我说没有兴趣。暗想那些在楼上都敢贱贱喊的，都是骚货。他说那我跟别人去了。说完还的笑了一下。我怎么就这么倒霉，竟然会跟这么贱的人一起呢，真是犯贱。我心里烦的很，就趴在桌子上睡觉了。","下课时，我很谨慎的看着周围，我是和脚马马一起回的。那时候普通班的还在那讲话，一些男的就跟对面的女的聊天，喊的超大声，我就笑了。回到宿舍，我就换了鞋，然后赶紧洗了下衣服。等我拿桶回去准备睡觉时，突然就有人骂了一句。","竟然是黄毛，我想该来的总是会来，大脑一片空白，不知道怎么办。他说：“那个，吃屎是没，叫你呢，走什么。”我害怕得马上就停住了。宿舍的人都不敢出来，脚马马也是，不过这种情况谁都怕啊，我更怕。","黄毛就叼着烟，有两个人站在我旁边，他就指着我说：“你知道没，你后面那个是我喜欢的妹子，你和他走那么近算什么意思。”我怂了，看他那样子，挺刁的。赶紧说：“没好意思，我不知道。”","他直接踹了我一脚，很拽地说：“一句没知道就算了。你当我是什么。”我不敢骂他，这时候只能认怂，就低着头，受着气不说话。他就又踹了我一下，当时痛的我也不敢喊。","我说，那你想怎么样。他没有回答，直接又踹我，说不服啊，来打我啊。我实在忍不住了，就左右摇头，眼睛瞪的很大，低着头在那里喘着粗气。我暗骂，这学校老师去哪里了，这么久也不来。我当时就有种想冲上去踹他两脚的冲动，可是我不敢。","黄毛就说：“操你妈，不服是没。”我不乐意说了声服。正好这时领导就从楼梯上来了，说赶快睡觉了。黄毛就把烟头丢在地上踩，说记得，以后离她远点。说完就走了，遇到领导时，还问你们几个干嘛。黄毛他们赶紧走了，还笑得很大声，呼呼地叫。我听着就是不爽，心想这仇一定要报，以后不能让人欺负了。","领导还走了过来，说快进去睡觉了，重点班的还这样。我暗骂，刚才老子被欺负时你又没来，现在还看老子不顺眼，草。","我回到宿舍时，其实大家都没有睡，只是都没有说话，我也知道这种事情大家都是想着尽量不扯上好。想想也觉得他们挺不仗义的，后来我就回床睡觉了。心里想的是以后怎么办，混黑社会之类的，心中年少的热情立马燃烧起来。不久我也就睡觉了，毕竟明天还要军训。"],"chars":2807},{"no":"07","title":"军训时的小意外","text":["第二天军训，感觉醒来时头有点晕。","依旧是像昨天一样，现在我对教官的态度也有了变化，发生昨晚那件事后，我更多的是佩服他。张教官的声音很雄厚，很有气魄，看得出来是条真汉子。要是打架他往那一喊，从气势上就可以把别人吓尿了，更别说他的实力了。所以我就努力做好，虽然头有点晕，但是我不能让他不看扁我，同时也是为了等下和他聊天时态度对我好点。","休息时，林月叫我去那边树荫下乘凉，我说算了吧，我有事跟教官说。她说好吧。然后我就走了过去，说了声，教官好。教官也很给我面子。说：“嗯，你有事没？”","我赶紧扯蛋的说教官，你在哪个区的。他说高武区二队的。我没听过，就问，那是不是很厉害啊。他呵斥我一声，你小子竟然不知道我们二队的，我们二队可是最厉害的。我说，那么厉害啊。教官这时就感慨说，是啊，当年我们二队有一次执行任务时只有十人，为了抓贩毒份子，却敢冲进别人一百人的防线，那都是真枪实弹啊。可是后来只剩下我跟大头活了下来。现在退休了也只能教你们这些小屁孩了。看得出来，张教官是个血情男儿，他的脸上浮现出一种痛苦和悔恨。","我问，就只有你和那个什么大头活下来啊。他点点头，说是啊。然后哀叹了，我知道说到他的痛处了。我抱歉地说，对不起，教官，我不应该问你这些的。他随即恢复过来，说这没什么，看你是条汉子我才跟你说的，不然你一个小屁孩我跟你讲这种干嘛。其实那些事情都过去了，也该放下了，男人嘛就得忍得住一些痛苦，报效祖国本来就是一件光荣的事，这种事情总是会发生的，没有什么好纠结的。那些死去的兄弟们永远在我心里。我看着也挺难过的，更多的是佩服，虽然报效祖国的事情在我听起来很远，可是内心的斗志和激情还是燃烧起来了。","我说，教官，能不能教我一些战术啊，我想学。他见我直接就这么问，就说你学来干嘛啊。我坚决地说，我也要像教官一下厉害。然后保护自己，保护自己喜欢的人，帮助那些被欺负的人。更大的是像教官一样报效祖国。其实后面基本都是我乱吹的，更多的是想保护自己，那些报效祖国的事情就留给那些雷锋同志们吧。这种时候就得吹一下，虽然很贱，但要的就是这么贱，嘿嘿。","教官见我态度坚决，就说，那行。看你小子挺着志气的。这样吧，我先跟你讲一些战术，你自己先练着先，这个周末你去石油站那高武区找我，告诉那守卫就可以了。到时候我再教你。看来自己有希望了，我高兴说了声行。我们又聊了一下别的，感觉有点熟了。","然后训练又开始了，大家都放松了很多，教官也没那么严格了，有时候还讲些笑话。不过都没人敢和教官说话，即使说了人家教官也没鸟他，一想到我能跟教官说上话，就觉得特别有面子。教官还是在教我们立正，转身，踏步之类的，因为到时候评比也就看这些东西。而普通班的就好玩多了，休息时他们教官还在那后空翻，看起来就惊人。还有两个班的教官在那比做俯卧撑，旁边的学生就在那里起哄，可热闹了。有个班还在教室楼跟篮球场来回跑动，教官就指着说，看来别的班活动挺多的，要不我们就玩一下那个，跑的最后的可得受罚啊。当时我一听就来劲，还没反应过来，教官就很贱喊了一声，跑。","我反应过来后赶紧就跑了，一群人就这样浩浩荡荡地跑着。突然，我想到了一件事，我忙着寻找林月的身影，生怕她跑得太慢被罚。人很多，也很乱，后面基本是女生，有些装逼的男的就躲在后面，在那起哄。我终于找到了林月，跑过去后我就笑着说，快点哦，不然要被罚的。楚楚，正好也给了你减肥的机会。她白了我一眼，说我又不肥。林月说还是快点跑吧。没多久我就看见她捂着肚子了，看来她很少运动啊，我也没想太多，就拉着她的手，问她没事吧。她说没事。可是看得出她挺难受的，我说要不别跑了吧，看你挺难受的。她摇了摇头，坚持说不用了，我没事的，放心吧。","这时我们已经很是最后面了，脚马马已经往回跑了，在不远处还很贱的和我打招呼。当他从我旁边经过时，速度够快的，因为他的脚太外八，直接就狠狠地把我绊倒了，他也差点摔倒了，他可能以为我没跌倒，直接就走了。我暗骂他真是太贱了，不过要的就是这么贱。我直接就往前跑了几步就跌倒了，因为我拉着林月，她就直接被我拉倒在地，我怕她受伤，所以直接让她倒在我身上，地上都是石子，手直接擦伤了，真他妈的痛，不过我也没有管她。林月就这样铺在我身上，可能是跑的太累了，她竟然喘着粗气，我下面立马就顶了上去，在下面我根本就动不了，就这样被她压着。她可能也觉得挺尴尬的，就赶紧用手扶着起来了，可是她的手压着石子似乎挺痛的，马上就松掉了，又压了上来，嘴就亲了过来。她当时就惊了，瞪着眼睛看我，我就这样温柔地看着她，感觉天旋地转，让人忘了知觉。她的嘴很香，很甜，我忍不住就用手从后面抱住了她，享受这一刻的冲动。","除了小时候那次和叶琳姐的第一次，这是我第二次吻，和叶琳姐的感觉更多的是舒服，而这次却是让我心跳不已，这种感觉有些羞涩，有点甜。后来，她可能也反应过来，说快起来吧，我那里痛。我尴尬说了声，你没事吧，那起来吧。其实我心里是多么舍不得，可是有人看着我也会不好意思啊，怎么说那时也是挺单纯的。","楚楚这时也过来了，问你们没事吧。我坐起来后感觉头和背有点痛痛的，手也被石子弄得有些痛。看了一下周围，我们班的人都站在那边了，可能他们也是怕受罚吧，不过这也给了我机会是吧。我看了一下林月，发现她正红着脸，我尴尬地问了声你没事吧。她点点头然后梳理了一下头发，才问我有没有事。看着她那个样子，就感觉我们像是刚做完那事。","那时林月已经站起来了，而我却还坐在地上，一是因为浑身实在太痛了，二是因为下面还顶着呢，我也不好意思对吧。林月就问，怎么你还不起来，没事吧。这时我才刚准备起来，才发现右腿受伤了。可能是因为我往前跑了几步后，怕直接正面躺下，所以就侧着身体倒下了，脚也应该是那时受伤的吧，就像是被车撞了一下，开始没事，后来痛的要命。腿没有擦伤，应该是伤到骨头了，但我还是好奇赶紧卷起裤脚来看，这怪痛的，疼的我直接嘶嘶的叫。","楚楚和林月就蹲了下来，林月就假装骂我道，看你还逞英雄，你让我自己跑就可以了吗。看，现在自己受伤了吧。到底有没有事啊，让我看一下。她想卷起我裤脚，我直喊，肯定有事啊。别，疼，疼，疼。我说我这不是担心你呢。楚楚也说，人家这是担心你好没，要是我高兴还来不及呢。我隐约感受她楚楚内心有些难受，我知道她是羡慕林月，她是喜欢我了，可是我对她真的很抱歉。","后来教官也来了，说你们没事吧，你们两个扶着明峰同学去医务室吧。我先去训练他们先，今天就不用训练了，有什么问题就来找我。说完就走了，也是，人家教官不可能因为我刚才和他聊的熟就放下整个班，也要理解一下人家对吧，况且旁边还有两位美女呢。然后林月和楚楚就一人在一边扶着我走了。"],"chars":2685},{"no":"08","title":"看病风波","text":["说来够开心，我的双手就放在林月和楚楚肩上，然后她们扶着我去校医室，虽然出了很多汗，但我依旧能闻得到她们身上的香味。","我就笑着说：“有两位美女陪伴，我受再大的伤也值得了，嘿嘿。”","林月就不开心了，说：“楚楚，你看他，是不是也很贱。都这样了还笑得出来，我看他就是吃饱了撑着没事做，我们别理他了。”","楚楚就说：“明峰，看你把我们家的月月惹生气了吧。我看你现在也是活该。”","我打住说：“得得得，我错了行吧。”谁知她们没给我好脸，直接就放开我了，往前就走了。我脚不受力，直接单膝跪了下去，这一下，我左右脚算是废了，看来不能随便惹女生，后果真他妈严重。啊，疼的我马上喊了起来。林月慌忙地回过头来，赶快来扶我，楚楚也过来了。","林月心里有些愧疚，小声问我，明峰，对不起，我不是故意的，你怎么了。虽然有些生气，但我还是忍住了，毕竟这是两位美女。我说，估计我左右脚是废了。当然。其实我是故意这样说的，因为我用手支撑着，左脚没有什么问题。这样说是为了让她们担心我。显然林月有些当真了，就自责自己，说都怪我，我不应该跟你开玩笑的，都是我不好。她望着我的眼睛，感觉要哭出来的样子，我能看到她眼里似乎还带点泪水。我也有些心疼了，用手抚摸着她的脸，说别担心了，我没有怪你，先扶我起来吧。她才点点头，和楚楚扶我起来。林月这时像做错事的孩子，低着头不说话。楚楚就问我，现在怎么样了？我说没什么，我们还是快点走吧。于是我们也不再打闹了，就往校医室赶去了。","去到校医室时，只见一个男医生坐在那里，翘着二郎腿，一副悠闲自在的样子。他看起来三十多岁的样子，头发很短，脸上却很黄，又有点黑，看着旁边的烟盒，我猜他一定是个老烟枪。这医务室不大，只有一个柜子放药，旁边是一条长排凳子，看得出这条件够差的。","我们一进到去，那校医就皱了一下眉头，然后拿起来旁边的烟，随手点了起来，不耐烦地问我们怎么回事啊？我看他就觉得不爽，冲他那态度就让人讨厌，校医了不起啊，装什么逼。但是我还是认真回答，说我脚在刚才军训时受伤了。他连问了也不问了，就直接说，这样啊。说实话，估计你脚是肿了，不过学校没有药酒，你去学校的大盘村的附近村医那里看一下，打一下针就可以了。","我看的出来他没有骗我，这学校医务条件确实差，也就是帮学生看一下发热感冒之类的，药酒这种东西用的也少，所以就没有了。他顶多也就是帮我消一下毒，一些皮肤病还有什么大病根本就治不了。我跟林月她们说，那我去和老师请假吧，走吧。她们也知道在这待着是无济于事的，也没有为难校医就走了。我还跟他说了声，谢谢。虽然人家很悠闲，你说他偷懒吧，人家确实没有，只是帮不上吗。看着人家工作那么轻松，你总不能因为这个看他不顺眼吧。估计他也有老婆和孩子，有个工作算不错了，所以说我没事跟他较什么劲。","校医还幽默地说，欢迎你常来，有空要常来玩啊。我说，还是不了。然后他又点起来烟，就这样看着我们离去，校医室又安静起来。","我就问林月，你知道班主任在哪吗？她说估计是在办公室吧，要不，我打个电话给他。我说行。因为我没有手机，根本就没想到打电话，看来以后得买个手机，方便以后联系了。我就用林月手机打了过去，电话响了一分钟，才有人接通。班主任直接问，是谁啊。听的出来他在睡觉，我暗想这班主任也超潇洒的，我们在这军训，他在那睡觉。不过现在我也不在意这些，就跟他说明了情况，然后拿着请假条去找他了。","出去之前，我们还回宿舍洗了个澡，毕竟浑身够臭的，我也只是简单擦洗了一下。当她们扶我回宿舍时，叫宿舍阿姨开门还责怪了我们几句，以为我们要干什么见不得人的事，后来我也跟她说明情况，被人误会总是不好的，我身上有伤，她也就相信了。说真的，被宿舍阿姨这么一说，我还真想干了。不过脚很痛，头越觉得越来越晕了，估计是昨天中暑了，也只是想想而已。","出校门时，我们跟保安打了一下招呼，他挺矮的，很和善，大家都叫他矮保。","我们问了一下地点就出去了。我从开学那天开始就一直待在学校，还没出过校门，想着一天下来，现在心里挺开心。她们也是挺高兴的，一路跟我指这指那，有说有笑的。我们是走路去村医那的，还算挺远的，附近不远处还有个小网吧，还有一张桌球台在外面。我们路过的时候就看了一眼，几个非主流发型的男的叼着烟也看了过来，我赶紧往前看，生怕对上眼了人家看我不顺眼就干。楚楚平时大大咧咧的也害怕这种，林月也是，我告诉她别怕。然后跟林月说我们快走吧。","去到村医那时，天已经有些黑了，因为我们回去洗了个澡，又走得慢，估计有七点多了。晚上没有什么人，只看见门是关着，灯还亮着。我们敲了门，出来的是一个妇女，有五十岁左右了。","这里医务条件明显好多了，村医一看我这样子，也紧张了起来，说快进来吧，怎么伤成这样。进去后，她就替我清理了一下手臂，包扎了一下。当时看到我手臂脱皮那个样，我自己也觉得挺可怕的，林月都不敢看了。后面村医就说看一下我的腿，我穿着是运动裤，所以就卷起来了。那腿因为两个人的撞击已经发青了，肿的有些严重。她就说没什么问题的，不要担心，估计是撞痛骨头了，先擦一下药酒。再打一下针就可以了。我听了之后也就放心了。我说我头有点痛。村医说，看你们是初一的吧。军训时中暑是正常的，打了针就可以了。我说嗯。量了下体温，果然发烧了。村医就先用药酒帮我擦，我把腿伸直在凳子上，疼的我直叫，露出一副痛苦的表情。","林月心里也怪难受的，就说怎么样了，要痛的话就抓住我的手吧。楚楚也说，忍一下先吧。于是我就抓着她的手，看了她一眼，对村医说轻点。这一天感觉和林月度过了很多快乐的，也有难过的，深深印在了我的心里，我发现自己深深喜欢上了眼前这个女孩，同时我感觉她也有点喜欢上我了。后来，村医就帮我打针了。那时候已经八点了。林月她们开了电视给我看，不知不觉时间就过去了。","后来我累了，就想睡觉，她就说靠在我肩上吧。我迟疑了一下，毕竟还没有向她告白，挺羞涩的。她说没关系的，我也就放心睡了。一天挺累的，很快就睡着了。"],"chars":2394},{"no":"09","title":"半路挨打","text":["醒来时觉得好多了，烧了也退了，毕竟还小，一点痛就受不了，现在脚也没有那么痛了。发现林月也睡着了，楚楚就在旁边的椅子上睡着了，村医也昏昏欲睡，电视已经关了。","我看了一下墙上的钟已经十点了，点滴也差不多打完了，打完这两瓶吊针我浑身都麻了。我拍了一下林月，说起来了，快打完了。她就模糊的起来了，揉了一下眼睛，挺可爱的。然后她把楚楚也叫醒，拔了针，付了钱我们就走了。","我说，等下，我要去上个厕所。村医说，就在楼梯口那里。现在不是很痛了，我可以慢慢走了，我就一步的缓慢进去了，楚楚就说，还是让我扶你去吧。她又看了林月一眼，林月也明白，那我们扶你去吧。虽然够尴尬的，但是这种便宜不占白不占，我就用手再次放在她们肩上，感觉超舒服的。撒了一泡尿也爽多了，我情不自禁地啊的一声，真爽。","楚楚就骂我，上厕所就上厕所，还发那种声音，不要脸。林月也说你不要发那种恶心的声音好没，快点吧，都那么晚了，我们快回去吧。我没有管她们，继续撒尿了。","出来后，林月就打了电话给班主任，告诉他我们现在准备回去了。他说嗯，那你们小心点，我等下在大门等你们。我们就准备回去了，路上没有灯，已经黑了，村里的人都睡觉了。谁知，意外就发生在这个夜晚。","我们走了不远，路过那网吧时，那几个非主流发型的就出来了。我低声说，我们快走吧，别看他们。我们加快了脚步，谁知人家直接就拦了上来，一副贱贱的表情问：“靓妹，去哪里啊。”","楚楚直接就说，我们要回学校了，不要挡我们的路。我说，没什么事我们就走了。中间那个红毛的立马给了我一脚。我暗想自己真倒霉，人家一上来还没有讲几句话就开打了，我操。他骂道，谁他妈让你说话了。我知道这时候只能忍，我不服气的低下头。","楚楚也怕了，就问你们到底想怎么样？那帮人就笑了，说，简单啊，陪兄弟我们几个去喝几杯就可以了。放心，我们不会做什么的。他们笑的很大声，我实在是怕了。","我说我们今天还有事，放我们回去先吧。说完我直接拉她们走了。旁边一个中分头的胖子直接给了我一脚，我就倒在地上了，肚子实在痛的要命，这是我第一次被人这么用力踹，情景立马严峻起来，我知道将会有一张大战，心里又害怕又激动。","我站了起来，那胖子就指着我说，不给面子是没，兄弟们，打他。我一听这话就觉得不妙了，没有多想，直接拉着林月她们跑去网吧那里，希望得到老板的救助。我也不管脚的疼痛，硬是跑了过去。可是当我们冲进网吧那露天小院时，那老板看了之后，马上就把门关了，当时我就傻眼了。大喊：“老板，他们要打我们，快救救我们。”谁知，他根本就假装听不到。我也明白了，这个社会就是这样，人家也要做生意，多一事不如少一事。此刻我的心也沸腾了，我也不管了，这个时候只能靠自己，最多就是被打，怕什么。","我还保持一点清醒，就告诉林月，等下要是打起来了，你们马上跑到村医那里躲着。不用管我，你们尽管跑。她焦急问我，那你怎么办。我说没事的，他们才四个人。到时候我再去找你。红毛他们这时就悠哉地走了过来，网吧小院的门口直接被堵住了。","红毛就说，操你妈，怎么不跑了。我说，有什么事冲我了，你让她们走。那红毛直接吐了口痰，刁着烟说，操，你以为你是谁啊。老子凭什么给你面子。那胖子就说，哥，别跟他废话，上去打他一顿就行了。这个时候已经不是害怕和胆小能解决的事情了，我什么也不管的，只为了保护身后的人。先下手为强，我直接就上去，一拳打在红毛脸上，他的鼻子还出血了，我的手也怪痛的。他立即踢了我一脚，因为没有打过架，我就稳稳的受了这一脚。这时红毛也急了，叫人过来直接踹我，我知道现在是好机会，忙叫后面的林月她们快跑。林月虽然不想走了，但被楚楚直接就拉走了。她回过头，我骂她，快点走啊。说完，我拉住了前面的人，一拳打了过去，那帮人急了，没有去追，就过来打我了。我就捂着头，我被他们逼在桌球台旁，就这么用力的乱踢了，我记得有一脚踢的我超痛的，那应该是红毛踢的。后面那胖子直接拉了我起来，一拳就打在我脸上，骂道，操你妈，敢打我哥。我也生气了，直接一拳也在了上去，可是胖子就是经得住打，我又白白被他打了一拳。我感觉头都有点晕了，鼻子也流血了，我内心沸腾了，积压那么久的气直接爆发了。我被打的麻木，红着眼，啊啊的大声喊着，推开了胖子，拿着桌球棒敲了上去，然后在那里乱挥舞着，一通乱打他们，我怕他们也拿桌球棒打我，就猛的喊着，用力打他们。后来有点累了，我也知道不能久留了。他们可能也没有想到我会这么猛，就不敢上来。那红毛还一直骂我，我没管他，直接把他们打到角落，丢下桌球棒跑开了。","他们在后面一直在骂，我怕他们追上来，头也不回的就在那疯狂跑着，我的心凉了，真的好害怕，第一次感觉用生命在跑步。浑身很痛，我隐约感觉到右脚的伤又复发了，可是我不能停，我怕，是真的怕。看着自己现在这个样子，觉得好可怜，然后就哭了。他们后面没多久就不追我了，不知道我跑了多远，感觉挺累的。我休息了一下，就偷偷去村医那里找林月了。","我去到村医那时，林月已经在外面等着了。我再次也感受到脚的疼痛，她直接冲了上来，看着我脸上的血迹，她直接抱着我哭了。我抚摸着她的头发说，放心吧，现在没事了。她说，为什么，为什么你要那么傻，打你不痛啊，你不会跑啊。我说我怕，我当然怕，但是我更怕你受伤。之后她哭得更厉害了，我的内心也挺感动的。村医也出来了，说快进来看看吧。我松开了她，说好。楚楚这时也微微哭了，没有往日的大大咧咧，估计也是害怕刚才的事了。","村医帮我看了一下，脸倒是没什么，又擦了药酒，就跟我们聊起天来。她说，唉，竟然被打得那么严重，那帮人有没有人性啊。我说没有办法啊。楚楚就骂，最没人性的是那网吧老板，明明看见他们要打我们，竟然不救我们。林月也恢复了，也说是啊，他一个大人还怕那几个小孩。要是能救我们的话，明峰也不会这样了。我哀叹了一下自己的无能，继续听村医说。","她说，其实不能怪那老板。以前在网吧里有人打架，他帮过。可是后面那帮人叫了一些社会上的人，他被打的挺严重的，就是我给他看的。他跟我说那帮人警告他之后，他就怕了，去他那里上网也不敢收费了。我若有所思的说了声原来是这样啊。本来这个社会上就是充满无奈的，每个人都有自己的难言之处，你不能怪别人太自私，因为每个人本来就是自私的。我知道以后的路，不能靠别人救助，只能靠自己。我内心再次冲动起来，经过这次，我不像以前那么胆小了，那些年少轻狂，热血沸腾的话语刺激了我的血液，我告诉自己我不能再软弱下去。","大概十一点了，村医就准备去睡觉了。我当时就楞住了，今晚去哪里睡啊。我问林月，班主任有没有打电话过来问我们回到没有，他不是说在校门口等我们的吗。她说，没有。我有点生气了，这什么班主任啊，说的是一套，做的又是一套。我说，班主任肯定是睡着了，这么晚了学校估计也关门了。我们现在怎么办啊？村医摇了摇头，说你们这么晚现在要去哪里睡啊。林月就说，我打电话给我爸吧，叫他来接我们，去我家吧。虽然我怕见到他爸时不知道怎么说好，但也只能这样了。我说，那别告诉你爸我被打的事情，说了也解决不了问题，只会让他担心。她说那好吧。林月告诉她爸地点后，她爸就开小车来了。当时她又哭了，说爸，我现在村医那里了。","她爸问，怎么那么晚不在学校？她说爸，我同学为了我受伤了，我们现在村医这里，可是那么晚了，学校都关门了。她爸说，别哭，爸这就来接你。她说爸，那你快来啊。","我赶紧对她说，诶，这么晚了，就别叫你爸快点了，叫他开车慢点吧。她就对着手机说，爸，对了。你开车慢点。她爸说知道了，然后就挂电话了。","后面我们就在那看电视了，村医就说，那你爸到了的时候就告诉我，我去开门。我困了，先睡觉了，到时候叫醒我就行了。我说了声谢谢，然后她就在旁边椅子睡觉了。"],"chars":3094},{"no":"10","title":"林月家的一夜","text":["她爸在半个钟后就赶来了，我说了声叔叔好。","她爸看到我还诧异了一下，说怎么是你啊。我说，叔叔，其实我也是新生，那天只是熟悉一下环境，遇到一些什么事就帮忙了。那天正好就看到你们了。她爸说，原来是这样啊。我暗地里偷笑，她爸真是太好骗了。我也是秉着不伤人心的原则，我总不能告诉他我那天是看到你女儿太漂亮才去帮忙的吧，那样显得我就像是色狼，色狼这个称呼挺不适合我的。","后来，在车上的时候，她爸就开口问我了，说这位同学，听说你为了帮我家月月受伤了，怎么回事啊。我当时就愣住了，总不能说我来了个英雄救美吧。林月似乎看出来了我的难为情，就说爸，其实是今天军训时我差点跌倒在石子上，是他用身体挡住了我，他的手还受伤了呢。她爸就说，原来是这样啊，那谢谢你啊。我尴尬地笑了下，说这没什么。","她爸就问我叫什么，我就说，邱明峰。她爸点了点头，说，不错啊，好名字。我说这都谢谢我爸起的名字。他就问我，明峰啊，你爸是做什么工作啊。我露出一副难为情的样子，我不想让她爸知道我爸是农民工，不想让他看不起。林月就怪她爸，说爸，你怎么那么多问题啊。她爸笑了一下，说得，我女儿现在都嫌我了。我说，叔叔，别这样说。其实林月还是挺爱你的。她爸问是吗。我说嗯。后来她爸又跟我聊了一下和林月的事情，我也是随便敷衍，强调自己和她只是朋友关系。","来到她家小区时，里面挺大的，还有个小公园。林月家就在楚楚家旁边，也就是一栋701。上去后，她妈就开门了，我说了声阿姨好。然后就进去了，估计她爸也和她妈说了这件事了。她妈很客气地说，进来吧，随便坐，那里有水果。楚楚，你也来啦，快进来吧。楚楚笑着说，阿姨，不用了。这么晚了，没有什么事我先回去了。她妈就说嗯，那好，有空过来玩啊。","楚楚走后，我和林月感觉有点挺尴尬的，毕竟这是我第一次在女生家过夜。林月就跟她妈说，妈，我同学今天晚上要在我们家过夜。你帮他在我房间铺好被子。她妈显然是误会了，怎么，这是你男朋友？我赶紧解释说，阿姨，你误会了。我只是她同学而已。她爸坐在那看电视，说，看你想的，人家就是那个帮我们家月月的那个，因为太晚回不了学校，所以才在我们家住一晚。她妈说原来是这样啊。然后就走了，林月就跟我说，我先去洗澡了，等下我就帮你拿睡衣。我说嗯。她说，那你先在那坐吧。","我就坐在那里看电视，气氛怪尴尬的，这时候她爸就问我，明峰啊，月月在学校还好吧？没受欺负吧。我说，她在学校还好啦，就是这几天要军训，挺热人的。她爸就说，哈哈，真应让她吃点苦，不能总惯着她。我说是啊，是啊。她爸又问我，叔叔偷偷问你一下啊，今天晚上怎么那么晚还在村医那里，看病不用那么久吧。","我心里凉了一下，原来是条老狐狸啊，我还以为这么好骗呢。我说，其实确实是去看病了，只是后面回学校时遇到几个混混，我们就跑了，跑了很久。他有点惊讶地看着我，问那我家月月没有受伤吧。我说没有，我们在不远处看到他们就害怕的跑了，后来他们追了上来，不过后面就没有追了。他说，晚上是挺危险的，没事就好。以后看到这种人，要快点跑。我点了点头。我说，叔叔你可不要跟林月说啊，不然她会怪我的。他说不会的。后来他就看了一下新闻，我觉得挺无聊的。","林月洗完澡时就走出来了，现在她穿的是一套粉红色的睡衣，然后丢了一套睡衣给我，说先去洗澡吧。当我看到她时，眼睛楞了一下，就这样看着她，还吞了下口水。她就骂我，看什么呢，还不快去洗澡。我说哦哦，我现在就去。她爸偷看了我一眼，然后也没有说什么。我进到洗澡间时，还嗅到了淡淡的清香，我很贱的说了声，好香啊。我冲洗了一下，这时候我的手已经包扎了，不能见水，我就用一只手搓，抹了沐浴露之后，我就哼起了歌，这是我的习惯。今天够烦的，唱着歌心情也舒畅了。","林月就在外面敲门，骂我，洗个澡还这么吵，唱的那么难听。我说，我乐意，怎么说我唱歌还是可以的，你懂不懂得欣赏啊。她说，得了，你快洗澡吧。洗完澡后我吹了一下头发，然后和她爸说，叔叔，那这么晚了我先睡觉去了。他说嗯。","我小心翼翼地走到林月的房间，里面是很多粉红的东西，床上还有个小白熊。她的书桌上放着很多可爱的东西，还有个台灯，有本好看的笔记本。我进去后，她就在那玩电脑，滴滴滴的响，还在那里笑。可能她也听到开门声了，就说鬼鬼祟祟干嘛，洗完澡了啊。","我说，嗯，洗完了。你在玩什么呢。她说，和楚楚聊天啊。这时我就靠近去看了。但是只能看到一点， 她发给楚楚说，今天搞得我都脸红了。楚楚回她，是吗？嘻嘻。","她说，是真的，心里挺紧张的。她看到我已经靠在她耳边了，就骂我，你靠那么近干嘛。怎么可以偷看人家聊天的，真不要脸。","我说，我这不是看一下吗。对了，你不是说帮我申请qq的吗。","她说，对哦，那我现在帮你申请一个。然后给楚楚发了个，明天再说吧。","楚楚也说嗯，那晚安。她关掉窗口之后，就开始帮我申请qq了，她说，嗯，你按照这里输入一下。","我说，那你转过去，不要看我密码。","她说哦，反正我又不稀罕看你的密码。后面她找了几个，都说不好。","我就说，随便找个就可以了。她说不行，找个九位数的才好。终于找了几个九位数的，我就选了一个，她也说这个好。她就加了我，帮我弄了一下空间，跟我说了一下怎么玩。我就埋怨她，干嘛用弄得粉红色的，像女生那样的，我可是男的。她说，这个很好看，就用这个。我拗不过她，就不跟她吵了。","我又设置了密保，设置了一个问题，我喜欢的人。答案：林月。我害怕她看到，心里就很紧张，她还问我好了没有。我说等一下。设置好了之后，我们就准备睡觉了，她说，等一下，我先发条信息给班主任告诉他情况。我说嗯。","发完之后她就关灯了，我就想跟她开玩笑说，你不怕晚上我爬到你床上啊。可是我还是止住了，我们关系还没到那个地步，如果说出这句话够尴尬的，而且可能会被她误会我是随便的人。我就躺在那里想着今天的事，这时她就问我，明峰，你睡着了没有。我说，还没有，睡不着。她说，今天你为什么那让我们先跑，你不怕啊。我说，我当然怕了，可是你们是女生，我更怕你们受伤。我一个男生没什么的。其实我有种想告诉她我喜欢她的冲动，但是我不能，我怕她拒绝我，怕她不理我了。","她沉默了一下，说，今天谢谢你。我说嗯。她说了声晚安就睡了，我想着今天被打时的情景，又愤怒起来，我告诉自己以后不能再让人欺负了。想着后面不久也睡着了。"],"chars":2522},{"no":"11","title":"返校","text":["第二天醒来的时候，感觉身体已经没有昨天那么痛了，脚也没有那么肿了。林月就趴在她床上看着我，我就坐了起来，隐约看到了她的，伴随着她的呼吸诱人的晃着，我的呼吸也开始有些急促，下面立即硬了，看的我有些受不了了，赶紧往一边看去。","我说，你看我干嘛，我昨晚睡觉应该没打呼噜吧。","她说，谁说我看你了，我是看我的被子，看看你有没有流口水。她还夸张地说，昨晚你真是吵死了，一直打呼噜，还说梦话了。","我心里慌了一下，问她，昨晚我没有说什么奇怪的话吧。她说嗯，让我想想啊，昨晚你好像叫了我的名字，然后我就醒来了。我暗想难道她知道我喜欢她了，我害怕的问她，那我还说了什么。她看我一副紧张的样子，立马忍不住笑了起来。我才恍然大悟，我说好啊，你竟然耍我，看我怎么收拾你。","说完我直接就起来去挠她，对于女生你不能打，又不能乱摸，挠痒是最好的选择了。","我挠的她直笑，她就向我求饶，说我不敢了，放过我吧。然后就躲进被子里，露出个头，看着挺可爱的。我说，算了，就放过你这一次。看你下次还敢没。她嘟着嘴说哦，不敢了。然后我们就出去洗漱了，吃早餐时已经有十点半了。楚楚现在家，林月就上q发条信息给她，叫她过来。我们换了衣服，楚楚就过来了。今天林月穿的是超短裤和白色t恤，上面还有可爱的服饰，她本身就苗条，这样一搭配就有点性感了，我不由的往她腿上多瞄了几眼。而楚楚穿的是黑色的t恤配超短裤，把她的大大咧咧显了出来，有种可爱爽朗的感觉。而我的衣服在昨晚洗了之后也干了，我穿的是运动裤，还有黑色的短袖t恤。我自我感觉蛮好的，对着镜子自恋的说，又变帅了。今天又是美好的一天。","来到学校时，初一的军训很久了，有几个调皮的还被教官用皮带打了几下，想起昨晚被打得情况，看着我就觉得痛。我们跟班主任报告了一下，他就说让我们休息去了，我们不用军训了。想到这里，虽说这个班主任长的比较大叔，但是还是挺不错的。一天下来也没有什么事情发生，觉得挺无聊的，顶多就是一些男的去聊一些女生，这让我看着很不爽，反正我就是觉得这样的男生真贱。不过我也不想多说什么，经过昨晚的事情，我觉得还是低调点好。这个星期下来，班上的同学都晒黑了，可想而知军训是有多痛苦，个个哭爹喊娘的，上楼梯都成问题了。我就暗自在那庆幸，不仅不用军训，还有美女陪在左右，这是一件多么幸福的事啊，真爽！","下午的时候，我们觉得无聊，就坐在了树下的草坪上，因为教室和宿舍实在是太热了，而且如果在那是有多么扫兴啊，还是这里好。楚楚去小卖部买了三杯八宝粥，我们就坐在那里聊天。","楚楚不怀好意的笑着说，你们两个趁着我去买八宝粥有没有做什么坏事啊？","林月害羞的低下头，我说你也想太多了吧。哪里有说什么。我们就是聊了一下你怎么那么慢，难道半路被哪个帅哥截住了。","楚楚说，才没有呢，这个学校帅哥少啊。","林月就说，是吗，你不是自认为你前面这位挺帅的吗。楚楚挖苦我说，算是挺帅的，不过在我男神金贤重面前，他长得就有点小白脸的感觉。而且似乎被你这个大美女迷倒了。","我就不乐意了，说楚楚怎么听着你那么嫌弃我的样子。韩国那种是整过容的好吗，不然你以为韩国明星都长那么帅啊。我不过就是比别人白一点你就说我是小白脸，忘记了昨晚是谁救了你了吗，你见过那么勇敢的小白脸吗。","楚楚说，好吧，昨晚谢谢你。我也就随便说说而已，你至于那么较真吗。","我说，我也是随便说说而已。这时，楚楚就问林月，诶，月月，昨晚明峰真在你家睡觉啊。","林月淡淡的点了点头，说是啊，怎么有什么事情？","楚楚就说，看你们这才认识多少天啊，他就在你家过夜了。啧啧啧，这关系好不一般啊。","我说，你韩剧看多了，在昨晚那种情况只能这样了。再说我们又没怎么，只是朋友而已。","林月没好气地说，楚楚，早知道你这样想让他住你家得了。","楚楚一脸恐惧地说，别了，要是让我妈知道我带一个男的回家，那还不得吃了我，我妈最反感我谈恋爱了，哪像叔叔阿姨那么好，尊重你的选择，我就苦命啊。","林月就笑了，说楚楚，你是不是思春了。楚楚说才没有呢。我说楚楚，看来你生活在水深火热之中啊。 其实早恋也并不是坏事，有时候反而会让人更成熟。","楚楚感慨说是啊，这些谁都懂，可是老师和父母都是老顽固啊。硬是要逼你学习，等你毕业后又逼你找女朋友，还问你怎么还没有找到女朋友。","我就呵呵呵的笑了，这实在是矛盾，老师总是在吹早恋的危害，在我看来是他们寂寞了，看不得别人亲密，真是贱啊！！！我们三个就坐在草坪上聊天，任凭风拂过我的脸，林月的头发吹到了我的脸上，好香。让我不禁闭上眼记住这味道，想让她永远埋在我的心里，化作一丝丝的回忆。我不知道自己是不是因为外表才喜欢她，毕竟美女是男的都爱，但是和她在一起的感觉真的很好，虽然说不出哪里好，可就是没有人可以代替。她的发丝中飘散着一种清淡的玫瑰花香，柔顺和细腻，使人仿佛处在一个梦的童话世界。","她用手整理了一下头发，尴尬地说不好意思啊。我说，你的头发有种玫瑰花的清香，好好闻。她脸微红了一下，说是吗。我说嗯。我可能也觉得刚才闻她头发实在是有点失态了，就赶紧道歉说刚才实在不好意思，可是你的头发实在太好闻了。要说一个女的不虚荣那是假的，每个人都喜欢别人的赞美，但最喜欢的是真心的赞美。林月开心地笑了一下，然后说不出话来。楚楚很简单的收了尾，说看你们，头发好闻至于那么多感慨吗，这就聊起来了，真是佩服。还是想想今天下午吃饭的问题吧，我实在受不了食堂的饭菜，都没怎么有油和盐的，一点味道都没有。鸡肉基本上都是鸡头什么的，瘦肉里尽是肥肉，这哪里是人过的日子，简直连猪都不如……啊啊，好怀念我妈的饭菜啊！","我说，知道现在你妈是多么伟大了吧，这学校的条件就这样，将就一下吧。我暗想大小姐就是大小姐啊，这么挑剔，虽然我也抱怨过。不过家里的经济条件不容许我改善伙食，实在是无奈，有时候这就是现实！","林月也抱怨说，这学校的饭菜确实很难吃，啊姨给粉的时候都不带手袋的，看起来就觉得恶心了。","我说，这个确实是，我也挺反感的，不过习惯就好。上天真是不公啊，我们明明是来学校学习的，可这明显就是来找罪受的，学校总是说哪个学校成绩怎么样，你也不看人家伙食怎么样，只能说我们把大部分精力荒废在抱怨学校上了，有时候我觉得抱怨其实也无济于事，反而让自己心里不平，还不如忘却它，适应它，去做自己想做的事。我们三个就很嚣张地在那破天荒的高谈阔论这个学校的环境是有多差，领导却吃的那么好，这就是差别啊……想起今天下午的晚餐问题，我就是头疼，我实在受不了啊，这谁受得了啊。虽然平时在家没怎么有肉，但起码吃的香，看的也爽啊。","正当我们抱怨的时候，一个熟人走了过来，旁边还有一个不知名的陌生人。——是她，叶琳姐。"],"chars":2666},{"no":"12","title":"叶琳姐的宿舍","text":["叶琳姐缓缓走了过来，我当时显然是惊讶到了。我仔细地打量着她，如今已经一年多没见了，叶琳姐的风格也不像是小时候那么小屁孩样子了。","她今天穿的是一件典雅的蓝色裙子，扎着马尾，脚下是一双蓝色的高跟鞋，手上还带着一个可爱的手链，不贵也不便宜。我记得这是她上初一时我和她去逛街买的，却没想到她还留着。","我微笑地说，叶琳姐，一年多没见，变得可漂亮了。她银铃般的笑声回荡在我耳边，空气中夹杂着淡淡的茉莉花香，我一直很喜欢这个味道。","她说，你嘴还是那么甜。来学校那么久也不来找我。","我说这才两天呢，才多久啊。不过我正准备今晚找你的，没想到你自己来了。","她郁闷地看着我，说好吧！不过你不用军训吗？","我得意的笑，说不用。她问我为什么，我就跟委屈地告诉她我受伤了。","她没好气地假装说活该，又问我现在怎么样了。林月和楚楚站在旁边实在是有些尴尬，楚楚就用手戳了我一下，我才楞了一下想到还没有介绍呢。","我说，林月，楚楚，这是我很好很好很好的叶琳姐，你们也叫她叶琳姐就可以了。","楚楚就说，你至于强调那么多次很好吗。","我嘿嘿一笑，说强调一下而已。林月和叶琳姐对望了一眼，然后叶琳姐走上前，伸出手说，你好！我是李叶琳。","林月也微笑回答，学姐你好，我是林月。","我隐约觉得在空气中嗅出了一股火药味，可能林月还没有喜欢我，但是在一个美女面前哪个女生想示弱，况且我和叶琳姐的对话就像是秀恩爱，这让她怎么受得了。虽然很贱，但是我就喜欢这么贱。看着两个美女争风吃醋，是男的肯定笑翻了，但我还是强装镇定，说对了，叶琳姐，这是？叶琳姐就回答说，这是我同桌，叫徐兰。她说了一声大家好就沉默了。","我猜想她应该是比较内向的，打扮也比较普通，长得也是一般般，但是那种比较惹怜爱的那种，一副楚楚可怜的样子。不过在叶琳姐这么文雅有气质的女生面前，谁受得了，都不知道自卑到哪里去了。话说这世界就是这么不公，有些东西你永远也得不到，老师叫你努力学习，也许是对你的一种安慰，想要你忘记这沉痛的现实，爱情就是一盘散沙，落散的是爱情，留下的斥痛的回忆，忘不掉，吹不走，回不去。","我说，叶琳姐你们不用上课啊？她说我们体育课啊，我这不是来看看你有没有军训吗，如果让你在那暴晒，估计回到家你妈肯定认不出你来了。你啊，在家就是大少爷。","我笑了，就我这穷屌丝还大少爷，真是可笑，我自嘲的想到。虽然家里不富裕，但是经济上还过得去，也不用做什么家务活，比起其他农村孩子突然觉得自己有些幸福了。","我说，这么热的天真是要人命啊。楚楚就开玩笑说，明峰，你真是太伟大了。还好有你在，不然我们肯定被晒了。我说一边去，我其实也挺想军训的好吗。我这不是身不由己吗。叶琳姐捂着嘴笑着说，明峰，得了。就你那小身板，偷懒还来不及，还主动军训。我又不是第一天认识你。其实经历了这几天的事，我觉得很有锻炼的必要，可是也只是有一点决心而已。","下午的太阳依旧是那么强烈，九月的季节却没有凉爽的气息，空气中弥漫着是浓浓的燥热感，令人难以窒息，浮躁不安。即使是心静的人也会流汗，我看着叶琳姐脸上也滑落了一些汗珠，她用纸巾轻轻拂去，有种古代美女的感觉。我说，叶琳姐，你们在这等下，我去小卖部买些冷饮来，这天气实在是太热了。她就得意地说，那好吧，你竟然执意要去，那我就勉强接受你的好意了。我嘻嘻一笑就走了。楚楚说，那小快点啊。我说遵命。","去小卖部其实不远，走在路上我低着头，防止太阳射在我的脸上，感觉浑身衣裳已经湿了。刚才四个女生在场实在让我受不了，尤其林月又是我喜欢的人，而叶琳姐就像女神般的存在我的心里，我的心不由地纠结在两个人中。来到小卖部，我暗自打量了一下，货物摆的整齐，分类明显，有前后两个门，售货员是一对夫妇和一个上了年龄的大婶。我老远就看见冰箱了，打开时迎来一阵清凉，我很享受地停留住了，真想就这样不关了，虽然很贱，但是我就喜欢这么贱。我要了五杯凉粉，装上袋子付了钱就离开了。付钱时大婶的态度很好，还和我聊天。","我回去时却诧异的发现叶琳姐她们已经聊的很嗨了，我艹，这是什么情况？我把凉粉一一递给她们，都一副很享受的样子。","林月就开玩笑说，谢谢。真不错，有这么一位跑腿男生真是幸福。","叶琳姐也说，加油哦，明峰，你很有当跑腿的潜质。","楚楚更是直接说，本楚楚小姐正式封你为2007年度最佳的跑腿男生。","瞬间全场大笑，留下我很不爽地发着闷气，我说怎么你们合起来欺负我一个人，我一个男生被你们欺负。这传出去我怎么做人啊。叶琳姐就摸着我的头发，笑着说，乖，姐姐给你糖吃。我假装生气地说，你才是小孩子呢。叶琳姐可能也猜到我是假装的，四人依旧没有停止笑意。只有叶琳姐安慰我说，好了，不拿你开玩笑了。看你刚来，我就请你吃顿饭吧。","我切的一声，就食堂的饭菜吃的也没有意思，还是算了吧。叶琳姐就故作悬虚地说，可不是那里哦。我眼睛顿时放亮了，学校上课期间又不能出去，那还能怎么样，难不成请假出去，那实在太浪费时间了，老师肯定也不会批准。我一脸期待地说，叶琳姐，那在哪里吃？她嘿嘿一笑，说去我宿舍。后来她才解释说她大伯在这教书，她就住在教师宿舍。我若有所思的长长哦了一声。","叶琳姐对徐兰说，兰，那这样你先回去吧。她嗯了一声就跟我们告别了，看得出她和叶琳姐关系也不是很好，不然也不会叫她走。叶琳姐朝林月看了一眼，说那你们也一起来吧。林月点头说了声嗯。然后我们就去叶琳姐宿舍了。","叶琳姐宿舍不是在食堂三楼那里，而是在小卖部右边的一栋三楼宿舍，她在二楼最左边。楼前是种了几颗高大的不知名的树，没有花，也没有果实，面积大概有一百平方米。树的尽头就是教室，我们上楼的时候还看见几个体育课在这乘凉玩爽的女生。风吹过，实在是一种享受。","我们来到叶琳姐宿舍，里面传来了一阵茉莉花香，看来她也很喜欢这个香味。因为实在没有地方，我累得坐在了床上。大大吸了口气，心里不禁充斥着青春的热情，要是只有叶琳姐一个人多好啊，当然我也只是想想而已，她一直把我当弟弟对待，我不能伤害她，越是自己喜欢的人越是害怕她的眼泪，我怕她会恨我一辈子。我赶紧摇摇头，不去乱想。"],"chars":2421},{"no":"13","title":"家庭主妇叶琳姐","text":["我不再继续想下去，我环顾了四周，只见宿舍门旁边摆放着一张书桌，放着一些可爱的小玩意。上面还有一本书，书桌下面的柜桶也整齐地摆放着一些书本。宿舍面积并不大，厕所和洗澡间是一起的，还有一台电视机摆放在一张桌子上。床靠着窗，床上挂着蚊帐，可见晚上如果没有蚊帐是多么可悲的一件事，那蚊子就大饱口福了。在厕所前面就是一个小型的厨房，叶琳姐开始下厨了，就叫我们先看电视。因为房间只有两张凳子和一张书桌凳，我们就坐在那里看起了电视。","我说，叶琳姐，没想到你还是家庭主妇啊。","叶琳姐很自豪地说，那是，也不看看我是谁。","楚楚很直白地说，我一点都不会煮菜，我妈从来不教我。明峰，你会吗？","我摇摇头说不会，这是你们女生的事吧？我一个男生学什么做菜啊，我又不是新东方的。","林月和楚楚呵呵地笑了，叶琳姐就说，林月，楚楚，他这样是因为太懒了。什么这叫女生的事啊，要是有个会做菜的男生多好啊。啊姨用心教他都懒得学，真是懒得无可救药了。我人畜无害地嘿嘿一笑，说过奖了。她们纷纷露出一副鄙视的神情。","楚楚花痴地说，唉……以后我一定要找个会做菜的男生，不然我们两个肯定得天天出外面吃了。","我说，那楚楚你把我淘汰了啊……","楚楚假装很可惜地说，是啊，谁叫你不会做菜。况且你都有喜欢的人了，我是没有希望了。","我真怪自己嘴贱，竟然问这样的问题。叶琳姐笑着说，是吗？楚楚。那我是不是应该祝福你啊……明峰。对了，楚楚，是谁啊？","楚楚瞟了林月一眼，林月瞬间脸红低下了头，玩弄着手指。楚楚说还能有谁啊。叶琳姐淡淡笑了一下，隐约露出一丝忧伤。虽然楚楚也经常这样开玩笑，但是现在叶琳姐在这，气氛一下尴尬的停止住在这瞬间，我的心跳的很快，大脑里回想着刚才的事情，我害怕被林月知道我喜欢她，我还没有勇气向她告白。我的呼吸紧促了，我想这如果是一场梦多好。","我解释说，叶琳姐，你别听她乱说，我可是很单纯的。叶琳姐侧着头看着我说，是吗？我忙说嗯。楚楚也意识到了什么，赶紧笑着说，看你们都当真了，我开玩笑的。我也一脸无辜地说，我都还是单纯的小男生呢。三个女生顿时摆出一副想吐的表情。我也不再继续开玩笑，因为这会显得我就像是逗逼，有时候玩笑开过头了，就是显得太傻逼了。我摸着肚子说，叶琳姐，菜好了没有，肚子好饿啊。叶琳姐说快好了，你们先洗一下手吧，厕所在这边。我往叶琳姐耳边靠近了一下，闻着菜的香味，一副很享受的样子，感慨这菜实在太香了。叶琳姐有些感到不自在了，说快点洗手去吧。我很贱说了声嗯，然后屁颠屁颠的去了。","一共就三道菜，一份青菜，一份猪肉炒豆角，最后一份是鸡蛋汤。菜都上齐了，大家快试试我的手艺吧。因为没有多余的桌子，就用两张凳子拼在一起，然后我们坐在床上吃。","我说，塔搭一嘛。然后就拿起筷子尝了起来，放在嘴里细细的嚼着。林月她们没有开动，叶琳姐就紧张希希地问我，味道怎么样？我露出一副难为情的表情，说有点咸。","叶琳姐啊的一声，楚楚就说咸你还吃。","叶琳姐赶紧就尝了起来，说挺好吃啊。哦，你原来是骗我的啊，那你既然嫌弃就不给你吃了。我赶紧陪笑道，我这是开玩笑呢，叶琳姐做的菜色香味俱全，火候和起锅都恰到好处，真是不错。我实在太爱吃了。没等她同意，我直接就开吃了。要说这女生就是一种奇怪的动物，听到好听的话瞬间就变淑女了，当然那个人应该对你有点感觉的，不然无论你说什么好听的话都是没有用的，这是我长期以来总结出的深刻道理，值得天下的百姓借鉴啊。叶琳姐很满足的说了声，是吗，好吃就好。","林月她们也开动了，我就好奇地问，叶琳姐，难道你是知道我们要来，专程煮够那么多饭的？还准备那么多好菜。","她呶着嘴头朝我点了一下，说你到想的美。原来我这是为我大伯煮的，他饭量很大的。晚上他都是回家的，我就住在这里了，中午他也基本是回家的，有时候来不及就来这里吃午餐。今天他还打算来吃的，结果反倒是让你们吃了。我只好发短信告诉他去食堂吃了。","我哦了一声，心想她大伯我真心没有见过，就算她家我也没有去过，实在是陌生。一想到她大伯有时候中午也会来这里吃饭，我就觉得不爽。孤男寡女共处一室的，要是她大伯是个色狼，猥琐大叔怎么办？不行，这绝对不行，我一定要问清楚先，保证叶琳姐的安全。","我试探性问她，你大伯经常中午在这吃吗。她说偶尔而已。那你大伯教什么的？我问。她说，语文啊，他可是很有文化的，懂的道理也很多，还经常跟我讲故事呢。我真的很佩服他。听到这里我就放心了，从种种现象来分析，他大伯不是色鬼，鉴定完毕。","楚楚就催了起来，你们再不吃菜都凉了。","林月很可爱地说，叶琳姐，你做的菜真好吃，我很喜欢。她回答说谢谢，喜欢就好。","我也说，林月，你要是喜欢就多吃点。说完我还把鸡蛋夹在了她碗里，瞬间我就感觉三个人的眼神都不对，看来现在是三个女的争风吃醋了，情况很不妙啊，女生真是难伺候，我无限的感慨青春的“悲剧”。我机智地赶紧每人碗里都夹了一块鸡蛋，陪笑着说，姑奶奶，你们都吃好喝好啊。她们异口同声回答，这还差不多。脸上却布满了满足和欢笑。我当时就觉得很无辜，摆出一副委屈的表情。林月就学着叶琳姐地口吻是，乖，明峰。来，姐姐给你吃肉。直接上来却是一块大肥肉。还说你那么瘦要大补才行。我最讨厌肥肉了，那油腻的感觉不由地让我心里想吐，我一脸嫌弃地叫她拿走，我讨厌吃肥肉，再说有这样补的，最起码得走鸡汤啊。","她就嘟着嘴说，好心当做驴肝肺。我想我他妈的又怎么了，这还惹你生气了，我不喜欢吃是你硬是要给我吃，这又怪我。女生真是要人命啊！我心里默默地祈祷我还能继续活下去，真是上天的恩赐。我夹起肥肉硬是往嘴里塞了进去，那恶心的味道立即回荡在我的胃里，条件反射的想吐，不过今天我也要硬撑住了。","我说，干嘛生气啊。我吃还不行吗，我知道你也是为了我好。","我感觉脸都快有点抽筋了，脸上的肌肉已经不是我可以控制的了，我皮笑肉不笑地抽搐着，实在是难堪。楚楚和叶琳姐就在旁边捂着嘴偷笑，就好像我们像是吵架的情侣，看到男的受罚实在是一种乐趣。","最后我的表情实在是逗到了一种境界，楚楚放声大笑起来，林月低着的头也渐渐抬起来笑了起来。这实在是受不了，这怎么能让人受得了，我直接冲向厕所，呕了出来，根本就咽不下去，整大块的肥肉也只是被我嚼的有些碎，真心咽不下去，看来爱情的力量还不够伟大。我算是明白了，原来今天她们在我去小卖部时就已经商量好了的，我算是看透了，叶琳姐这么快就胳膊往外拽了，真是可恶，有机会我一定要推到她，好好虐待一番。","我问她们，你们是不是一开始就计划好整我了？叶琳姐还假装迷茫地说有吗？林月，楚楚。她们纷纷摇头。我说你们这么好的演技不去演戏实在是可惜啊。说不定本年度最佳女主角就是你们三个了。林月就说，谢谢夸奖。楚楚也是一副得意地样子，说本小姐可没有那个兴趣去拿金马奖。还摆出很不屑的样子。这时也吃的差不多了，她就叫我去洗碗。我实在是生气了，她们做了太过分，有没有考虑下我的感受，开玩笑也太过头了吧，我就坐在一旁看起来了电视，生着闷气。叶琳姐收拾了一下碗筷，就坐过来了，她说，真生气啦。我说没有。眼睛看着电视。楚楚她们不敢吭声，因为她们知道我是真生气了。","我随机按了下台，就看见一个讲家庭闹矛盾的，男的正安慰女的，我跳过了。","叶琳姐马上抢了遥控，说这个多好看啊。然后学着电视的话在我耳边说，老婆，你别生气了。以后我再也不和你乱开玩笑了，原谅我好不好。以后我帮你煮饭，洗碗好不好。你就原谅我吧……","我确实心软了，这么一个美女在我旁边实在让人抵不住诱惑啊，对美女生气实在是可恨啊。我转过头看着她，别说了，我才不是你老婆。说完自己也笑了。林月也向我道了歉，她们也保证不捉弄我了，我心里挺安慰的。她们说只是为了考验我是不是那种好男生，还是色狼。实在鉴定之后……各占一半吧。我嫌弃的啊了一声，说我哪里像是色狼了，我这么辛苦我容易吗。她们就说，得，你是好男生行了吧。我也不再说什么了，后面我们也打算离开回宿舍洗澡了。"],"chars":3164},{"no":"14","title":"不一样的夜","text":["我们离开了叶琳姐的宿舍，此时已经是五点半了，军训早已经结束，烈日却没有丝毫退减的意思，校园里也热闹起来，很多人都在树下聊天。","新生的晚上不用上课，大家自然不想那么快洗澡，想把那洗澡的那凉意留的晚一些。我们也找了少人的树下聊天，聊着一些无聊的事情。林月和楚楚还关心地问我，腿好点没有。我说没有什么大碍了。我也正值发育期，骨头正在生长，所以恢复的比较快。呃……就是那天晚上被打的还有些酸痛。我悲叹地诉说着。","林月可能心里也不好受，觉得挺对不起我的。她说，那要不要我帮你揉揉。对于美女的要求，我当然不能狠心拒绝了，其实心里早已小鹿乱撞，乐开了花。我说，那好吧。她先是帮我揉揉肩膀，我能感受到她手里的温度，只因隔着一层衣服。她用的力很小，她的手实在是小巧，揉捏的让我心跳的快，呼吸也有些极快。我很紧张，努力控制自己呼吸带动身体的颤抖，可是我觉得氧气不足了，就不自然的抖动了一下。她问我舒服没。我心里有鬼的点了点头。","楚楚就嘟着嘴，心里不平衡地说，你倒好，挺会享受生活的啊。我很猥琐的笑了一下，说这叫品味生活的乐趣。她说，月月从小到大都没这么伺候过别人呢。你倒好。","我说我这也是为了她才受伤的啊。聊起天来，我心里的不自在褪去了一些，我回头看了一眼林月，我们眼神就在瞬间对上了，她静静地看着我，充满温柔的神情立即调动了我的呼吸。","她呆滞的问我，看我干嘛。我微笑着对她，心里不免有些心疼，问她累不累？她可爱的哦了一声。","楚楚用手托在下巴，无聊的看着树叶，沉重地叹了一声好无聊啊。月月别帮她揉了。林月似乎没有听到，我就说不用揉了。她没有停止手上的动作，反而还帮我揉背，她刚用力，我顿时本能的往后极速转动，我是怕痒的，尤其是腿和腰部非常敏感。她吓了一跳，低着头眼睛往上看着我，问你干嘛突然转过来啊。","我不好意思地说我怕痒。不用你揉了。楚楚就笑我，你一个男生还怕痒啊。我无语的憋了下嘴，说这跟性别有什么关系，我天生就是这样，不服你找我妈去。我也不想啊。她说哈哈，那以后挠你一定很好玩咯。 我说，别，我怕你还不行。","林月说楚楚，不行，我们要惩罚一下她，害得我帮他揉的都累了。看来林月也是一个贪玩的女生，比起楚楚的大大咧咧，她是比较可爱，随和的一种。","我说，林月，是你自己揉的，又来怪我。她耍赖地说，我不管，谁叫你要我揉那么久的。我知道肯定阻止不了她们了，果然她们突然就上来挠我了，我算是丢脸丢到家了，又被女生欺负。林月要来挠我，我就用手抓着她，可是楚楚就突然上来了，我的腰左闪一下，右闪一下，嘴里发着控制不了的笑声，浑身实在是难受的痒痒的。","我说，别挠了，欺负我很好玩啊。她们得意的说是啊。我就假装凶猛地说，我一个男生难道还怕你不成。都说以退为进，以进为退，进攻是最好的选择，我直接起身朝林月挠去，可耐她没有反应，根本不怕，还嘿嘿笑了下。但是我却摸到了她腰上的肉，皮肤的接触让我的呼吸麻痹了，不知所措的看着她。这时我也止住了笑声，突然的安静总让人觉得奇怪。林月不自在的看了我一眼，我心里砰砰的跳，我害怕她生气，怕她觉得我占她便宜了。就不耐烦说道，得了，别玩了，回去洗澡吧。楚楚没有明白，却还上来，被林月说了一声之后也止住了，还说好吧，今天就放过你。我说快点洗澡吧，今天晚上还要去教室呢，听说还有班会呢。她说，好吧，月月我们回去洗澡吧。","林月挤出一点微笑，隐瞒刚才的不自在，说明峰，你身上那么臭，赶紧去洗澡吧，我们先走了。我把衣服放在鼻子不通闻了一下，说哪里臭了？她吐了下舌头，然后拉着楚楚的手快步的走了，甚是可爱。我开心地微微一笑，心情愉悦的离开了。","晚上来到教室时，已经是六点四十分了，因为现在还没有正式上课，所以老师管的不是很严，再说我们才刚上初中，也需要时间过度去适应。从这点来看这学校还是挺好的。教室门口袭来的是浓浓的热气，带着女生身上特有的汗气，有点闷闷的感觉。","教室里坐的人有很多人，有几个在外面树下乘凉。唯一几个淡定的都是新选的班干和学霸，我无法想象她们是如何做到这般看破红尘，本人实在是佩服，她们能活下去真是一大奇迹。林月她们还没有来，这女生就是磨蹭。我仔细打量了一下班上的情况，一共47人，分四组，就排，有一个人单独坐一张。而我就坐在讲台往右数的第三组第三张。讲台上摆放着一些粉笔，只有一块大黑板贴在墙上。黑板上面还贴着“勤奋进取，乐学多思”，有一个小房间放垃圾筐的，没有厕所实在可悲，只能到教学楼前面一百米处的公共厕所里。墙壁上还依稀可以看到一些名言警句。","同学们在这时也聊的很嗨，重点班原来也就这个样啊。猥琐这家伙也不知道滚哪里去了，脚马马却在座位和旁边的一位脸上长有青春痘的女生擦出了火花，我算是认识他了，这家伙品味那么低。不过不能怪他，换做是谁，长成他这样的也会着急啊，近水楼台先得月吗，他也就将就将就了。","我警惕的搜索这个班还有没有美女，可是也没有看到什么比林月她们好的，唯一的几个长的好看一点的是学习委员温可鑫，扎着可爱的马尾，瓜子脸的脸型带有几分美女的气息，穿着白色的衣服，配着运动裤，我看过去时她正挺着腰认真的看书。我欣慰的笑了一下。她是属于文静的类型，但是我对学霸实在没有兴趣，而且也不想打扰她，再说林月都还没有追到呢。","还有一个长得好看一点的，是一个留着平刘海的女生，她很安静地坐在那里玩着手机，没有男生搭理她，也许是因为她的表情实在太冷酷了吧，或者说她对这个班的男生根本提不起劲，这班的男生长得实在一般。她今晚没有扎头发，在电风扇的吹动下宛若飘动的蝴蝶，她的脸是属于小巧的那种，最好看的是她的眼神，充满着诱惑力，有点像照片上那些非主流清纯美女的风范，以我多年看美女的经验告诉我，她应该有一米六，和我差不多高。我咽了下口水，实在是受不了，可惜了，可惜了。我已经有喜欢的人了，要是现代也可以三妻四妾该有多好，我曾无数次的幻想穿越到古代，却从来没有实现，真是遗憾啊。","我趴在了桌子上无聊的感慨这世间的美女真是一种祸坏，所谓红颜祸水大概就是这个意思吧。好吧美女都被高富帅抢走了，剩下的屌丝谁给他们勇气活下去啊。我庆幸林月现在没有喜欢的人，我的机会还是很大的。突然，有一个人拍了我一下，我抬头一看，竟然是学习委员温可鑫，我有些郁闷为什么她会找我，糟糕该不会喜欢上我了吧。呵呵，我也只是自恋想一下而已。人家三好学生怎么能和我这种懒散的人一起。","她轻轻抿了下嘴，眨巴眨巴眼睛，甜甜地说，上官明峰同学，今晚各个班开班会，老师说你和班长组织一下，尽量搞得开心就可以了，不过不能闹的过火了。还有主要就是以促进同学间的交流为主。","我说，怎么现在才跟我说啊？我都没准备好。","她有点抱歉的说，不好意思，因为下午没有看见你，所以才……我说，好吧，那等我想一下流程。她说嗯……如果不介意的话，我这里已经写好流程了。","我惊讶的看着她，看来她做事蛮周到的嘛。我说那行，把流程给我，我这就看一下。她乖巧的点了点头。她从座位拿来流程稿，她字迹清秀，书写温柔，第一眼就能感觉这是一个有修养的女生。她显然有些紧张，我们一问一答的形式也让我有些厌烦了，虽说对方也是一个美女，可这样有隔膜的交流真是让我受不了。我说，不打扰你了，我自己看吧，你不用解释给我听了。她嗯的回答，说那我先走了。她走后，我自己就认真的看了起来，第一次遇到这种事情一定不能搞砸，所以我要努力做好。想到等下要主持，心里还是抓了一把汗，挺紧张的。不知何时，林月她们已经来了。"],"chars":2986},{"no":"15","title":"美女唱歌","text":["也许是我看的太认真了，所以没有察觉到林月的到来。们安排一下。她说哦。","楚楚说，我们月月主持一定嗨番全场，哈哈。","我直接无视她，来，我跟你讲一下流程。我把稿子放在桌上跟她讲了起来，楚楚没好气地哼了一声。我说，等下就开始了，楚楚你别捣乱先了。她有些不开心的哦了一声，我也没有管她，继续说。","林月听的很认真，还和我一起交流一下她的看法。我的眼睛却不自觉的看到她的脸上，她的头发还是湿的，嘴巴微微张开，眼睛偶尔眨一下，长长的睫毛特别好看，我看得入神，丝毫没有听清她在说什么。楚楚就狠狠敲了一下我的头，我摸着头，感觉真他妈的痛，下手还真狠。","我说，你干什么呢？她说看什么呢，整天就知道偷看女生。你专心点听。林月有些生气地说，你看我干嘛啊，害我白讲了。我赶紧抱歉说道，不好意思。因为你的睫毛实在太好看了，所以我才忍不住偷看的……她自恋地眨下眼，问是吗。我说嗯。楚楚就说我了，你们男生都是色狼。你不黑我要死啊，这个我必须解释了，不然在美女面前不好做人啊。我说，爱美之心，人皆有之。你们又不是不知道，欣赏美又不是什么错事。古人有云，关关雎鸠，在河之洲，窈窕淑女，君子好逑。我只是单纯的觉得她的睫毛很好看而已。竟然被你们说成是色狼，真是比窦娥姐姐还冤。说完我也被自己的厚颜无耻恶心到了。她们被我的话说的无语了，然后不再打闹了，继续讨论了，楚楚也参与了进来，我也认真听了。无意中瞟了一下楚楚，发现这个女生如果不是身材有点胖，单纯看脸型还是不错的。不过我并不喜欢她，只是觉得她长的养眼而已，无聊时看看还是很不错的。楚楚也看了我一眼，我顿时马上转去看其他地方。再次看她时，并没有什么不自然。","最终我们决定下来，先是一个简短的欢迎仪式，然后是初中学习的一些介绍，后面由同学负责表演，先是请主动的同学，实在没有再随机抽取。接着是玩游戏，输得人要接受惩罚。最后看一个短视频，总结班会的主题意义，请班主任上讲台演讲。","决定的差不多了，时间也快七点半了，我们就准备开始了。班主任很“准时”的来了，一进来就是说，大家安静一下，呃……这个啊，今晚各个班会开一个以促进同学们交流的主题班会，同学们可以放开来玩。嗯……但是勒，这个……玩过之后就要认真学习了。然后他就仰天大笑走后门去了，把讲台丢给了我和林月。看来这次硬是要上了。","“同学们，大家好！今晚我们班要开一个班会，主题是以促进同学交流为主。说完，林月在黑板上写下《702班主题班会，同学交流》”。她的字清秀有笔锋，本身又长得好看，一下引来了一片狼叫。","哟呼~林月同学的字好好看。一位壮汉不知廉耻地淫淫说道。","唔……开班会了，看来又要逼我上去了表演了。人太有才就是没有办法，你说是没哇。班上的一位胖子更是自恋的吹逼道，听别人说他叫朱廉，别人都叫他猪哥，果然名如其人。旁边的女生立马鄙视的看了他一眼，真是见过自恋的，没见过这么自恋的，没知道谁给他的勇气。","大家说，林月同学漂不漂亮？男生奇声喊到漂亮，眼神里竟是满满的色意。男生们，你们喜不喜欢？喜欢。702班谁是班花？林月。说话的这人长的有些猥琐，竟然大胆到可以在班上肆无忌惮地乱起哄，我实在不敢相信他的智商。我只想告诉我妈妈，这学校有个傻逼。我这还没有说话，下面就开始进入气氛了，讨论声一片，班主任站在教室门后面，乐津津地看着讲台，眼神里释放的竟是猥琐和下流之意，我实在有些受不了。刚才由于那位猥琐的男生的起哄，作为班主任他还是装逼地骂他，起什么哄，再吵你就出去。大家不要吵，认真听。那猥琐男很不服地低下头，嘴里说些听不清的话，反正肯定是骂班主任什么的。看着他的样子，我心里乐开了花。","同学们，是风让我们相遇，是云让我们相识。我们踏进了美丽的名稀中学，迎来了一个绚丽的青春。我们今天聚在702班，就是为了永远的铭记。感谢缘分，我们会更加珍惜在一起的日子。三年里，我们一起拼搏。林月温文尔雅地说，下面响起了热烈的掌声，就跟中国进世界杯全国飞腾似的。","也许你会迷茫，也许还没有适应。在初中的遥远的道路上，老师会给你鼓励，同学会给你支持，所以我们永不退缩。今天我们相聚，不说拼搏，只说欢乐，为了更好的了解。我宣布，702班班会正式开始。我侃侃说道，迎来的却是稀稀落落的掌声，大部分是女生鼓掌，男的则是靠着桌子，翘着二郎腿很不屑的看着我。","接下来也只是简单的介绍，林月的人气明显比我高很多，不如说也是因为男的声音比女的大，有几个男的还杀猪般的叫声破天荒地喊着，全场爆笑起来，气氛变得活跃些了。然后就到表演的环节了，最初上来的竟然我们宿舍的林冲，他表演的是双截棍，强壮的手臂用力挥舞着，很有节奏感，一看就是有练过的人，那气魄让人实在佩服。然后还有些上来表演魔术的，精彩的很，班上的同学全然不知他把牌猜出来的。有个长得普通的女生上来表演口琴，那愉悦的声音令人觉得很轻松。脚马马那逗逼竟然上来朗诵诗歌，一副自我欣赏，自我陶醉的样子，我已经算是看透他了。喜欢诗歌的女生还是为他鼓掌的，至少不会让他太尴尬，我也以他的性格也不会觉得这丢脸。表演进行的不错，可是大家并没有尽兴的意思，因为没有人唱歌。","这时，一位非主流的女生，走着美雅的台步来到讲台 。她是娃娃音，听起来就觉得爽，一群狼立即把目标转换到她的身上，那丰满的胸部很难让人不想入非非，我只能说这是本能反应。她表演的是唱歌，教室里也没有多媒体，她只好用手机播放伴奏了。她礼貌性地点了点头，说大家好，我叫陈雨唯，很高兴认识大家。今天我想为大家唱一首歌《情非得已》，谢谢！这可是情歌，不知道班主任会不会有意见，我当时也阻止不了她了，只能让她唱了。","她唱道─────","难以忘记初次见你一双迷人的眼睛","在我脑海里你的身影挥散不去","握你的双手感觉你的温柔真的有点透不过气","你的天真我想珍惜","看到你受委屈我会伤心","只怕我自己会爱上你不敢让自己靠的太近","怕我没什么能够给你爱你也需要很大的勇气","只怕我自己会爱上你也许有天会情不自禁","想念只让自己苦了自己爱上你是我情非得已","…………","唱完她吐了舌头，谢谢大家！","呼~再来一首，再来一首……。猥琐男激动地叫着。瞬时全班男生都起哄了，看来大家都不是什么好鸟啊，只有个把男生无奈的笑了下。其实那也就是装清高，哪个男生不喜欢美女。她不好意思地笑了下，可爱地表情让男生们再也按耐不住了，又是一阵狂欢，班主任也很猥琐地说再来一首。全班人咦地一声，鄙视地看着他。她说，好吧，那再来一首比较伤感的歌曲《秋天不回来》，希望大家会喜欢。","她唱道─────","回忆慢慢袭来","真心的爱就像落叶","为何却要分开","灰色的天独自彷徨","城市的老地方","真的孤单走过忧伤","心碎还要逞强","想为你披件外衣","天凉要爱惜自己","没有人比我更疼你","告诉你在每个","想你的夜里","我哭的好无力","就让秋风带走我的思念","带走我的泪","我还一直静静守候在","相约的地点","求求老天淋湿我的双眼","冰冻我的心","让我不再苦苦奢求你还","回来我身边","…………","会唱的同学跟我一起唱好吗？我望着她的脸分明看到了眼角的泪珠在打转，全班悲伤逆流成河，透着忧伤的气息穿过夜的另一边。唱完之后，她说嗓子有些痛不想唱了，大家很可惜地说好吧。一下没有唱歌，实在是变得无聊了，猪哥后面却英勇现身，唱了首棒棒糖的《苦茶》和《说说》，不过声音确实不行，同学们都捂着嘴巴暗想笑着，不过他也不介意，独自陶醉，看来唱歌真是具有独特魅力啊。大家似乎也是被这首歌的温柔带动了，很多人都跟着唱起来。","下课钟声回荡耳边沉没夕阳倒映我脸","互传纸条的那画面消失般的光线","秋天气息感染树叶泛黄照片还放桌前","操场上的那些麻雀随枫叶纷飞","我们曾经说好的幸福永远一直藏在书包的拉链","多么希望回到那年我们写的诗篇","好想听你说说爱我好像听你说说想我","这些年你有没有曾经想起过我","好像对你说说爱你好像对你说说想你","这些年你知不知我常想念着你想念着你","情歌王一看这情况，也忍不住上去秀，直接上去就说串烧，简直就是自己在开演唱会。最后每个人都很开心，班主任也简单总结了一下，他那不标准的话让人哭笑不得。林月说没有钢琴，所以只好放弃了。楚楚也没有上去，她吉他没有带来学校。这两个女生真是长得靓，又有才啊，而我呢？我有什么？我有什么值得她们喜欢的地方，回宿舍时我迷茫了地看着夜空想着。她们问我想什么呢。我说没什么，觉得今晚挺开心的。她们也说是啊，那个陈雨唯同学唱歌真的很好听，应该是有练过的。我心不在焉地说应该是吧。","不知不觉，我就回到宿舍了，跟她们说了晚安就上去了，她们说晚安。"],"chars":3374},{"no":"16","title":"进女生宿舍","text":["回到宿舍，我跟脚马马，林冲聊了下天，我们关系算是蛮好了，有些放开的说话，他们也把我当朋友看了，我也挺开心有他们这两个朋友。反而猥琐，我和他关系不怎么样，小学时虽然经常玩，但是并没有太真心，多半是因为他实在是小气又犯贱，真不知道我为什么还要和他一起。我也不去想了，告诉他过点去睡，我这没空了，可他不听，还装作睡着了。我心里有些生气，把他挤了过去就睡了。","其他人 要军训，六点四十分就起床了，一大早吵吵闹闹地，让我受不了。猥琐还在那里大声乱叫，真心想给他一脚让他滚蛋。校园的早晨，阳光明媚空气清晰，太阳却渐渐升起来了。","每天早晨醒来，你和阳光都在，这就是幸福。","八点多我也起床了，习惯了在家睡懒觉，在学校早起反而是件要人命的事。我刷牙洗脸就下楼找林月她们，却发现宿舍铁门已经锁了，无奈之下我只好在那大声叫了下林月她们，她们也起床了，所以叫来了宿舍的保安来开门，然后就回宿舍了。那保安还狐疑地看着我，问我怎么会被锁在宿舍，我简单和他说了一下就走了。我故意假装在宿舍门前散步，等保安走后，才偷偷站在林月宿舍门前叫她们，小声叫了她一声林月。 她开了门，说进来吧。","我啊了一声，说真的进去啊。那不然呢，快点啊。她说。","我做贼心虚地蹑手蹑脚进去了，里面明显比男生宿舍干净多了，被褥整齐地摆放着。楚楚坐在一张床上，开心地玩着手机，时不时傻笑一下。林月锁了门之后也玩起了手机。我说，你们玩什么呢？玩的那么开心啊。她说和我小学同学聊天啊。楚楚说，刚才有个帅哥加了我，现在聊的正热火呢。嘻嘻！我说，你就不怕他是骗你的吗？你怎么知道他是帅哥。她信誓旦旦地说，直觉。这是女生第六感，很准的。唔~~看啊，她发照片过来了。我和林月同时凑过去看，切~这分明是从百度搜索的图片。林月说，楚楚你小心点，别被人骗了。我有分寸的，放心吧。她说。我瞄了一眼她的聊天记录，那男的说的尽是好听的话，果然手机就是扣妹神器啊。我又凑过去看林月，她有些厌烦地说你想干嘛。我嘿嘿笑着说看一下你和谁聊天啊。","她开心地说，我小学同学啊，她告诉我她在那个学校真是受罪，尤其是军训，晚上又还要预习。还是我们这里好。你知道吗，我把你在学校发生的事告诉了她，你猜她到底怎么说你？我无语地瞥了她一眼，你怎么能把我的事随便乱说呢，你到底说了什么？她说我不告诉你。我警告她说，你要是不说，别怪我动手自己抢了。她说随便你，你抢的到再说。我被她这么一挑衅，还真的忍不住动手开始抢了，我实在是想知道她和别人乱说什么，也想知道我在她心里是怎么样的。说时迟那是快，我直接就伸手过去，她直接就把手机往另一侧拽，然后爬到楚楚后面，抓着楚楚肩膀当挡箭牌。楚楚说，你们干嘛啊，我这聊天聊的好好的呢。诶……月月别动我啊，我都打不了字了。","我说楚楚你快让开，她说月月抓的我不让走啊。林月抓的楚楚左闪右闪，我一点办法也没有，她还得意地说，抢不到，抢不到，嘿嘿。被她一说觉得挺干着急的，我就去拍她的手，她就缩了回去，我立即拉楚楚闪到一边，她全然不管低头玩弄着手机。这时我也有机会了，我就上去抢，林月就把手机放到身后，但是我还是没有停止。她坐在床上，就是不让我抢她身后的手机。左摆右摆之下，我往前铺的更厉害，一不小心突然就把她压在床上了，我们的心跳的很快，我也依稀感受到了她跳动的那颗心，我深情地看着她，梦里无数次幻想的情景如今突然出现，让我痴醉不已。她有些激动和害怕地看着我，我眼神中浮现一点温柔，缓缓靠近她的脸，快要靠近时，她止住了我的嘴，说不可以这样。我才恍然的醒来，楚楚也是因为突然没有听见我们打闹了，往这边看时，震惊说道，你们到底在干嘛啊。我脸红地起来了，林月也是尴尬地整理一下头发，小声埋怨道，都叫你别打闹了。我就不服了，我说还不是你随便乱说我的事，我就看看而已。她撅着嘴说，现在不可以给你看，等以后我一定会告诉你的。因为发生刚才的事，我也不好纠缠下去，就勉为其难答应了，好吧。","我肚子饿了，明峰，你去给我们买早餐吧。林月调整下心情说道，我肚子也确实有点饿了。楚楚这时却还是对着手机傻笑，我真不知道一个胖子是如何战胜饥饿的。我说，你们想吃什么？林月说她吃面包就可以了，楚楚说要泡面。我说嗯，那行，你们等我一下啊。我又畏畏缩缩地走了出去，没人看过来我就放心了。这时军训的人都在站军姿，我就淡淡地从旁边悠闲地走过。看来今天天气真不错，心情也大好啊。路过普通班时，我偷偷地瞄了几眼，有些女的还是长得不错的，只是成绩差了点，有几个看起来就是骚货，让我恶心了一番。有个女的，长得皮肤黝黑，而且留着男生发型，加上身上的那些肥肉，真是让人受不了啊。妈的，长得丑不是你的错，长得那么丑出来吓人就是你的不对了，你这让天下的男生还怎么活，看来有些男的成为了稀有的基佬她们也有错啊。看那些男的眼里全是不屑和不爽，有个男的旁边剃光了，上面立了个鸡窝头，却是嚣张地说，草泥马，那个小子，你看什么啊。我低下头不看再看。一个尖嘴猴腮的人低声说，鸡哥，要不要打那小子一下。旁边的男的大多是一副看好戏的样子，那几个骚货则满是笑意，胆小的女生为我担心。因为有教官在他们也不敢动手，他觉得没有面子，就又骂了一句，艹，还不走，看个jb。我赶紧抬头往前走，他们则是大声傻笑，我小声骂了句，草泥马，吊什么吊。然后快步地走开了，心有余悸的。","我去小卖部买了面包和泡面，见店里没有什么人，那大婶和我聊天起来，我才知道我们是同一个村的，她算是挺照顾我的，东西都便宜点卖给我，这就剩下了一笔钱了。","我说，在学校那么多学生，卖东西应该很赚钱吧？她说，这个学校挺乱的，还捅死过人，那些普通班的大多没有素质。来我这买东西总是欠账，很迟才还，有些放假之后都不给。不给他们赊账吗，他们就在那纠缠，你说我这也是要开店吧。所以说一年下来都没有什么钱，又要交一部分给学校。我也感慨在这样的地方实在委屈大婶了，生活中总是有无奈的事情，有些人忍得住，那些被欺压的人有些则冲动上去拿刀砍人。他们是否有错？谁又可以改变这样的无奈。","我说，大婶，找个好的工作什么的不是很好吗？非要在这里受气，你受得了吗？她很平淡地笑了笑，和蔼地说，这有什么受得了受不了的，忍忍就过去了，再说我一大把年龄了找什么工作，大婶我读书少，没有文化。我儿子小时候太懒，又打架，没有教好，只能在这学校开店挣点钱。我就在这帮一下我儿子也好。那中年男人就责怪她了，妈，你不说这个行没。她训斥说，还不是怪你不争气。我说大婶，你也别生气了，其实你这样还不错，开心就好。我同学还等着我，我先走了。她说嗯。","我出去之后，阳光已经些许强烈，闷闷的气息让我受不了。我回去的时候没有再走原来的路，而是绕开了原先普通班那里。我回到林月宿舍时，她们早已狼嚎了，肚子咕咕叫了，干嘛那么久啊，我肚子饿死了。我抱歉地解释说，刚才和小卖部大婶聊了一下，抱歉啊。快过来吃吧。我还没有拿回去，她们就上来一手抢了过去，然后坐在床上吃了起来。虽然肚子很饿，她们还是吃的很慢，没有狼吞虎咽的姿势。我摸摸肚子，自己也饿了。我在袋子里拿出一个面包，坐在林月旁边吃了起来。我说她好吃吗。她甜甜地说好吃。楚楚吃了一口，然后把泡面放在一边，玩了下手机又继续吃。我们同时无语的摇摇头，楚楚，你已经玩疯了。没有救了，没有救了。为什么不吃药啊，为什么放弃治疗。她说，你们两个懂什么啊，这是满足心里需要，很好玩的。我们彻底无语了，也不和她拌嘴，拿着面包继续吃。","后来中午我们去食堂吃饭了，这次我们提前去了，所以没有那么多人，啊姨还说，那么早啊。我点点头，说是啊。早来点少人，比较方便。我们找了个石桌就坐下吃饭了，后面聊了下天就回宿舍休息了。"],"chars":3081},{"no":"17","title":"鸡哥来闹事","text":["下午没有什么事情，我就和林月在那下飞行棋，这是我去小卖部时顺便买的，我问楚楚玩不玩？","她说你们玩就可以了。诶，你们知道吗？那个帅哥是我们学校的，就在706班，哈哈，你们肯定猜不到吧。他今晚说想见我。","我说普通班的估计不是什么好人。","她说，放心吧，我一个女的都不害怕，你担心什么，比女的还怂。我没有告诉他我真名，而且也没有告诉他我在哪个班。今晚我就路过那个地方看一下是不是真的是帅哥。我说我也是为了你好。她说你楚楚姐我自由分寸。我说你什么时候成了我姐了。她说我说是就是。我拗不过她就任由她去了。我和林月玩飞行棋还是很开心的，我们自己设定规则。一天下来虽然天气很闷，但是在树下还是挺凉爽的。林月最后连输几局，就说我作弊，耍赖。我说没有啊，这是运气问题。还摆出一副无辜的样子。说实话运气来了，我挡也挡不住，后面我就故意输乱走逗她开心，她就得意地说，看吧，现在我运气变好了，刚才是让你的。我说，是是是，你别得意，我很快就赢了。她丢了下骰子，激动地说，等下，一二三四，飞。哈哈，你的被我踩回家了，娜，快拿走。我不甘心地拿开了好不容易走了大半路程的子。时间挥霍的很快，转眼下午就结束了。风在她的耳边吹拂，摇曳着她的头发，我再一次发呆地看着她，心里想着很多。我们各自告别，回到了宿舍洗澡去了。","我见宿舍大多数人在那吃饭，就自己先占位洗澡先了。猥琐排右边第一个，他说，明峰，让你洗先吧，不过快点啊。我吃饭完还要洗呢。他一副很大方的样子让我觉得他太虚伪了。身上已经不怎么痛了，我提着沐浴露和洗发水进去了。旁边的人我还不认识，他洗澡很大声，开的很大真是浪费水。至今为止，男的我就认识猥琐，脚马马，林冲，那个自恋男猪哥勉强说的上话吧，至于那个在班会起哄的猥琐男我认识都不想认识他。","快洗完的时候，我就听见外面有人穿着拖鞋达拉达拉地响着，贱贱地喊着兄弟，有没有洗发水啊，借一下啊。没等我们宿舍人回答，他直接就上去找了，碰巧林冲没有回来，虽然每天军训很累，但他还是坚持锻炼，做仰卧起坐，俯卧撑。那人就去拿了，林冲在这时就看到这一幕，一身正气道，干什么？拿我东西干嘛。他可能见林冲比较矮小，就十分嚣张地说，怎么样，拿一下你洗发水用一下，有什么意见。","林冲愤愤地说，不可以，我有没有说要借给你。他直接一个箭步上去用手一夺，那人就骂，艹你妈。声音越吵越大，我感觉这声音怎么那么像鸡哥。我用手弄了下头发就出去了，宿舍里没有人坑声，我一看果然是鸡哥。他旁边还有两个长得非主流的，就跟吊地推了林冲一下，说没给面子是没。","林冲没有搭理他，把洗发水放回了床底，坐在床上不说话。","我没敢进去，就在阳台上背着身子对着他，如果真的打起来，我上还是不上。鸡哥实在受不了这个气，就踢了林冲一脚，还吐了口水，让人看着恶心。林冲可能是恼火了，就起身用力推了他一下，狠狠狂说道，踢我干嘛。鸡哥撞到了床的铁架上，没有说话，上去就是一脚，旁边的两个人也一起上来了，嘴里说着粗话。林冲反而没有还手，而是不满地抱着抓着床。打的差不多了，鸡哥很不爽的正准备要走，却认出我来了。他走了过来，我心里很紧张，不敢回头。","等他来到时，很吊地看着我，说小子是你啊，拿洗发水过来用一下。我害怕的很怂地给他了，发生刚才的事我怕他打我，不害怕是假的。他骂了我两句，用力拍了下我脸，说我很识相，下次再来找我。然后把整瓶洗发水都给我拎走了，虽然我心里不爽，但是没有胆量说他。只是暗暗骂了句操他妈。","林冲这时不知道是怎么的，上去就抢了回来，说你拿他东西做什么。鸡哥说关你鸟事啊。","他说，这是我同学的，你拿走了他用什么。我说冲哥，行了，别说了。他说，不行，你是我兄弟，我不能让你白吃亏。鸡哥就掏出了烟，叼着烟说，怎么着，他是你兄弟。不服是没，刚才没有打够你是没。他往地上吐了口痰，把烟踩在地上，说，啊贵，打他。","然后就是一场大战了，林冲肌肉发达，经得住打，沙包大的拳头打人痛的很，一开始鸡哥他们处于下风。我在旁边干着急，纠结着上还是不上，我真怕鸡哥会报复我，可是林冲刚才自己被欺负我都没有帮他，我被欺负反而大大出手，替我不满，我这他妈的太不是兄弟了吧。后来那两个人抓住了林冲，鸡哥被打的实在痛得生气了，用力地上去就是猛踹。林冲也是踹了他一脚。看着林冲被打，我心里实在不好受。我也不去管什么了，这样怂下去我还怎么保护林月，怕就怕了，报复就报复了，顶多就是一顿打，打不死他就惨。为了兄弟两个字，我也硬着头皮冲了。我瞄准一个人上去踹了他一脚，那人放开了林冲。这样他也方便出手了，多了我的加入，他没有被打的那么惨的，说实话鸡哥打的挺猛的，不然怎么能当大哥呢。那个被我暗算的人则是恼火的上来打我，虽然有些慌，但是我还是本能反应用脚往前乱踹。宿舍的人都胆小怕事地爬到上铺，在那惊心地看着好戏，没有人敢说什么，也没有人敢上，我们这个宿舍的人实在胆小。不过我也不怪他们，毕竟他们都怕被人报复，我也怕。社会上的很多都是因为怕被人报复，所以这个社会才会少了很多见义勇为的人，遇到小偷也不敢出声，很多母亲都教育孩子遇到别人偷东西啊，不要讲，怕他拿刀捅你。其实谁又可以正义的上去，我们都庆幸还有那些英勇的人，而我们则是胆小的站在旁边，自私地讨论着那些坏人，痛斥着他们。","我被那人也打的痛了，身体内青春的热血沸腾，回想那天晚上在网吧被打，我再次激起了热情，我打的更激动，更兴奋了。把害怕压在了低下，大声喊着为自己壮胆。这时外面早已聚集了很多看戏的人，这种实战更让人振奋，看着就爽。领导也纷纷来了，外面的人很快散去。","进来的是黄校长，长的一副啤酒肚，说起来话时可以看到里面的牙齿很黄，脸上的皮肤因为抽烟而显得发黑，可见他是抽了多少烟啊。他穿着西装裤，上面套着衬衫，发型像周润发那样，一看就是长着领导相。旁边老师拉住了我们，但鸡哥还是在那破口大骂，想上来打我。","黄校长问，你们在干什么。你这是傻逼吗？这明摆的我们被人打了。我说，他来我们宿舍找洗发水，一不小心就打了起来了。我还是心有余悸的，不敢把责任全推在鸡哥身上，尽量说这是小矛盾而已。他就说，是谁先动手打的。我没有回答，林冲反倒是指出是鸡哥，鸡哥也没有否认。","黄校长就扯着他耳朵说，鸡古，你在学校刚开学就打过多少次架了。都讲你不要惹事了，下次再这样，就算你妈求情也没有用了。","鸡哥一副不在意地说，那又怎么样，不读就不读哦，我都留级一年了，反正又读不下去，退学就退学咯。我实在佩服他在校长门前都能这么嚣张，果然牛逼。黄校长就说，这次先原谅你，看看你以后表现怎么样，你先留校察看，写检讨，通报家长。","他随意的浮躁回答，长长的哦了一声。他继续说，你也写一份检讨书交来我办公室，下次再打架就停课回家。我很诚恳的认了错，说知道了。我猜这鸡哥他妈和这黄校长肯定有一腿，不然怎么打那么多次架还放过他，而且初一就可以留级，我实在没有听过。领导批评我们后，就说，鸡古，还不走。他恶狠狠看了我们一眼，说你们给我记住，有种的放学不要走。说完，吊儿郎当地走了，还发疯地在那乱叫，领导在楼下骂了他两句就走了。","等人走完后，林冲问我怎么样？我说，还好，谢谢你啊。你怎么样啊。他说，谢什么，兄弟一场。我这身材怎么会有事呢。","我说，那倒也是，真壮。我摸了下他肌肉，真心佩服他，真是仗义。我有些害怕地问，那这个星期放假怎么办？他们应该会来报复我们。","他说，没什么，他们要是敢来，我也叫人来，打不死我们他就惨，我把我那些练跆拳道的兄弟都叫来。本来我也不想惹事，看他们欺负我兄弟就是不爽。","他告诉我他家没有什么钱，父母都希望他读书有出息，可是他觉得自己读不去，但还是读了。本不想惹事，可我被人欺负就是让他不爽？我心里感动了，他是第一个把我当兄弟看的，我发誓我一定不会再不仗义，他是我永远的好兄弟。我也没有那么害怕了，打就打，谁怕谁啊。我变得豪迈些，握着他手说，对，好兄弟。他说，嗯，我们是兄弟。哈哈……在宿舍里我们也可以抬起头了，没有人在看不起我。我说，不行，刚才被打的肚子有点痛，我去拉屎先。他哈哈大笑，摆摆手说去吧。","厕所里有人洗澡，正在穿衣服，我敲下门，他穿了条短裤就出来了。进去拉了屎真是爽多了。我又洗下澡，换了身衣服就上教室了。"],"chars":3293},{"no":"18","title":"去见那让我自卑的帅哥","text":["上到教室之后，依旧闹哄哄的，猥琐跟楚楚他们又聊天起来，他一副猥琐的样子，嘴里讲的全是那些逗话，笑的时候也很傻，我想跟怀疑他是不是逗逼。","他说，楚楚，问你个问题啊。如果你男朋友和你爸同时掉进水里，你会先救谁啊？","楚楚和林月同时切的一下，鄙夷地看着他说，多老的问题。他不管，依旧贱笑着问，你说说看，这样我就可以分析出你是什么样的人。他一味的纠缠，楚楚不耐烦说，我爸会游泳，当然是救我男朋友了。","他说，嗯，没有这种可能。","她说，那先救我男朋友。","猥琐点了点头，又笑着问林月，嗯……林月，那你呢。她说，我不知道，应该是……先救男朋友吧。她若有所思的回答。","猥琐这时就故作高深地说道，你们的回答非常不错，看得出来你们是一个痴情的人，亲情永远没有爱情伟大啊。你们对爱情会更加珍惜。楚楚就骂他说的不是废话吗。他被打了笑脸尴尬地说我就随便说说而已。 我走过去，问她们在说什么呢，林月就拉着我衣服，叫我坐下，然后很慎重的看着我，我说，怎么回事？看你一副很慎重的样子。她说，我问你一个问题，你要诚实回答。我摆摆手说ok。她说，楚楚还是你来问吧。","楚楚很大气地开口问，明峰，如果你女朋友和你妈同时掉入水中你会选择救谁先？林月也应声说嗯，对。你会先救哪个？","我说，我这怎么知道。我妈怎么可能会和我女朋友同时掉入水中呢。","她着急地说，这是一种假设，只能选择一个，你会选哪个。","我看着她的样子，心里有种甜甜的感觉，想起我们一起的回忆，我的鼻子酸酸的。","我说，我会救我妈先。她们问我为什么。而猥琐则骂我没有良心。我斜眼看着他，你懂什么啊。","我说，因为我妈生我养我一辈子，如果不救她，我一辈子都不会安心。如果我不救我女朋友，我一辈子都不会开心。虽然我爱我女朋友，但是我不能做得那么无情。如果我可以忘记我女朋友，我会选择忘记。忘不了就把她藏在心里，或者选择死去。我说着已经都有些难过了，仿佛林月就会突然从我眼前消失不见，那种突然失去的感觉让我觉得世界仿佛静止了，心也停止了，有种想死去的冲动。","她们说，嗯，原来是这样，你挺爱你妈妈和女朋友了。我说，不说这些无聊的事情了。可是猥琐还是要问什么星座，情人节送什么礼物之类的问题。我厌烦地说，这些是女生聊的问题，你一个男生说这个有病啊。他说，你懂什么，这是很有趣的问题好没，可以猜出一个人的内心。我说，得了，那你找懂你的人去吧。林月她们也受不了他，太贱了。就叫他赶紧走开，他觉得没有留下来的必要，又继续去祸害其他同学了。","他走了之后，我说，她真烦。林月说，是挺烦的，看他很无聊的样子。楚楚说，胡一伟是寂寞了好吗，没看见他一副渴望和女生交流的样子啊。我说，这你都知道。对了，你和你那个帅哥怎么样了，要不要今晚我陪你去看看啊。她说，好啊，到时候肯定会让你也自卑。我说，呵呵，我才不会为了一个男的自卑，我没有那么无聊。林月，我们一起去看看吧。她说，好啊。看看楚楚眼光怎么样。她还捂着嘴忍不住笑了一下。","第二节晚自修下课后，我们三个人就走在下面一排树中间的水泥路上，途中路过一个刻有“拼搏”的大石头上，旁边还站着一个人，他很瘦小，头发长长的，遮住了左眼，时不时还帅气的甩下头发，借着树旁边的路灯，我看向他的脸长满了青春痘，红红的难看极了。脚下还穿着人字拖，双叉靠在大石头上，一手插着口袋，另一只手玩弄的手机，时不时又看看前面，手里突然拿着一张纸，嘴里痴情地念着：“","有一种爱深在心里，却为何说不出口。","有些人深埋心里，却为何没有勇气说着我喜欢你。","我们后悔当初没有说那三个字，而我不想后悔。","有一种情，就是当我遇见你，对着天空说我喜欢你。","有些人难以忘记，因为第一眼我已经永远喜欢上了你。","佳佳，我喜欢你，请和我交往吧。”","这情书写的挺非主流的啊，一点真实的情感都没有。这一看就是百度或者找人写的，我忍不住笑场了，拍拍楚楚肩膀，说楚楚是不是他啊。哈哈……忍不住了。林月也忍不住捂着嘴笑起来了。","楚楚说，别说了，等下他真的听见了。我逗她说，这就是你说的帅哥。她觉得丢脸，拉着林月就往教室走去，我则悠闲地慢慢走着。回到教室时，他把那个男的拉黑了，说我再也不相信爱情了，这个世界上的男的都是骗子。我说，只是你这次眼光不好，看错了人，放心还是有很多帅哥追你的。她说我再也不喜欢帅哥了。说完趴在桌子上。我看的出来她有些心里不爽，也安慰她说，楚楚，为了一个男的你至于不开心吗，反正又没有怎么样，以后小心点就可以了。再说，不是还有我吗……说到这个我心里有点不是滋味，转头又说我会支持你的，以后看见有好的帅哥介绍给你。她抬起头看着我说，谢谢。这大大咧咧的就是容易调整心情，那么快就转变了，后面我们安慰了她一下，她也看开了。","剩下几天里，军训很无聊，我和林冲真是相投，我们聊的挺开心的，什么也聊的来。期间我们又去叶琳姐那里玩了一下。军训结束后，进行了比赛，我们班得了第二名，普通班全是懒懒散散的，像是上来搞笑的。在这个学校，普通班和重点班差距实在大，无论是素质还是成绩，重点班的考试语文都是70分80多分，少数60多分。而普通班则是50分以下，还有个位数的，他们来学校就是为了混毕业证的，抽烟喝酒，爬墙上网什么的来打发时间，还有就是扣妹。其实普通班里也有好的，只是因为成绩差而已，普通班根本让他们没有学习的氛围，老师讲课也是随便讲的，管你听不听，不负责的老师有时还不来，教室就会闹哄哄的。那些人因为成绩差，所以久而久之在那样的环境也变成那样的人了。我们是否会感慨，她们是否有错？是因为她们没有好的心态？还是环境太容易改变了她们。老师都说，学习靠的是自主，不是老师要你学，而是你要学。可是那样的环境谁又可以给她们支持，让她认真学习。难道她们生来就注定这样？生来就注定被人嘲笑成绩差吗？有时候，在我觉得，很多事情在生来就已经觉得了，想要不平凡，只有自己努力，自己去改变，努力地去做到正确，努力地追求自己想要的。如果我们只是一味的抱怨命运，永远只能是做到抱怨命运而已。","这一个星期结束后，星期五我们就可以回家，我挺开心的，同时也挺害怕的。一种不祥的预感隐隐升起，注定不会是一个好的周末。"],"chars":2457},{"no":"19","title":"什么叫兄弟","text":["星期五那天，下午第二节课下课三点二十分就可以回家，因为我们军训在上午已经评比完了，下午就待在教室看书。","可是三点钟很多人就按耐不住心里激动的心情，有些同学直接背着包坐在教室，就等着时间回家了。","林月问我她爸来接她，要不要一起回，我说不用了，我搭车回去就可以了。她说，那好吧，那我和楚楚先回了。","普通班那边已经闹哄哄了，有很多男的和女的陆续走出教室，有些男的在校园里狂欢，喊终于放假了，回家咯。我们班的一些比较好动的男生也站了起来，然后互相看着，只要一有人动他们就准备走。","有个就说，飞哥，走了没？","那飞哥说，你走第一，我马上走第二，不走是孙子。","另一个高瘦的人说，飞哥，你先带头。我们怎么敢走，你走我们肯定走。","在我们班虽然很多都是怕事的，但是这三个还算是混的挺不错的，长得也是一副吊儿郎当的样子，整天在教室讲话，聊妹子，可是那些女生根本不喜欢他们，只有几个骚一点的，很符合他们口味，真是一群骚货啊。可是让我万万没想到的是那个非主流清纯美女陈雨唯竟然会和他们一起，难道她也是骚货，长得那么靓实在是可惜啊。我不明白为什么他们会在重点班。他们是本地人，家就在附近。","学习委员温可鑫站起来，说现在还没有到放假时间，不可以走。可是他们哪听的进去，那飞哥就说，那我们一起走。说完三个人就走出去了，瞬时间教室躁动不安，没有人理学习委员，拿着东西三五成群地走了。林月她们和我说了再见也走了。因为实在太害怕了，我就去上了个厕所。回来时看着人走了一半了，就走过去和林冲说话。我说，现在怎么办？估计他们会在学校外面等着我们。他说，他们以为我们会马上跑，我们就在这等等吧。晚一点他们肯定就走了。不要待在教室和宿舍，说不定他们等不及会直接冲进来。我说那我们去哪里？他说厕所旁边的洗澡房吧。我说要是他们也来怎么办？他说估计不会。我想想，说那行。我们拿着东西就走了，这时猥琐就过来，我说，猥琐，你怎么还没有走啊。他贱笑地说明峰，你帮我拿下东西回家，我去上网。我没好气地说，我说你有手有脚不会自己拿着去。他说拿着没方便。我说，我东西也很多，你晚点再去学校大盘村附近的指尖网吧就没有机了。","其实这指尖网吧就是上次我被打的那个小网吧，所以我记忆犹新。那里也就二三十台机子，放学很多人去的。他说，那算了，我自己拿着去了。","他走了以后，我和林冲就谨慎的去厕所旁边洗澡房躲了。因为放假是不允许任何人留校的，所以每个人必须回家，那里也没有人。家远的可以提前请假回家。其实很多人都是离学校不远的，中山区的有父母来接也可以很快回到家。住在山一点，偏僻一点的同学早上就回去了。","林冲看得出来我很害怕，就说，想怎么，明峰，怕不怕？","我勉强笑了一下，说有冲哥在，我怕什么。","他说，是吗？要是打起来，我一个打三个都没问题，可我保不了你。","我说，你别吓我了。应该不会打起来吧。","他说，就算打起来我也会保护你的，刚才和你开玩笑的，兄弟。","我说，嗯，冲哥。对了，我们要等多久。","他说，四五十分吧，四点多这样我们就走。你家离这里有多远的？","我说搭车二十分钟就可以了，不是很远。就是等车麻烦。","他说，那行，我家就在黄田镇里，实在不行我开车载你回。","我说，你会开摩托车啊？心里满是羡慕之情，想着我也一定要学，然后载着林月，那将会多浪漫啊。他说，我比你们都大两岁了，肯定早会了。我心里全是敬佩之情，林冲就像是一位大哥，虽然成绩没怎么样，但是很会照顾人，也很厉害。所以说成绩并不代表什么，我从没有看不起他的意思，反而觉得他是条汉子，是个好兄弟。","他说，看你这身子骨太脆了，这样吧，以后跟我一起锻炼得了。","我说，行啊，本来我也想好好锻炼的，我还准备这个星期去找张教官的，他还说教我一些呢。","他也有些惊讶，说他肯教你？那人可是条真汉子，据我来看，他应该杀过人。","我吃惊道，这你也看的出来。他说，这是我二叔教我的，从一个人的外表和动作就能判断一些东西。我说，那么厉害。他说这没有什么。我说，那这个星期六我们一起去怎么样？他说行啊，我也挺佩服他的。我内心的热血被炽热的火焰燃烧的沸腾了，真想现在就打一架，可是我的实力也只有被人打的份。他说，这么无聊，给你看本书吧。我说，什么书？他说格斗的。我很兴奋地说，好啊。他打开包，我隐约看见里面有一把弹簧刀，我小心的低声问他，你还带刀来啊？","他望了一下四周，警惕地说，是啊，凡事都得留一手。这是我二叔教我的，有把刀在身上也安全点。本来我也不想惹事的，我二叔也告诉我在学校不要惹事，毕竟社会那么乱，不知道别人后台怎么样，所以有些事情就得忍着，沉得住气。不然那个什么鸡哥我早拿刀捅他了。要是侮辱尊严，触犯我的底线，管他是谁，我照样干死他。对了，这个你别说出去啊。我心里有些害怕，怕他也会拿刀捅我。","我吞下口水，说我肯定不会说出去的。看来你二叔应该混的不错啊。他说，还行吧，在辉煌酒吧帮别人看场。我说那么牛。他呵呵一笑，说没什么。不说这个了，教一下你打架的技巧吧。我说，好啊，我可是渴望很久了。他拿着书随便翻了下，说这本书也没有什么，我都看完了，就给你拿回去看吧。我跟你讲一下格斗技巧，你要认真听啊。我说嗯。","他就说，打架靠的就是一股劲，就像那个谁说的呀，从气势上压倒别人。","第二，才是技巧。打架靠的就是发力问题还有技术。踢别人时要借着腰部发力，不要随便乱踹，要保存体力。","其次，教你一下这个右拳，左拳，看准时机用脚正中间狠狠一踹他。他上来时就用脚踢他的头和腰，肚子什么的，当然踢蛋也可以，那肯定真他妈的痛，哈哈。","我说，哈哈，废话，肯定痛啊。他接着说，如果他用脚踢你，速度慢的就硬是抓住他，然后用脚踹他，快的话就赶紧闪，看准时机，给他一个扫荡腿，像这样，看着。他一边说一边比试了起来，我看得很认真，每个动作都记住了，回到家一定要认真练。突然他过来捂住了我的嘴，说别说话，有人来了，而且人应该很多。我仔细一听，果然是有人来了，他说快进去角落躲一下。","我们蹲在一间洗澡间里，洗澡间是没有门，而且有些臭，我们就捂住鼻子。声音越来越大，来的人很多，却走的很从容。没多久，脚步声可以听的很清晰了。洗澡间里响起了打火机的声音。洗澡房还算是蛮大，蛮宽敞的，随后，一个声音在洗澡房缠绕着，那两个小子，我知道你们在这里躲着。识相的就出来道个歉，给我买几包中华，再买几瓶酒来我们宿舍。不然老子打的你走不出校门，放心，我保证不会打死你，哈哈……这声音实在太嚣张，我也永远也忘不了，这是鸡哥的声音，今天我们算是栽到他们手里了，今天我永远也忘不了。林冲反而冷静地说，等下我们就出去，今天他们肯定不会放过我们的，等下我们就慢慢走出去，先和他们讲和一下，看准时机马上就跑。打起来的话你保护住自己的头就可以了，记得跑快点。","我说，知道了，这种要人命的事，说不定你还跑不过我呢。他鄙视地看了我一眼，随后我们就走出去了。鸡哥他们已经慢慢地往洗澡间里找了，鸡哥则叼着烟揣着裤带走进。林冲说，别找了，我们在这。我知道，一场大战即将来临。"],"chars":2795},{"no":"20","title":"老子今天打的就是你","text":["鸡哥吐了口痰在地，骂道，操你妈，终于出来了。","林冲也不示弱，说就问你一句，想怎么样啊？","他说，想怎么样？妈的，打老子那么痛，老子要你加倍奉还。","林冲就抬高嗓音说，意思是今天非得打我们咯。他说是。旁边一个看起来眼睛犀利的人就拉了他一下，低声说，鸡哥，看这人敢在我们这么多人面前叫板，肯定不是一般人。要不看看能不能和解。鸡哥烦躁地说，响子，你别说了。他妈的都把我打这样了，这让老子怎么忍。这个鸡哥旁边的响子应该是个老谋深算的人，不然也不会教训我们两个要带十个人来。而且竟然是淡定地来洗澡房，说明他早就猜到了，或者说有人告密，突然我猜想会不会是猥琐出校门时被抓到，把我们供了出去。可是这种可能性很小，毕竟鸡哥不认识猥琐。越想越是不明白，我也不再去思考。","鸡哥也不耐烦了，看来他注定要打我们了，说道歉全他妈是为了引我们出去，好省点力。他说，别他妈废话，今天老子打的就是你。林冲伸出手指，下巴翘起来，用手指着鸡哥恶狠狠地放话说，得，没给面子是没？你会为你今天的行为付出代价，你会后悔的。","鸡哥说，妈逼的，你装什么，哪来那么多废话，兄弟们，打他，高兴了请大家上网，喝酒。那帮人听了就上来了，有好几个应该是鸡哥他们班的，有几个比较高大的烂仔的，应该是高中的。","鸡哥的话放出来了，一帮人就冲了上来。","林冲回头看了一下我，说兄弟，今天怕不怕。我说不怕。手却害怕的有些发紫，冷冷的。林冲就说，等下我先上去，你保护好自己，看准时机就跑，不用管我。我点了点头。","洗澡房是夏天时留给学生在这洗的，因为宿舍可能会没水或者太多人赶时间就来这里了。此时是开学，没有人来，地板很干燥，上面还有很多灰尘。林冲就冲上去了，直接登起来一个飞毛腿踹了过去，那人立即倒下后面很远，看来这一脚并不虚啊，那人摸着胸口，躺了很久都还没缓过来。其他人也马上冲上来了，林冲就用脚踢，他们一起上来，他就抓住一个人的衣服，把他甩出去，然后转头用拳头挥向另一个人，倒退几步，防止被打。","我看的惊心，忘记了思考，那场景实在是太激烈了。后来那几个高中的就直接上来踹人，所谓双拳难敌四手，那么多双腿林冲根本挡不住，他被人实实的踢了一下但是马上起来了。","鸡哥看的很爽，就说对，就是这样打他，还有后面那小子，打的狠点。这样一下就有人来打我了，我也不知道怎么办好，一个人踢了过来，我就抓住了他的脚踢了过去。然后林冲那边就有五个人围着他，有三个是高中的，而我这边四个应该都是初一。我操，小小年纪就学别人打架。鸡哥和那个啊响就站在旁边，鸡哥笑的开心完，真想揍他一拳。","林冲打的很猛，虽然他只有一米五五左右，旁边的应该有一米六五，但是被他打的还是不敢随便上的，林冲用脚防止他们靠近，可是那高中的心一狠也不怕痛的上来，直接抓住林冲，然后用手勒着他的脖子，几个人上来打他，后面抓他的人手一用力，再用脚把林冲放倒在地，然后就是用脚踹。林冲就用手捂着头。而我这边明显好受点，虽然没有打架的经验，但是对付这几个初一的我还是有点把握的。这四个人里，有一个和我一样一米六的，我算是发育的过早了，长得也算蛮好的。有两个是一米五五左右的，还有一个才一米五，在我面前他就是小学生那样。","我上去直接把那个小学生那样的用手勒着脖子放倒，然后用脚踢另一个人，可是他们的打架也狠，猛的用脚踢了我脚一下，我就觉得痛的要死，然后就被他们群殴了，我也没有什么力气还击了，就抱头了。我们两个就这样被他们践踏在脚下，我想林冲那边肯定比这边踢的狠，毕竟人家高中的那么大力，想起今天的耻辱，我总有一天会报仇的。","鸡哥看着我们被打，别提有多爽了，他还嚣张地说，小子，不要给脸不要脸。今天算是给你个教训，记住了没有。林冲发狂地喊着，没有记住。那些人打的更狠了，我看的就觉得心疼，忍忍就好了，何必这样呢。想起他说的尊严，我也不屈服了，男人就是要面子，不能认怂。后面林冲也没有说什么，鸡哥又骂了几句，一帮人笑着就走开了。我们去上网去，哈哈。","等他们走完之后，我就缓缓坐在地上，身上腰酸背痛的好难受，然后我问林冲有没有事，他没有回答，我就以为该不会出人命了吧，马上站起来过去看他，只是看着他眼睛盯着地板，一手握紧拳头。我这才放心下来，我拍拍他，说怎么样了？冲哥。","他才慢慢坐起来，看了我一眼，说没有什么。你怎么样了。我说还好，打我的就是几个小屁孩，倒是看你被打的挺狠的，真没事啊？他表情很愤怒，说操他妈。我也跟着骂了句操他妈的。","他说，妈的，是他们惹我先的，我一定不会放过他们。我心里还是有些害怕，或者说是胆小，我说，这会不会把事情闹大，如果他们下次来宿舍打我们怎么办？他说，放心。只要我们打的狠一点，他们是不会再来找我们的，反而如果我们认怂，肯定以后日子更不好过。妈的，本来到这个学校也想认真学习一下的，被他们打成这样，不读就不读了。","我说，那你爸妈怎么办？他们可是对你期望很大啊。林冲脸上微微露出一丝纠结和烦躁，心里也是有点难受，他可能也算是个孝顺的人，可是事到如今他不能再认真学习下去，都被人打成这样了，哪还有什么心情。他一咬牙说，这个不说先。重要的是怎么打他们。我决定下星期约他们在外面打架，这怎么说也得讲究道义，你看怎么样？我说那行吧，你看着办。反正现在也容不得我们再怂下去，再怂岂不是不用在这个学校混了。其实说这句话的时候，我心里还是很紧张很害怕的，毕竟从小就没有打过架，上到初一就打过三次了吧，一次在网吧那里，一次在宿舍被鸡哥打的那次，还有就是这一次。本来成绩一直都还可以，但是还是太懒了。上到初中我也想认真学习，不能让父母失望，可是这个社会有太多的无奈，有些事情总是不能如愿，直到最后自己变成了另一种性格。其实我们并没有改变，只是越来越像自己。我知道，在初中里注定会不平凡，我需要用强大的内心去面对，否则我将没有立足之地。我渐渐感到了社会的黑暗，我们要不就适应他，要不就改变他，而我选择征服。本来胆小怕事的我，自从遇到林冲就变得大胆多了，毕竟有个靠山底气也足了，他不是还有个什么辉煌酒店的二叔吗，我还怕什么。这一次打架，肯定要打了。","林冲见我们没有意见，就说，行，兄弟。那这个星期我就去叫人，准备好放假那天打。","我说，那你准备叫多少人？要是反过来我们还被他们打怎么办？我心里还是有点怂的，或者说要做到万无一失。他说，放心，来的肯定是能打的。我叫的都是我黄田镇的兄弟，他们都混了个毕业证不读了，要不就是早出去打工了。还怕那个什么鸡哥，他叫来的顶多是初一普通班的。","我说，那行，有你这句话就得了。他也算是有些老江湖，比我们大两岁，开始读到一半因为打架被停学了，后面转学又留了一年。最后才转来这里，他爸妈希望他能好好读书，从新开始。可是愿望也只能是愿望，这一来他就又惹事了，估计得受处罚了，我心里觉得挺对不起他的。可能他是觉得我害怕了，就说，兄弟，如果你怕你爸妈知道，那这次就不用你来了。我说，那怎么行，我们可是兄弟。他说，兄弟归兄弟，你的心意我领了。可是这种事情我不能害了你，搞不好会被停课的，一看你就是学习的料，不能浪费了。以后有钱不要忘了兄弟就可以了。","其实我是挺害怕被人爸妈知道我打架的，怎么说是怕他们伤心吧，所以一直以来才会努力让自己成绩好让他们开心，可是有时候自己确实太懒了。我想林冲他的父母对他也是抱有很多期望吧，可是从他的话中有知道他自己也放弃了，我再劝他也没有用，只是觉得自己太不够义气了。听他这么一说，我心里挺感动的，我说，那好吧。冲哥，以后我一定不会忘了你的，我们是永远的兄弟，无论以后你怎么样，都是我明峰的兄弟。说着，我们两个大男人就抱在了一起，内心里全是兄弟义气和情意。","后来我们拍了一下衣服，一起走出校门，当时还看见肥保，他质问了我们几句，怎么那么晚还不回家。我听他那语气就觉得不爽，难道还要告诉你老子被人打啊。我们就很不屑地看了他一眼就走了。当时已经有四点半了。我们走出学校路口，一路上我还摸了下腿，说，那几个卵仔下手挺重要的。他说那几个高中的下手更重，把我打的真他妈的痛。回去擦下药酒就得了吧。我说嗯，对了冲哥，你电话是什么。这个星期六还去找张教官没？他说，肯定去啊。我电话你先记一下啊……我拿笔记了下，说嗯。","然后他就打了个电话，说我叫我兄弟来，等下我送你回去吧。我说，不用了，等下车就来了。他说，等下就来了的。","随后他兄弟还没有来，公共汽车就来了，我说要不我先回了，不麻烦你了。","他说，那行吧。","我说，嗯，冲哥，那我先回去了，你也快回吧。","他说，嗯，明天见。然后我上了公共汽车就走了。"],"chars":3423},{"no":"21","title":"买手机","text":["我坐上了公共汽车，心里想着今天的事情，觉得有些繁重，其实我也不是一个爱打架惹事的，可是现在出现的事让我不知如何是好，难道真的硬打下去，如果别人偷袭，报复怎么办？如果我爸妈知道又会怎么办？如果出人命怎么办？我想了太多的如果，真的是害怕却又不想被人欺负。以前觉得香港电影里打架很猛，混黑社会很牛逼，可是这动不动就有可能出人命，活的实在太累。","车上也有一个长的漂亮的女生，我看了一眼，却无心继续欣赏，感觉心里沉甸甸的。","回到家时，我妈就问我在学校怎么样？怎么这么晚才回的。你哥早就回了。我说，今天放假时在教室打扫了一下，等车又有点久，所以才那么晚回。她说，那你快放下包，洗一下手吃饭吧。我叹了一声，放下包，说军训真累。我没有打算把军训那事情告诉我妈，不想让她担心，而且她最反对我谈恋爱了，被她知道我和林月的关系还得了。","怎么说，其实我妈算是挺封建的，整天就知道叫我好好学习，我想学吉他也不给，或许家庭条件也是一个原因，她还说这些大学很多时间可以学，可是那时说不定我都不喜欢了，又或者那时候很多人都会了，我学了装不了逼又有什么意思。她说在学校不用太省钱，这点吃饭钱家里还是出的起的，你在学校记得好好学习就可以了。我淡淡地嗯了一声，我也不知道为什么，以前对我妈从来没有现在的厌倦，觉得她太烦了。很多人说是叛逆期，而我则觉得因为上初中了，懂的也多了，想学的东西却被父母一味的阻止了，家庭条件永远是痛。对这种事情越来越无奈了，感觉我心里也烦躁起来，上网玩游戏或许是一种心情的解脱吧，我决定要去上网，要买手机，我不想被我妈的封建思想束缚下去，这对她来说却是一种坏行为，但我都不在意，我只想做我自己喜欢的事。我吃完饭没有和我妈说话，就回房间了。","我在房间也实在无聊，小时候经常玩的那种连接电视手柄游戏机也早烂了，没有手机和电脑我就看起了电视。小时候看的最多的就是《名侦探柯南》《火影忍者》《犬夜叉》《海贼王》《七龙珠》《围棋少年》《我和僵尸有个约会》《星际飙车王》……如今，这些很久没有跟新了，我也不再那么热情看了，想想小时候总是很早就煮饭，烧水，然后等待动漫开播，被我妈叫了很久也没有反应。现在，上了初中，感觉对这些事情淡了，更多的是对爱情的憧憬，对恋爱的渴望。有些人说暗恋是最让人难受的，不能说，只能憋在心里，而我对林月心里总是有告白的冲动，却不知为何迟迟没有说出口。现在我反而热衷于偶像剧，爱情剧，看了一下湖南卫视，觉得蛮好看的，我就认真看了起来。后面又看了一个星空卫视，此时正热播着韩剧《高美男》，里面的剧情很浪漫，我很向往这样的爱情，可是那对于土豪才能拥有的爱情，我这只能是空想罢了！所以我才会觉得韩剧太假，男的都很帅，女的都很靓，这他妈的一看就是整过容的，而我们现实中有几个是长的好看的，这种长的好看女生看看就好。唉，穷屌丝活着就是累啊！","我看着韩剧，想起我和林月的事情，又是一阵烦恼升起。我觉得我已经不是那种只喜欢她外表的人了，我真的很喜欢她。我喜欢和她在一起的感觉，喜欢和她坐在草坪上说话，喜欢和她一起吃饭，一起聊天。可是她又是怎么想的，我一直都不知道，我就这样迷茫地想着这些没有实际的问题，幻想着有一天我们可以永远在一起。","看了很久电视，我觉得有些累了，就躺了下来，这时我哥从他房间走了过来。其实说起来我和我哥真的是很少说话，我们也没有聊过什么，他一来找我就觉得奇怪了。我哥比我高一届，叫邱志远，和我在同一个学校，在重点班601班，成绩还算可以，却在初二的时候变差了，我也不知道为什么，也没有多问。","如今他来找我，到底有什么事情，我实在是想不透。我哥打开我房间门，我也坐在了床上，他说，你现在有钱没？我想买了个手机。我一听是买手机，顿时就兴奋了，其实我还是有存了几百块钱的，为的就是以后可以买自己想买的东西，本来我也想买的，我哥却在这时候开口了。我说，要多少？他说，还差两百块。等买了之后我们一起用。我没有说太多废话，我说行。他说明天一起去买吧。我说嗯，可以。","后来我借了我妈手机打了电话给林冲，我说冲哥，没好意思啊，明天我有事，不能去教官那了，我们先别去吧。他就笑着说，那行。你明天去做什么事。我说，明天和我哥去买手机，这不方便点吗。他就诡异地笑说，我看你是为了扣妹吧，就那林月是不是？我一时之间脸红的不知如何是好，随后说了声嗯。然后他就哈哈大笑，说眼光不错啊，努力追，一定会追到的。我说，算了吧，我就是一穷屌丝。他说，放心，兄弟支持你。我说，有你这句话就够了。","第二天，我和我哥向我妈问了些钱就说去买衣服，然后拿着钱就去中山区买手机了。那时候我们也没有到年龄，就没可以开车去，我哥开摩托车到了搭车路口就停下了然后放车了，我们就搭公共汽车去。去到中山区时，挺多人的，很多卖东西的，我们找了一家卖手机的就进去看了，里面的手机还真心不错，看起来就美观，但是我是一点都不懂。","我哥叫服务员拿了几部来看都不满意，然后我们就去车别家了。我站在旁边也没有说什么，就是挺累的。后来我们进了一家算是蛮好的店，里面价格也好。服务员还是一个漂亮的大眼睛美女，当时我就看着她走神了，她的声音很好听，她说很高兴，有什么可以为你服务的吗？喜欢什么手机可以看一下。这要是可以睡一个晚上即使折寿一年也愿了，怪不得顾客那么多，原来这老板有一套啊，或者说老板就是一个老色鬼。 后面我们看了台喜欢的手机就开始讲价，可是她说，不好意思，这种牌子的手机不能降价了。我们赚的已经很少了。当时我就觉得她贱，妈的这手机赚的会少钱，你他妈的坑谁啊，长得漂亮的美女说谎实在不应该啊。她实在不知如何是好，就叫老板出来了，虽然对方是美女，但是我们实在没有那么多钱，还不能成为美女的裙下鬼。","果然出来的老板是一个大腹便便的人，带着眼睛，他眼睛从眼镜上面往外看显得超级猥琐，这时候实在不能用有些委屈来形容了，这太低估他了。老板就和我们说了很多什么性能问题啊，牌子啊，还有做生意不容易。可是我们就一口咬定，最后他还是不给，我们就打算走了，还没有走出去，他就说，唉……算了，那便宜点卖给你们，450就450了。我和我哥暗自笑了笑，折了回去，从一种角度看，说实话这人就是贱，非得这样才卖，早卖不就好吗，浪费时间，都是在那讲价来讲价去，最后还不是要卖。从另一种角度看，人家老板做生意也不容易，能多赚点就多赚点，当然不能轻易卖出去，但是我们也不能因为觉得人家不容易而爽快地买，我们也不是土豪对吧。我哥刚想买，我就扯了下他衣服，我说，哥，那么贵要不去我同学那买，可以便宜几十块钱。我哥犹豫了一下，说那走吧。那老板就说，看你们是学生，就再少点，399块。也祝我生意久久，怎么样？我心里开心的不得了，就因为一句话就少了五十块，所以说时间就是生命，金钱就是生命，时间就等价于金钱，老板你再和我们耗下去可是浪费钱啊，你这么做就很爽快，很醒水了嘛。后面我哥付了钱，我们拿着手机就走了。","我们走出了手机店，然后就准备去买衣服。去出去时天气还是有点热的，说实话我一点都不喜欢这种的天气，我更喜欢的是冬天，可以穿的很暖，走在街上看着过往的人群。虽说已经九月份了，但是这种夏天的炎热让人实在受不了，浑身是汗臭味恶心透了，一想起宿舍那股味道我直接倒吸了一口凉气，这日子真是难受。天气那么热，我只想快点回家，话说回来我好像很久没有买衣服了，如今才和我哥一起出来买。我们去了百货商店，第三层楼那里卖的都是男生的衣服，琳琅满目，有几家也热闹非凡，要是这卖衣服可以卖出去，那是超赚钱的，商家都是提高三四倍的价钱，真是坑啊。","我们进了一家衣服店，老板是一个中年男人，他递了只烟给我哥，我哥也很爽快接了，然后老板又递了只烟给我，我说不用了，我不抽烟的。他也没有说什么，我哥就看起了衣服，试了几件，那衣服是灰色，我哥又是斜刘海的，上面头发有些往后翘，所以一看就有点非主流的范。再看看我自己，穿的普普通通。我也看了几件，都是白色的，显得比较精神，也比较凉快点。然后问老板多少钱，那老板也没说太多，我们觉得价钱还合理，讲了下价就买了，老板也爽快的卖了，我们出了去，他还说下次再来啊。我觉得这老板其实蛮好讲的，价钱也可以，他这样也是赚少点，卖多点，再多赚点，我们刚才买了那么多估计他也赚了不少。后来，买了衣服之后，我和我哥就去吃了粉，吃完他说去上网，我也没有啰嗦直接跟着去了。"],"chars":3371},{"no":"22","title":"去上网","text":["跟着我哥去了间网吧叫新新网吧，那里人也不算多，毕竟区里很多人家里都有电脑，这么热的天他们也不想来。","那老板是个比较年轻的青年，又是一个非主流，留着一个鸡窝头，然后叼着烟在那玩着游戏，我们一进去，鸡窝头就说，远，又来上网啊。","我哥说，是啊，最近生意怎么样？随后我哥给了他一只烟，他拿出一只烟给我，我哥说，这是我弟。不用给他，他还读书，不抽烟的。那鸡窝头张嘴就笑，吸了口烟说，我操。你自己也是学生，又抽烟？还管你弟啊，来，不用听你哥的。我再次摇摇头傻笑说不用了，他热情豪爽地说，三好学生。得了，不逼你了。他又教育我说，看好喔，不要学你哥。整天就知道抽烟喝酒。我哥说，操，山鸡你好意思讲我，你自己不是那个样。随后他们就聊了几下。我也只是尴尬地笑了笑，没有多说什么。看得出来网吧老板跟我哥也蛮熟的，上网也是便宜点。我没有身份证，所以就用临时卡，那鸡窝头又教育我说，看你个小学生来上什么网，又没有身份证，又没够年龄。以后还是好好读书，别学坏。","我见他说话这么豪爽，人也大方，就也开玩笑的说，没办法，读不去啊。他就说，一看你就是读大学的料。我忍不住也笑了起来，这人实在太逗了，估计上学那会没少听老师讲大道理，这讲起来一套又一套的，讲的大道理那么多，看来老师也有传人了啊。","我和我哥找了间包厢就进去了，里面很多人都是抽烟的，让我受不了那个味道。我开始什么也不懂，我哥就教了我两下，我就听歌，然后上了QQ。上了QQ之后，我加了我哥QQ，我哥又教了我聊天打字，还有进空间，好友分组什么的。我自己则是很快就学会了，电脑这种东西，基本的操作其实也不算难。","我的好友就只有林月和楚楚还有我哥。我把分组弄成了，","▷我 0/0","▷会 0/0","▷一直 2/2","▷喜欢你 1/1","然后把林月放在了“喜欢你”的分组，弄完之后，我心里有些小开心，这种暗恋的感觉有些怪，有些开心。本想进林月空间，却发现自己被限制住了进不了，需要回答问题才可以。我看着林月也在线，就慢慢地打字发了过去。我发过去说，在？她回，嗯，有事吗？我一看真快啊。我慢慢地打出，你空间的密码是什么。期间她就又发了很多条信息过来。","她说，你终于上QQ了啊，有什么事吗？怎么不说话？你还在不在？你不说我下线了啊。真的不说我真下了啊……她看了我发过去的信息后，才回复我说，不能告诉你，我空间有秘密，不能让你看我空间的秘密。","我说，就看一下而已。","她说，不可以。她又说，你打字好慢啊。","我呵呵一笑，说，新手嘛。","她说，好吧，聊天久了就打的快了。","我说，你空间有什么秘密，还不给我看。她发了个调皮的表情过来，声音滴滴滴地响，她发过来说，秘密就是秘密，为什么要告诉你。","我说，好吧。她说，看你这么想看，那等哪天本小姐开心了就给你看。","我发了个微笑😀的表情，说好啊，我等着。","边聊天，我又把网名改为 某人 ，然后发了条说说，在个性签名那写道：在我的生命中很开心可以遇到你。","才刚发完没多久，空间就提醒有人评论了。我一看，竟然是林月和楚楚两个人同时发过来的，她们都赞了我。","林月评论说，(><) 是说我吗？呵呵，我也很高兴遇到你。","楚楚评论说，嘻嘻，看你说的好像是我喔O(∩∩)O 呵呵，我自恋了。","我回复她们说，你们怎么那么快，我才刚发完说说你们就来评论了。","林月说，刚才进了你空间看了一下，所以就看到了。","我回她说，我空间什么东西都没有对吧？呵呵。","她回复，是啊，就一条说说。","我说，新手，新手，谅解一下。她说嗯。而楚楚说，刚才我逛空间时看到你发说说就来评论了，想不到你这个好学生还会去上网啊。还带了个敲打的表情。","我说，那是。谁说学生就不可以去上网，这叫做与时俱进。","她说，好好好，我不懂行了吧。我呵呵一笑，也不知道回她什么，就没有说了。","后来我又进了楚楚空间看了一下，里面发的说说写的全是她的心情，也有一些转载的日志。她还在说说中提到我，说班上有个帅哥，嘻嘻。然后就很多人评论，还有林月也评论说，楚楚，你说的是不是明峰啊？她回复说，这都被你知道了。林月就说，你在我面前讲了多少遍了，我不知道是假的。她说，人家可是喜欢你啊。林月说……唔，没有感觉到。然后发了个调皮的表情，就没有再说什么。","我心里有些猜疑和模糊了，我真的不知道林月是否喜欢我，可是和她在一起为什么会感觉那么好，看得出她比和别人一起更开心。可是她从来没有透露出喜欢我的意思，难道她真的把我当成普通朋友？她在空间评论的又是什么意思？她空间的秘密又是什么？是否关于我？还是另一个她暗恋的人……女生的心思真的好难猜，不像男生那么直白，或许是因为有了无法得知的疑问，才会一直想着她，每一次想着在夜晚的路灯下问她，你喜不喜欢我。想想我内心也纠结了，我该怎么办，心里有很多疑问却无法得知，很喜欢她却不能告诉她，想起来我就心烦意乱，然后就听起了情非得已，似乎歌词写出了我的心声，歌词里说：","难以忘记初次见你　一双迷人的眼睛","在我脑海里　你的身影挥散不去","握你的双手感觉你的温柔　真的有点透不过气","你的天真　我想珍惜","看到你受委屈　我会伤心","只怕我自己会爱上你　不敢让自己靠的太近","怕我没什么能够给你　爱你也需要很大的勇气","只怕我自己会爱上你　也许有天会情不自禁","想念只让自己苦了自己　爱上你是我情非得已","我一边听着歌，一边跟着唱，然后楚楚在QQ上发了条信息过来，嘿嘿，在干嘛？","我回答说，听歌啊。她说，哦，我一个人在家好无聊啊。","我说，去找林月啊。她说，算了吧，她在练钢琴。我淡淡地回复了一个哦字。人家确实是大家闺秀，不像我这种懒人无所事事，想想我们之间的差距真的很大，可是那又怎样，我喜欢她，我告诉自己一定要感动她，一定要追到她，只要我努力，我相信我可以的，抱着这种想法我心里好受了一些。","我问她，那你在家干嘛？她说，无聊呗，所以才找你聊天啊。我说，你不会看电视啊。她说，电视没有什么好看的，超无聊的。对了，你在哪个网吧？我说，新新网吧啊。","她说，那离我家那么近，来我家吧，你楚楚姐我请你吃东西。我说，我和我哥一起来的，那这样我先去跟我哥说了声，告诉他我自己回。她说，嗯，那你快点，晚了冰棍都融了。我回她说，你家不是还有冰箱吗？呵呵，等着我啊。她说嗯，我在家等着你啊。然后我跟我哥说了一下，他说知道了，我就拿着买的衣服去楚楚家了。虽然天气有点热，但是我还是觉得蛮值得的，你要想着，大热天的一个女生在家，穿的又少，她爸妈又不在，是多么好的一件事。想着我下面微微支起了帐篷，我又想歪了，我暗骂自己太色了，赶紧想别的地方去。","路上的人很多卖水果的，我想我这空手去有点挺不好意思的，所以就买了个西瓜去了。我看了一下自己的装扮，穿的还可以，简单， 整洁。左手拿着衣服，右手拎个西瓜，我笑自己这是去看亲戚吗？因为上次去过林月家了，所以对楚楚家的位置我也不陌生。我坐电梯上了七楼之后，还偷偷看了林月家一眼，看看能不能看到她，不过我这次的目的不是来看她，所以我没有多加停留或者冲动到去敲她们门，给她惊喜。我理了下发型，咳了几下，确定没有什么问题之后就敲了楚楚家的门，没多久她就过来开门了。"],"chars":2826},{"no":"23","title":"楚楚的失态","text":["楚楚打开门，然后依靠在门上，说来那么快啊。","我把西瓜抖了下，说是啊。吶，给你买了西瓜。我这不是怕你无聊早点来陪你吗。","她笑了下，说嘻嘻，好感动。","我说，难道你就准备让我一直站在这里啊。","她说，先生，欢迎光临小女的寒舍。我斜着看了她一眼，说难道我穿越了？她说，少废话，快进来吧。然后她啪的把门关了，我把西瓜放下，坐在她家大厅的沙发上，里面的空调很凉，我深深吸了口气，自我陶醉地说了声好凉啊。她从冰箱里拿出两杯奶茶，给了我一杯，说废话，有空调肯定凉啊。","我说，是啊，是啊。看来楚楚你的服务蛮周到的吗，还有奶茶。对了，你爸妈呢？","她说，我外公生病了，他们去医院了，就我一个人在家。我就开玩笑说，难道孤男寡女的，你就不怕我对你做什么。她说，你不喜欢月月吗？我就不信你能对我做什么。说完得意中又有点忧伤，难道她真的喜欢上我了，不能吧，她不是说我是小白脸吗，平时也就开玩笑而已。我被她这么一问，有点心虚了，嘴倔强地说，我没有喜欢她啊，你想多了。还摆出一副很随意，无所谓的样子，越是这样我却越是心虚，心跳的很快。","她说，是吗？我脸红了下，说，是啊，我对她就是朋友关系啊，我和你也是朋友。照你那么说，我也喜欢你咯。","她说，得了吧，你这个小白脸，本小姐还看不上呢，说你长得帅就以为本小姐喜欢你，你以为我是那么随便的人吗？说完还哼地一声，受到冷脸的我，赶紧尴尬地笑着说，好好好，你不是随便的人。她说那是。 我转头又说，你随便起来不是人。她丢了个遥控过来砸中了我的手，说嘿嘿，中。你才随便起来不是人。我走过去用手支撑在沙发上，俯身看她，眼睛盯着她开玩笑说，是吗？","她双手交叉挡在胸前，两只脚弯曲回来放在沙发上，因为天气炎热她就只穿了超短裤在家，大腿白白地露在外面，她上身穿了个低胸的白色T恤，尽量用手挡住了，我看着她的眼睛，她的呼吸很紧促，肩膀上下晃动着，脚也不自然地摩擦了几下，我这样看着她，随即她才说道，你想干嘛？我知道事情可能败露了，所以就用食指碰了下她的下巴，说，哈哈，逗你玩呢，看你紧张成那样。","她说，还不是你那眼神色眯眯的吓到我了。我说，有吗？她说嗯。然后我们俩才平静地坐了回来，她喝了口奶茶，问你今天去买什么衣服了？我说裤子和上衣啊。是我哥叫我一起去的，我也很久没有买衣服了，所以就去了，买了后就去上网了。她说，原来是这样啊。我说，那你以为这大热天的我闲着没事干，出来逛街啊，我又不像你们女生那么爱逛街。她说，逛街是女生的本性，月月比我还爱逛街，衣服超多的。我说，她有那么爱逛街，你太夸张了吧。她说，不信你自己去问啊。我说，算了吧，为了这去实在有够无聊的。她说，也对。那不说这个，你也一身汗的，要不去洗下澡，让我看看你新衣服怎么样，也好给你评价一下。我说，那还不是普普通通。她说，你先换上去看看啊。我说，真要看啊。她很肯定的点点头。我无奈之下就进去了简单洗了个澡。","她家的浴室跟林月家差不多，我刚进来差点就以为这是林月家呢。其实刚才买衣服的时候，我也没有全买白色的，也买了件黑色的，上初中以后就不像以前买衣服那么单调了，我就试着买黑色的看看效果怎么样。我想那就穿黑色的吧，以前穿白色的，现在穿黑色的，总不能还是小白脸了吧。因为身上有汗，我就抹了点沐浴露洗了下，擦干身子把衣服穿上，整个人明显感觉清爽多了。","我走出浴室后，她在那看电视，我淡淡问道，额……觉得怎么样？其实心里却还是很在意她的看法的。 她说，哇……不错喔。看你穿上黑色的上衣，有另外一种气质了，没有那种小白脸的感觉。她边说边走了过来，围着我饶了一圈，然后鼓手拍张。我心里觉得蛮高兴的，被夸奖得心里甜滋滋的。","我说，呵呵，是吗。好看就好。我们又坐回了沙发，我说，在这也好无聊哦。她说，废话，不然我找你来干嘛。我说，你自己一个人玩电脑不行吗？她说，玩两下就没怎么想玩了，都是听歌比较多，我又不喜欢游戏。我说，好吧，来。把遥控给我，让我看看有什么好看的频道。她坐在我旁边，我就把遥控从她手里拿了过来。然后随便按了几下，就看到星空卫视播着《流星花园》，她说，停下，就看刚才那个《流星花园》。我又把台调了回来，我说这个啊？她说对，就是这个。她就抱着大棉熊在那看，双脚盘曲收回，她看得很入迷，我们的手时不时也碰了几下，她的皮肤很细嫩让我感觉很舒服。","仔细一看她还是蛮好的，与林月相比之下，她是比较随意和开放的，经常开玩笑的那种，但这是对熟悉的人来，对陌生人更多的是一种无视。而林月，认识了她那么久，反而觉得她是比较可爱，偶尔开玩笑的那种，她更注重自己的修养和行为，对人也很关心，对陌生人也很有礼貌，这或许也是因为她太有爱，所以才显得胆小。我眼睛盯着电视，却同时想着她们两个人。","楚楚看的就比我入神多了，她手抱着熊很稳，用力抓着，眼里一副痴情的样子，嘴里还说，道明寺，你快去追啊，快去追啊……","我说，要不你去当导演得了。她用熊打了我一下，说吵什么呢，我这是入戏好嘛，很难得的。我说，好吧，你很有演戏的天分。她说，嘘……别吵。啊……怎么不去追啊。可是接下来就完了，播起了下集预告，然后唱起了主题歌曲《情非得已》。她就问我，你还记得我们班那个陈雨唯唱的那首歌吗？就是这首，超好听的。","我说，记得啊。她说你会唱吗？我说会一点点。她说，唱一下吧，我觉得男生唱应该比较好听。我有些尴尬，觉得在女生面前唱歌挺紧张的，但是为了不让她失望，还是跟着电视唱了起来，她也跟着唱了起来。 最后结尾时，她转过头看着我，唱着：爱上你 是我情非得已。","她说，你唱的很好听。","我说，是吗？谢谢。我可是第一次在女生面前唱歌哦。","她低着头用手玩着熊，我感觉气氛突然尴尬了，她说，明峰，你知道吗？其实我很喜欢你，也许你不相信一见钟情，但是从我看见你第一眼开始我就忘不了你，和你在一起我感觉很开心，很有安全感，我平时开玩笑说喜欢你只是为了知道自己在你心里的感觉。虽然看你总是对月月比对我好，但是我就是喜欢你。就像歌词里唱着，爱上你是我情非得已。我不知道你是否喜欢我，但是今天我真的忍不住要告诉你，我真的很喜欢你。","她说的每一句话都深深印在我的心里，也许歌词都唱出了我们的心声，她心里不知压抑了多久，在此刻突然说出又需要多大的勇气，她的每一句话都是发自内心的，我心里充满的是感动。我也没有说什么拒绝的话，如果这时说出来的话，反而会伤了一个女孩的心，也会让气氛变得更尴尬，关系也会糟糕。我站了起来，说嗯，谢谢你……喜欢我。我又尴尬笑着说，不说这个了。她随即站了起来，闭着眼睛紧紧抱着我，没有说话。我一时之间也不知道怎么办好？心里有点挺纠结的，我用手摸了下她头发，说不要这样了，等下你爸妈回家看见了就不好解释了。她说，我不管，我就要抱着你。","我望了下四周，又看着眼前的这个女孩，她这样紧紧抱着我很舒服。因为本能身体反应，我屁股稍稍往后翘了下。我的手也不知道放在哪里，觉得很不自然，于是就用手抱住了她。然后把脸贴到她头上，闻着她的发香，而此刻的我心却复杂万分。","她说，我听到你的心跳了，好快。我说，是吗？她说嗯，真的。我真的有想把她推倒的冲动，心里猥琐的幻想的那种感觉，可是一想到结果我就不敢做了。我保持着仅剩的一点点理智，放开了她，说不要这样，你让我好好想想。她说，好吧，刚才对不起。脸上也是一阵羞涩。我换了另一个台，然后说，这件事不要告诉别人。她说知道了，我又不是傻瓜。她一开玩笑，气氛就缓和多了，感觉她也变回原来的性格了，我们又聊起天，她讲起了林月的事情，我也认真听着。不小心讲到去村医那件事，气氛又尴尬了一点，但是这次我很快就转移话题了。后来，去她房间放了下歌，她的房间有很多布娃娃，床上有点乱，书桌上放了很多书籍。电脑桌上有台电脑放在那，我进去玩了会电脑，她就坐在床上看杂志。玩了几下，我也熟悉了很多，操作起来也快了，她还夸奖我说，学的挺快的嘛。我说，那是，这是天赋。","她竖起中指，鄙视地说，夸你两句就得意了啊。我呵呵一笑，继续玩电脑。到下午五点多的时候，我就准备搭车回家了，其实我是怕她爸妈回来不好解释，她说过她爸妈最反对她早恋了，其次如果林月来找楚楚，看到我们这样，我在她心目中的形象岂不是全毁了吗。她说要送我，我说不用了，然后拿着东西匆匆地走了，她站在门边捂着嘴笑，挥手跟我说了声，再见，路上小心啊。我也说了声再见，然后就去搭车了。"],"chars":3347},{"no":"24","title":"换新座位","text":["回到家的时候，已经六点多了，我妈就问我怎么那么晚才回？我说，我去同学家玩。她说，去同学家玩那么久的吗？也不知道早点回来，吃饭没有？我说，吃了粉。","我觉得我妈实在是太唠叨了，整天担心这担心那的，管这管那的，我又不是小孩子了。就随便和她讲了两句就进房间了。","想起今天和楚楚的事，我就觉得很刺激，我看了会电视觉得有点累就休息了。八点多的时候我爸就叫我起来吃晚饭了，我很不情愿的起来了，睡觉时还做了一个梦，梦见和楚楚做那些事，虽然很色，但是我就喜欢这么贱，我又安慰自己说这是人之常情，本能反应，是男的都会这样。吃完饭休息了一下，我就洗澡了，然后去我哥房间。买手机的事情我爸妈是不知道的，所以吃饭的时候我也没有提这件事。其实我现在对手机的要求也不是很强烈，毕竟在学校可以见到林月她们，就是在家无聊时想和她们聊天，所以我就决定在学校手机我哥用，我在家玩两下就可以了。和林月她们聊了几句，也不知道说什么，就说了句，我看会电视，不说了，再见。我就回房间了看起电视，没多久就困了。","第二天早上，我迟迟才起，我妈一大早就喊我起来吃早餐了，我没有管她，捂着耳朵继续睡，后来她讲了我两句，见说不动我就没有说了。这一天，没有什么安排，我就待在房间看电视，看累了就休息下，然后想想林月和楚楚。","下午天气还是很热，可是不得不去学校了。等车时人很少，见很久没有车来，我就买了一杯凉粉站在那等。后来就有车来了，再不来的话估计就要死人了，等车实在是一件麻烦的事情，需要很大的耐心。这天气那么热，你还不让我搭车，再不来老子就不去学校了，太扫兴了。搭车时里面空气很闷热，人挤来挤去更是难受了，我感觉到浑身的汗直流，我背后和一个女生贴着，可能她也觉得太不舒服了，身体就在那扭来扭去。我暗想，妹子，你这让我情何以堪啊。我不敢去看她的脸，如果长的丑的话就太恶心了。后面，还没有到学校的时候就有其他人要下车。司机一停车，大家都由于惯性往前倾了一下，后面一位大婶就说，让一下，让我过一下。那女的就让开了，然后转身过来了，我一看她的脸，微醺的脸，甚是可爱，我心里感觉挺甜的。她也看了我一眼，然后便害羞地低下了头。下去了几个人，但是汽车里明显感觉不到空间变大了，这交通也实在落后，那么多人挤一辆公交车。司机突然一发动，我本能反应抓住了铁架柄，但是那女的竟然直接抓在了我的手臂上，我当时故作镇定地不去看，心里却是希望她不要放手。我看了她一眼，她却低着头不做理会，车平稳一点的时候，她才抓向另一方，说了声对不起。我没有回答，避免说起话来的尴尬。","下了车，我还意犹未尽地想着刚才的事情，可是想到楚楚和林月她们，我就觉得自己不能对不起她们，就不去乱想了。去到学校时，宿舍里happy的很，情歌王在那秀唱功，脚马马在那和别人下象棋，而宿舍里的游戏狂魔李光浩则在那和其他几个人侃侃而谈，他算是我们宿舍里的人才，玩游戏超疯狂，而且玩的也超牛逼，他经常去通宵，一看就是一个土豪。人称二哥是也。","军训一个星期下来，我也大概知道了他们的名字。我没怎么玩游戏，但是听他讲也是蠢蠢欲动的，太刺激了。我走过去问他，二哥，又在说玩CF啊。他说，是啊，这个星期我抽了一把靓枪。我说，这游戏有那么好玩。他说，肯定好玩了，下次我带你去，哥带领你独领风骚，分分钟爆头给你看。我说，你也是牛逼。那行，那有空跟你去玩一下。","大家说的不亦乐乎，因为教室实在太热，所以迟迟才去，不然教室那么热会出人命的，所以能争取一分是一分，珍惜一秒是一秒。","我边穿着鞋子边说，差不多要晚点呼了，二哥，去教室了没？他说，等下，我穿下鞋子。那个啊……我跟你说，你那把枪后坐力太大了，下次我丢把靓枪给你。猥琐就很不乐意我说的话了，具有深度哲理的话从他嘴边脱口而出，他说，这个有句话不是说时间就是生命吗，坚持就是胜利。这可是古人说的，竟然流传下来，说明已经得到了人们的赞许，我本人也是非常认可啊，说的实在太好了。所以说我们在宿舍要坚持到最后一刻，这样才能保证少受罪，这其实也是珍爱生命的一种啊。嗯……这两句话说的实在太有哲理了，瞬间启迪了我的人生啊。","宿舍人一听，全都鄙视的竖起来中指，你他妈再吹逼看看，我保证不打死你。我说，猥琐，你这是什么歪理。情歌王就说，猥琐，你为什么要放弃治疗了。猥琐很贱的说，因为没有药了，全让你吃完了。情歌王听的不乐意，就没好气的说，滚一边去。然后我们宿舍的人就悠哉地去教室了，有几个学霸一早就去了。这么晚了林冲也没有来，也不知道怎么样了，他说要打鸡哥估计一定成了，我也不知道去不去好，老实说我挺怕被我爸妈知道了，不去又不够兄弟，想想就揪心。这个星期黄毛也没有来找我了，心里挺开心的，就他那样想泡林月，除非她妈是男的，根本不可能，哈哈。我和林月关系又好了，可是楚楚的事情真是让我很为难啊，我也不去多想了，随机应变吧。","去到教室时，班主任已经站在上面了，下面却是叽叽咋咋的一片，林月和楚楚讲的一些事情，笑的合不拢嘴。而脚马马一去到座位，第一件事就是和旁边的那个长的青春逗的女生讲话，我无奈的摇了摇头，唉……祝你们幸福吧！学习委员温可鑫在那忙着预习什么的，想想她真的是够淡定的。那个非主流美女陈雨唯却坐在座位上，时不时和旁边的人说着话，我一看旁边的不是别人，正是飞哥，我记得他不是坐在那里的啊。我想了一下，大概猜到了原来是飞哥喜欢上她了，所以才去和她聊天，缠着她。老实话这样明目张胆的我还是第一次见，太直接，太他妈的贱了，不过我喜欢。","可是人家陈雨唯根本对她一点兴趣都没有，更重要的一点是，飞哥长的就是混混那样，谁会喜欢一个懒散的人。可是飞哥还是不放弃，一直缠着她，看来她也不是那种随便的骚货，也是挺自爱的。这种美女，对我来说也只是可远观而不可亵玩焉。我是宿舍里最后一个走进教室的，我脸上保持的淡定地从班主任面前走过，路过时班主任就骂了句，当班干还这样，下次早点来。","我说知道了，就回座位了。楚楚就在那偷笑，说看你还那么迟才来，活该。我看着她，她丝毫没有什么不一样的。我说，教室那么热，那么早来干嘛？她说，看书啊。我说，别装了，看你刚才一直在讲话。林月和楚楚对望了一眼，说糟糕，被发现了。","我实在无语了，林月在旁边看着书，我问她在看什么书呢？她说，疯狂阅读啊。我说，有那么好看吗？看你看的那么入神。","楚楚叹了声气，说明峰，一看你就没有看过吧。我说，是啊，讲什么的？林月就说，就是一些文章，有智慧的，爱情的，亲情的……","我说，哦，那借本我看吧。她从柜桶里拿出一堆，说，你自己随便看吧。我随便拿起来一本爱情的就看了起来。这时，班主任就说大家，请安静一下。这个啊……军训现在结束了，我们班也取得了第二名的好成绩，大家都做的很不错。现在这个星期开始，就是正式上课了，希望大家好好学习，有什么不懂的就问。还有一个事情，就是正式上课要调整一下座位，我等下就念一下座位表。嗯……大家有什么意见吗？","下面就响起了一片讨论声，大家都很兴奋自己同桌是谁，更重要的是前后的女生是谁，这可是关系到以后的缘分问题啊，主动出击才是王道。","情歌王就说，老师，我不想坐前面。班主任眯了一下眼睛，说一看你就是不认真听课的人，那就要把你放在第一张桌。全班哈哈大笑，情歌王就无辜地说，老师，不要啊。我上课肯定很认真的，你把我放在第一张会让我很有压力的，这会严重影响我的学习的。","班主任说，有压力才会有动力。就这样决定了，不要说了。情歌王无奈的趴在桌子上，我暗骂他这是作死啊，不说还好一些。接下来，一些女生就说不想坐后面什么的，男生有了情歌王这个惨痛教训，没敢多嘴了，只有几个学霸要求说坐前面，班主任不知道笑的有多开心，还说，看着没有，多向这些同学学习。","后来班主任修改了一下座位表，就念道，右边第一组第一列，张晓，刘书雨，杨洋，谢军雄……王望，呃……汪汪，王汪。这一听怎么那么像狗叫，大家听了都捧腹大笑，班主任也尴尬地说，这个同学的名字很有特色啊，呵呵。后来念到我名字时，我又仔细听后面是谁，可惜不是林月，我觉得挺失望的。","念完之后，林月就说，要不你和老师说一下吧，让我们坐你后面。我说，我怎么说啊，我说的话肯定不管用啊，还是你们去吧。楚楚说，你还是男生没？这都要我们女生去。不行，就你去了。我说，那要我怎么说。她说，随便你。林月就说，那就说因为我们是班干，所以有什么事情也好一起商量。我说，真这样说啊……她说嗯，放心吧。","下课后，我就去找班主任，低着头也不知道怎么说，可是为了面子，我还是说，老师，那个……林月同学她们说要坐在我后面，这样班上有什么事情也好商量。我不敢看他，而是背着手站在旁边，他就说，换什么换，我这都安排好了，如果你一换，那坐在前面的一些同学肯定也想换到后面，这样我怎么向其他人交待。我说，老师，换一下应该没事的吧。他没给我好脸，说不行就是不行，不能换。我站在那里迟疑了一下，无奈也只好回去了。林月问我怎么样，我说。他坚决不让我们换，你自己去说吧。林月和楚楚就去了，简单说了一下。结果，这真的就换成了，看来美女的魅力就是强大，连老师都可以轻易说服，其实这班主任也是男的，对美女当然抵不住诱惑，更重要一点这班主任本身就有点小猥琐。换成了座位，我心里挺开心的。上课后我就坐在座位看起了书，没有和林月她们聊天了。"],"chars":3725},{"no":"25","title":"美女英语老师","text":["我坐在座位上看着从林月那借来的《疯狂阅读》爱情篇，一点一点读了起来，我的眼里不禁有一些酸痛，这本书就像是在写我们的青春。","我和林月，正如偶然相遇的两人，一起度过了一个美好的三年，我却不敢说着我喜欢你，直到毕业那天，她站在我面前，说再见。她似乎在等待我什么，我却说不出话来，直到走远了，才发现自己有什么话没有说，再后来少见面了，感觉她不在了，才躲在被子里偷偷地哭。","我想着就忍不住趴在桌子上，我不想让别人看到我眼角的泪水。我告诉自己，总有一天，我会站在她面前，告诉她我喜欢你，我不能让自己后悔。其实，有些事情犹豫太久就会后悔，不管结果怎么样，喜欢一个人就努力去追吧，喜欢一个人其实并没有错，如果你不想后悔，就勇敢去追求你想要的。我也不想去多想，就一个人无聊的在那画画，这是我一直的习惯，我画了一节课把林月的样子画了下来，看着自己的杰作，我很是满意，我把它夹在了一本笔记本里，然后放了起来。","期间，猥琐就瞄过来，问我在干嘛？我踢了他一脚，说画画呢，你看什么看，滚一边去，不知道看别人隐私是不尊重别人的嘛？","他笑了笑，说那你画什么东西，告诉我一下吧，或者传授我两招画画的，以后我好扣妹啊。看来这小子扣妹有一套一套的，可是现实里他的扣妹神技却不符合他的期望值，我只想对他说，哪凉快去哪待去，爱滚哪滚哪去，别打扰我。猥琐就抓着我手臂，然后左右摇摆着肩膀，说明峰，你就教教我吧。我和林月她们听到这同时做出了恶心呕吐的动作，我憋着嘴，皱着眉头，说猥琐佬，你别再恶心我了，你他妈的是女的啊。 他一副人畜无害的样子，说恶心更健康吗？","楚楚就说，胡一伟，我很怀疑你是不是个基佬？楚楚和林月说着就捂着嘴笑了，我赶紧远离他到一边去，解释说，我没有搞基的爱好，你不要找我啊，或者班主任很符合你的口味，哈哈……","被我们一说，他就一副我是北方孤独一匹狼的神情，唉，你们都不懂我。说着就45度角望着着窗外的天空，我们实在无语，也不再理会他，要不然真是被恶心得把前天吃的都给吐了出来了。","晚上第一节课下课后，林冲也来了，我就走过去，问他，喂，冲哥，怎么那么迟的，该不会去上网了吧。他说，你他妈的滚蛋，你以为我像你一样网瘾少年啊。我是去接我姐，所以晚了点来，帮她搬东西超累的，哎哟……那个，强子，帮我捶一下背。这时他的同桌就很听话的帮他了，我一看，就说，呵呵，冲哥，你什么时候收的小弟啊？他说，我们志向相同，他就认我当大哥了。","那强子也点点头，说是啊，我太佩服冲哥了。我说，是吗，那什么时候咱也来个什么桃园三结义。林冲一听，马上拍桌，说好啊，那就这个星期天吧，我们一起去喝酒怎么样？强子爽快的答应了，我犹豫了也答应了，然后我们就哈哈大笑了起来，女生们就看了过来，我赶紧说，冲哥，低调点。他说，行，听你的，低调点。这时我才仔细打量着强子，头发有点长，也是斜刘海，牛仔裤，蓝色的上衣，皮肤是标准的古铜色，洋洋洒洒带着几分帅气，他比我矮点，却比我壮多了，估计也是能打的，不知道他和林冲打谁厉害，我暗想看来武林高手在校园啊。","随后，我又问他，冲哥，你姐长得漂亮没？介绍给我吧。他说，没漂亮的，你不是有林月了吗？他妈的想脚踏两条船啊，再说我老姐可不喜欢姐弟恋的。强子插着裤带，就说，冲哥，那你不介绍给明峰，也得介绍给我啊，我年龄应该和你姐差不了多少，我没有女朋友的。他给我们的头一人拍了一下，说你们两个都给我混蛋，强子你就不用说了，妈的，普通班的女生你天天去搞，女朋友没知道交了多少个了？明峰，你自己都还有林月，有这么个美女你还跟我装。我挠了挠头，说这不是还没有成功吗？强子说，不着急，这种事情慢慢来。我说强子，看来你很有经验喔，有机会传授我两招。他说，行，有空再说。后来我又问林冲打鸡哥的事情准备的怎么样了？他只是简单说了句，准备好了，放心吧。这个先不在这说先。我说，嗯。这件事强子也知道了，他也会去，我有些尴尬，林冲就说，没关系的，这件事交给我就可以了。我说嗯，心里却是过意不去。后来下课后我们就回去睡觉。","第二天早晨，又是很早就起床了，这种生活真是不习惯，简直是要人命啊，我拖着疲惫的来到操场，里面已经很多人了，由于初一的还没有学，所以初一的就站在旁边看，我看了林月她们一眼，说了声早安，然后就站着睡觉了。吃完早餐后就上教室搬桌子换座位了，新书刚开始不是很多，我很轻松的把桌子搬了过去，然后林月她们因为是女生，所以我就主动帮她们了。搬完之后感觉有些累了，额头上已经有少许的汗，楚楚就帮我擦汗，是辛苦你了。我也没有说什么，觉得气氛挺怪的。而我的同桌竟然是情歌王，唉……这以后可得受罪了。","开学第一节课是数学，我感觉很困就拍在桌子上睡觉了，我从情歌王那里借了几本书把书立的很高挡住老师的视角，而情歌王则是在那边唱歌边听课，林月和楚楚也如愿以偿坐在我身后，她们可比我认真多了，还做了笔记呢，其他一些角落里掺杂着讨论声和聊天的声音，实在无聊，不知不觉我就睡着了。","下课后，感觉也没有那么困了，林月坐在我后面，她用手拍了我一下，说你是来读书，还是来睡觉的，第一节班主任的课你就敢睡觉。我揉了揉睡眼，然后张开嘴巴大口呼吸了一下，说这保持着充足的睡眠才有利于听课嘛。她说，懒得跟你说。楚楚就说，诶，你们知道嘛？听说我们班的英语老师是个美女喔。我说，是嘛？她说肯定是美女。我淡淡哦了一声然后就继续睡觉了。下课后教室里可吵闹多了，我也没有怎么睡着。","上课后，一个清脆的声音隐约回荡在我耳边，Hello,everyone,class begin。林月用脚踢了一下我的凳子，然后站起来说，stand up 。我抬起头往后看着她，干嘛啊？她小声地说，上课了，快起立啊。而情歌王这时还沉浸在歌声里，带着耳机在那自我陶醉，我拍了他一下，然后闭着眼睛站起来了。随即不久我又坐了下去，这时我是属于半醒半睡的状态，也简单听到了上面的英语老师的介绍。","不过她是用英文讲的，我也只是听懂了几句，只记得她说她叫邓诗意，以后就是我们的英语老师了，很高兴认识大家之类。对于英语，小时候学了一下，多多少少也接触了一些，不过也只是皮毛，会简单的对话而已。可是这个班上的人似乎很少懂英语，我只能说这镇里的学校太落后了，很多人都是一副欣喜若狂的样子，重要的一点这是个美女老师。开始时老师点了几个同学自我介绍，林月她们也被点到名字了，她们一口流利的英语赢得了一片狂呼和掌声，老师也称赞了她们，我这时我模糊地坐起来，看着她说，你们两个真是才女。楚楚说，那是当然咯。而林月说，谢谢夸奖。","可是接下来让我意想不到的是，她竟然点到我名字了，我当时楞了一下，这真是怕什么就来什么，我看了林月她们一眼，用眼神问她们怎么说啊？她们纷纷摇摇头，说不知道咯，自己看着办吧。一副看好戏的样子。其他角落的女生也纷纷向我投来了目光，一时之间感觉自己如果回答不出肯定丢脸丢大了。","我站起来，用手扶着桌子，这一看，那英语老师简直就是大美女啊，苗条的身材，身高也有一米六几，穿着一套古典的长裙，柳叶眉，洁白无暇的脸蛋宛若出水的芙蓉。自然卷的头发，戴着一副优雅自然的亨得利眼镜，面带着笑容，洁白的牙齿露在外面，甚是漂亮，这简直就是一位古典美女啊。用“一顾倾人城，再顾倾人国”来形容是再合适不过了。","她微微笑着说，hello，nice to me you 。我也微笑着说，nice to me you too。You look really nice smile 。她捂着嘴笑着低了下头，然后抬过头说，thank you。然后她慢慢走下来，把书捧在胸前，接着说，your English is very good 。Do you often learn English？","我保持着心里的冲动，脸上表现着一副自然淡定的样子，其实心里早已乐开了花，这简直就是赤裸裸的调戏美女，也不知道我为什么会那么大胆，只是心里就有这种冲动。我谦虚地说，Oh，thanks，I like English， so I sometimes read foreign novels ，for example，《The old man and The sea》，This book is very good, I appreciate the old man and the shark brave fight, he is a brave man. In the end, he was a success. （哦，谢谢，我喜欢英语，所以有时候会读一些外国名著，比如《老人与海》，这本书写的非常好，我很欣赏老人与鲨鱼搏斗的勇敢，他是一个勇敢的老人。最后，他是成功的。 ）","其实我说这些的时候，都有点觉得自己太装逼了。她听完之后，眼里充满了震惊，看着我眨眼，又问了其他，我也只是简单回答，她说Thank you for your introduction, very good, sit down。（谢谢你的介绍，非常好，坐下吧）","我也松了口气，对于自己的表现也是满意，坐下之后我赶紧手都抖了，感觉有些发冷了，我马上搓手缓解一下。英语老师上到讲台后，简单评论了一下我的介绍，当然这是用中文了，一开始只是个互动，还是要照顾一下其他同学的，全班鼓起了掌，我很享受这种感觉，所以一直努力让自己变的更强，装逼也要有实力嘛。","林月和楚楚也说，看来你深藏不露啊。我说，还好啦，只是学过一点。可是这时英语老师又说，ming feng,At noon, you''ll come to my dormitory? I have a word with you, my dormitory in the dining room on the third floor of 301 。","我啊了一声，这我真的听不懂，不知所措地说，yeah。她微笑地点了点头，继续上课了。我看见老师没有看过来，就转过头问林月，诶，她刚才说什么，我没有听懂。","楚楚就不高兴地说，人家老师叫你去政教处呢，谁叫你敢当众调戏她。","林月也说，看你还敢不？我一听就紧张了，该不会把我叫到政教处，然后被领导骂，签字画押吧。我说，我不就是说她笑起来很好看嘛，这也有错。瞬间她们两个表情就不对了，我也意识到了什么，说其实我更喜欢你们两个笑。她们对望了一眼，又看着我说，是吗？我说真的。","楚楚接着就说，好吧。她刚才其实是说：中午可以来我宿舍吗？我有话跟你说一下，我宿舍在食堂三楼301 。我说，真的啊。心里开心极了。上天待我不薄啊，以后得多烧点香了。她们一看我表情开心的样子，马上又变脸了，这女生实在是难伺候，我又简单安慰了她们几下，就认真听课了，可不能留下什么不好的印象。上午又上了地理和生物，历史，老师讲的挺好的，同学们也是听的很认真，但是我对这些也没有什么太大的兴趣，时间过的很慢，在无聊中第五节课了，终于可以去吃饭了。"],"chars":4380},{"no":"26","title":"美女老师宿舍","text":["中午的时候，我就兴高采烈地陪林月她们去吃饭，脚马马问我怎么那么高兴，被女生强奸了啊。","我说，差不多吧，嘿嘿。强子本来想请我吃饭的，可是因为我陪着林月她们，他就说下次吧。情歌王望着我离去了背影，我听到他对我们宿舍的几个就悲叹地说，中午的时候不用等他了，估计是不会回来了。好吧，都让猪哄了。然后把事情告诉了他们，虽然刚才他那句话我不爱听，我长的比猪帅多了好吗，但是看他们羡慕嫉妒恨的样子，别提有多高兴了。","和往常一样，我和林月她们打饭之后就去树下的石桌上吃，可这次我简单吃了两下就饱了，楚楚就说，瞧你那样，至于那么开心吗。我说，没有啊，我很正常啊。随后林月就和楚楚说了一些有关学习的，却是充满了醋意，我看着心里挺高兴的。","当然临走的时候，我还是好心的帮她们洗碗，然后解释说，英语老师长的这么好看，是男生当然开心了，不过我还是比较喜欢和你们在一起的时候。我们宿舍的人不知道有多想去，我要是摆着一副不乐意的表情，估计会被他们揍一顿。","林月就说，哦，原来是这样啊。楚楚说，真的是这样。我无奈了把头后仰了一下，说那你以为啊。她说，好吧，那你早点回来，还要午睡呢。我说好的。她们看着我离开，我就故作淡定地插着口袋慢慢地走着，心里却想着另一番画面。等走到楼梯那里时，我才加快速度，像狼一样的往上爬，这速度简直超越刘翔啊，我都佩服我自己有如此惊人的爆发力。这时间就是生命啊，所以我不能浪费时间在走路上。上到三楼时，我喘了口气，然后整理了一下，才又平稳地敲门，我把手背在后面静静地等待。没多久她就来开门了，她说，那么早来啊。我说是啊。她说，快进来吧。我进去看了一下四周，东西很多却摆放的很整齐，有一张电脑桌，还有一个书柜，床旁边摆放的是铁制的架衣台，因为空间蛮大的，就摆有两张床。","我一看，就觉得这次有些不妙了。我问，老师，这怎么会有两张床的。她就端着水过来说，给你水。哦，这个啊。是因为教师宿舍不够，所以只能一个宿舍住两个人了，我和隔壁三班的秦老师一起住。我看了地上摆放了两双拖鞋，一双是粉色的，另一双竟然是男的。瞬间觉得心碎了，女神突然有点瑕疵然后我实在难以接受。我控制不住自己的情绪，问那是男的，还是女……的？她就笑了，我不明白。她解释说，当然是女的啊，你把老师当什么了。","我指了下那双拖鞋，她笑得更厉害了，说呵呵，你说这个啊。其实呢，这是因为秦老师是北方人，比较高大，所以她就买了双男生的拖鞋。当时我还笑她呢。","我松了口气，说原来是这样啊。对了，老师你找我有什么事。她就把凳子往我这边移近了点，翘着腿，双把手放在膝盖上，嗯了嘴巴一下，说，嗯……其实呢，老师找你来，是想和你说些事情的。就是今天上课的时候嘛，你表现的非常好，同学们也觉得你很棒，所以呢我想请你当英语科代表，你觉得怎么样？","我闭着眼睛，不知道说什么，然后说，谢谢老师这么看重我，可是我觉得自己是比较懒散的，所以胜任不了。她就拍着我肩膀说，放心，老师会支持你的。你要相信自己可以做好。（其实她根本不知道我懒散到什么程度，我懒的时候你就算打我也不会去做，我想做的时候你怎么拦我也没有用）","我说，算了吧，老师。我觉得自己真的不行。她说，我相信你行的。我一想我的话怎么那么怪，什么叫我不行的，我想着想着竟然就突然说，我肯定行啊。","她就很高兴地笑了，说真的，你愿意当科代表啦？","我说，老师，不是的，那个……你误会我的意思了，那个……我是说……这真不好解释，一时我很为难也不知道该怎么说才好，真是一个头两个大了。也许她也想到了什么，脸红着把身体侧向了一边，说好吧，老师不为难你了。说话的时候眼神里却是缠绕着失望，脸也是露着不开心，看着美女难过我心里也不好受，我说，老师，那我帮你推荐个人吧，我相信你一定会满意的。她才转过头看着我，说真的吗？是哪个？","我故作高深地犹豫不说，大脑里却快速回想着班上认识的同学。林月？不行，她是班长，这样会很累的。楚楚？她对这些根本就没有兴趣。脚马马？猥琐？冲哥？强子？情歌王？二哥？这都哪跟哪啊，这都是什么人，一个个英语都是渣渣。突然我想到了一个人，学习委员温可鑫，她应该可以。随即我微笑着说，温可鑫同学，我觉得她可以。","她说，那好，那你就跟她说一下，不行的话老师可要你来当哦。我说啊……老师怎么可以这样。好吧。她就得意地说，因为我说老师啊。这么一看，她却有着孩子气，后来我又问她一些事情，她也回答了我。而她更多的是和我聊英语什么的，我觉得无聊，可能她的目的也达到了，我受不了这拷问，就说，这么迟了，我该回去睡觉。她说嗯，再见。其实我更希望她说的是，秦老师没有回来，要不在这睡吧，不然会被记迟规的，可惜没有啊。我说，老师再见，午安！她说，嗯，快回去吧。","走回宿舍时，我还看了一楼女生一下，想目睹里面的风采，可惜灯光太暗，什么也看不到，只看到几个穿的超短裤的女生出来晾衣服，不过那长相简直无法直视，而是又是大象腿，这又恶心了我一把。回到宿舍时，里面很安静。我就在那敲门，结果他妈的一个都不给我开门，都他妈的在装睡，脚马马还假装发出打呼噜的响声，我说，操你妈，来个人开门啊。别再装了，知道你们没有睡。他们就在里面偷笑，我说，睡着了还偷笑啊，别装了，赶紧开门。猥琐假装刚睡醒了样子，坐起来了一下，我以为他是来开门，结果又睡下去了。这给我气的。宿舍里的几个就在那捂着嘴笑的不亦乐乎，情歌王还嘀咕地说，猥琐，你真他妈的贱。演得真像，牛逼啊。然后又是一阵傻笑，我听着实在不爽，这他妈的玩笑开过头了好没啊，让老子一个人在外面站，你们在床上躺着，够潇洒的啊。","我生气地用手大力拍了一下门，隔壁宿舍的骂了过来，他们也觉得有点过分了，就过来开门。我往地上吐了口水，说操，差点被隔壁宿舍骂，你们倒是潇洒在那装睡。进到宿舍后，我刷牙洗脸了一下，他们就在我旁边问我刚才去英语老师宿舍怎么样啊？我就摆着一副不告诉你的样子，他们就干着急地催我快点讲。情歌王说，讲一下要死啊。而脚马马则是搬出他的诗歌，在那独自感慨，说众里寻他千百度，蓦然回首，那人却在灯火阑珊处。我说，滚一边去，别在这卖露风骚。强子也是缠着我，我就说，好吧，等下再说，你们让先洗个脸行不？我一脸不爽和无奈地看着他们一个个。","我坐到床上，情歌王就站在下铺，脚马马趴在我床对面，强子就坐在我床上来，二哥坐在下面抬头看着我，林冲没有听，而是躺着那“闭目养神”。","我们各自凝望了他们一下，我说，哎呀，我忘记要说什么了。他们就摇我，说别装了，快点讲，快点讲。然后我就风花雪月的什么的就乱说了出来，期间添油加醋的编了一个故事，脱口而出就说，刚开始时英语老师很友好的请我进去，我进去一看，他妈的就一个人啊，这孤男寡女共处一室的让我这胸前小鹿就不停地乱撞。然后英语老师在那吃饭，还问我吃饭了没有，我说没有，她就开玩笑的说不介意的话和老师一起吃吧。我果断的答应了。我停顿了一下，咽了口水，他们就问，然后呢。我说，可是可惜的是没有碗，我就说要不老师吃完后再给我碗，她迟疑了一下还是答应了。当然了，我没有让她洗碗，其实我并不介意的，而是直接用了，这可是等于间接亲吻啊，我怎么能放过这么大好的机会，我果断把碗拿过来了。这时脚马马仰天长叹，悲痛欲绝的样子，一副要死要活的样子，说然后呢……其他人也是一副伤心的样子。而我则是一副自然的表情，把这当作很正常的事情讲了。然后我又简单讲了一下英语老师找我的事情，他们听的不耐烦，就说，这个不用讲了。讲重点，后面还有没有。我看着他们一副要吃了我的样子，就说，后面的我就不说了，说了估计你们会伤心死的。我这么一说，他们却更好奇的想知道了。我摇了摇头，深呼吸了一口，说好吧，那我讲了之后你们别哭啊。他们个个都马上点头，很认真的看着我，这就像是在进行一项人生中重要的研究，每个人都表情凝重，不敢有丝毫的差错。","我说，后来也没有什么，就是老师在找书的时候不小心磕到了头。情歌王着急地问，那怎么样了？严重不严重。强子说，你快说，然后呢？我咳嗽了一声，说然后她觉得挺痛的，就叫我帮她擦药酒。你们说这种事情能拒绝吗？肯定不能啊。我就温柔地看着她，边擦边吹着气，后面擦的有些累了我又换了个姿势，就坐在她后面，接下来的事情少儿不宜啊，这个就不讲了吧，呵呵……我再看他们时，感觉他们对人生已经绝望了，一个个有气无力的爬回床，不过强子还是知道我在吹逼，就安慰他们说，他妈的，你们别伤心了好吗？这你敢信，没看出来他在吹逼啊。随即情歌王他们才恍然大悟，不过这时脚马马凑回来，欲哭无泪地说，不是啊，他身上还有香味。接下来真的是悲痛的哭声了，这感觉就像是死人那样，我控制自己不去笑，躺下去时却时忍不住欣慰地笑了，这要是真的发生了该有多好，我又随便幻想了一些事情，不久也困的睡着了。","中午起床的时候，我又是坚持了一分钟才起，不管多困我还是起了，总不能旷课吧，这是原则问题。","下午的课没什么，唯一可以轻松点的是有一节音乐课，而音乐老师却是一个实打实的中年大叔，教我们的也是一些古典音乐，这简直是粪坑里打地铺，明摆着找死（屎）吗，听着他在那啊啊啊的乱哄。","我说这还让不让人活了，这很容易精神分裂的好。我把情歌王的耳机拿过来一支，也听了起来，DJ的旋律让我瞬间摇摆着头，跟着节奏一些走，呦呦，还是这些歌好听。","下午的时候，我跟着林冲，强子去跑了步，他们两个可轻松多了，呼吸也很平稳，虽然强子看起来是那种风流的花花公子，可是人家不像我这个小白脸那么虚弱，反而有古铜色的皮肤，为他增添了男性的魅力。跑了几圈下来，可把我累的，简直像狗一样。林冲笑着说，瞧你那样，累的像狗那样，以后多来锻炼就不会了。我说，是啊，好久没有跑步，这第一次跑还真是累。林冲就说，嗯，今天就到这里吧。我说，放心，我还是能再跑几圈了，冲哥，你可不要小看我啊。他说，不是，今晚我们去找一下鸡哥，所以早点回去洗澡吧。我一听心里又是一阵复杂，不知道为什么听到鸡哥的名字，我就有些紧张和害怕，就会想到打架什么，也许是太过于安乐，所以一出现这种事情就会让我很害怕。不过我表面上也没有什么，咬咬牙告诉自己，怕什么，不就是打架吗，妈的，我还怕他不成。顶多挨一顿打，打不死我他就惨，别让我再看见他。回到宿舍，我等了一会，等身上的汗干了就进去洗澡了，今晚注定不会平静。"],"chars":4126},{"no":"27","title":"宣战前","text":["六点半的时候，我们就匆匆地赶去教室了，开始正式上课了去的人也多了，已经有很多同学坐在了自己的座位上。但是很多都是拿着书在那扇凉，和旁边的人讲话。长得比较丑一点的就在那认真的学习，人家没有资本，只能拼命学习了，说不定以后有钱了就可以去韩国整容，摇身一变大美女，嫁给高富帅，成为白富美，环游世界，走向人生的巅峰。未来究竟会怎么样谁也不知道，只是每个人都在坚持着自己心中的冲动和感觉，走自己喜欢的路，一直在延续。","脚马马一进教室，她旁边的长着青春痘的女生就热情的向他深情的呼唤，这家伙就笑的跟猪一样灿烂。我们一边进教室，我一边问他，嘿，你小子行啊，这么快就把到妹。人家叫什么名字知道了没有？他说，废话，肯定知道了，她叫钟小燕，人家可是主动告诉我的哦。他一副洋洋得意的样子，却表现的很为难，似乎想告诉我们他也不想啊，但是人家是主动送上门的。我也不好拒绝是吧，你知道我这个人不会拒绝别人的。 我说，滚蛋吧你，你哪有那么大魅力，估计是你拼死在座位表上偷偷看的吧。他说，这你也知道。我笑了笑，猜对了觉得很开心，要说这家伙有魅力我还真不信，瞧他那样，浓厚的卷毛，黝黑的皮肤，还有那奇怪的夸张八字脚，简直是太丑了，而且丑的很特别，换句话说就是长的特别丑。不过他转头自恋地对我说，虽然名字是在座位表看的，不过是人家主动跟我讲话的，人家可是很欣赏我知道那么多古诗，话说这桃花运一来挡也挡不住啊，人有魅力怎么遮掩都会被发现啊。我说，得了吧，别在这乱吹了，去找你的小燕子吧。说完我实在受不了走回自己的座位，我还得陪我的两位美女呢，他也笑嘻嘻的往自己的宝座飞去。而陈雨唯今晚洗了头发，显得格外的清晰，几个蠢蠢欲动的男生就互相推着对方去，说，你去问人家QQ啊。另一个就说，你又不去。这时飞哥可能是因为受到了几次冷脸，也不再把她逼的那么紧，而是慢慢来。","我看着这一切，感觉自己像是世界以外的人，我自己什么也不是，在这个繁华的校园，我只是默默无闻的一个初中生，很多大风大浪在我面前都不知道如何是好，我如果只会读书，拿什么去保护自己喜欢的人，如果我只会读书，那我的青春找谁一起回忆。我很害怕我什么也没有留下，更害怕看着自己喜欢的人受伤，害怕看到她们离去的那一刻。","林月用笔戳了我一下，说你在那想什么呢，我说没有啊，无聊随便想想而已。她也没有说什么，然后低着头遮遮掩掩不知道在那写什么，楚楚就表情夸张地笑她，声音延的很长，哦……月月，在写情书啊。","她说，没有啊，记点东西而已。那给我看一下吧。楚楚说，还伸手抢过来。可是林月一把抱住了，然后丢进柜桶，我就很好奇那是什么，问她写什么呢，我也很想知道。说这是秘密好吗，都不可以看。","楚楚就抱怨说，我们都是多年的好姐妹了，看一下也不行啊，你不也知道我很多秘密啊。林月白了她一眼，你那叫秘密啊，都是说一些帅哥什么的。","我说，那什么叫秘密？你空间的那些？楚楚就很惊讶，说明峰，不是吧，你进不了她空间。","我说，那你以为啊，她限制了我。说着话的时候我肚子真是满满的怨恨啊。楚楚就拍我肩膀和我打包票说，放心，下次我上QQ的时候给你看一下她的空间。这对我来说真是一个天大的好消息，我说，好啊，楚楚，这可是你说的啊。不可以反悔。她说，肯定不会。可是林月也只是淡淡说了声，随便你们，反正我空间又没有什么秘密。我当时就觉得奇怪，她不是说有秘密不让我看嘛，为什么又会说没有，我实在想不透，楚楚在这我也不敢明问她，后来又继续看《疯狂阅读》了，她们看了一下课外书，又聊天什么的，最后才是预习明天的新课，这女生就是勤奋啊。","第一节下课的时候，我就把今天中午的事情告诉了温可鑫，她没有什么意见，只是问我为什么不当科代表。我说，不想当，这太累了，不适合我。我又感觉好像不对，太累还推给人家，这不是明着找死吗，我又赶紧补充说，其实我觉得自己做不好，你比较合适。她也明白，就答应了。","这项神圣的任务完成以后，我也得到了解脱，可惜等级没有上升，HP和MP还是一百，也没有劳动报酬，奖励什么的，说白了这就是附加任务，真是坑啊，两边都为难啊，幸好人家学习委员通情达理，不然我可能会死的很惨啊。你想一下，如果作业没有完成，估计科代表就是抄双倍啊，提问的时候第一个中招的也是科代表，去拿试卷什么这些跑腿工作也是科代表，这一上一下的还不得累死。这件事情有了结果之后，我也松了口气。却突然又紧张起来了，因为强子走过来和我说了句，第二节课大课间去宿舍找鸡哥宣战。","我怀着压抑的心情趴在桌子上，随手翻阅了一下书本，却一点心思都没有，如今大战快要来临，我却不知如何是好。","林月看我一脸的苦闷，就担心地问我，明峰，你怎么了？不舒服吗？要不要我陪你去看一下。","我说，没用了，谢谢。她说，好吧，你不想说我也不勉强你，不过你自己注意一下。","楚楚也跟我说，有什么事都可以和我们说一下，我们都是你的朋友。","这种事情我也不好跟她说，毕竟人家是好学生，是来学习的，而我现在就是一个坏学生，如果告诉她我去打架她会怎么看我，想想这又是一阵烦恼，这个社会真是充满了无奈与现实。我眼睛盯着书本，在那唉声叹气，猥琐就像一只讨厌的苍蝇，在那飞来飞去吵闹不停，他一看我这表情又来损我了，他嘻笑着说，明峰，你这姿势是不是你大姨夫来了？林月和楚楚一听就忍不住笑了起来，这猥琐实在是太逗逼了，难道他来到这个世界上就是为了来秀逗的，这个……真是一个伟大的逗逼，为人民带来了欢笑，我们是不是该举国欢庆？游行人民大会堂。","可是我却笑不出来，我正心烦着他又来打扰，我直接没好气地骂他，你大姨夫来了你是这姿势啊，爱滚哪滚哪去。他却依然坚持地说下去说，难道我是看错了，这是你大姨妈。大姨妈，大姨夫，真是傻傻分不清楚。我内心的愤怒燃烧起来，大声说了句，滚。他见我真的生气了，也不敢乱说了，刚才那一幕被林月她们看见也是吓了一跳，这还是我第一次发脾气，可是我也懒得解释了，心里正烦着的我又继续趴在桌子上了，等待着的就是下课铃声响起。"],"chars":2399},{"no":"28","title":"上鸡哥宿舍踹门","text":["“生于忧患，死于安乐。”","这人，习惯了平静之后，就会变得慵懒起来。可能是因为和林月她们过的太开心，所以才忘记了仇恨，前几天我还热血沸腾的，这才过了多久，我就觉得紧张害怕，不过还是为了兄弟二字我都豁出去了，因为他们是我的好兄弟，永远的兄弟，更重要的是我还要有自己的实力保护自己喜欢的人。","离下课还有几分钟时，林冲就从座位过来找我了，然后上面的值周班干就警告他，林冲同学，现在还没有下课，请回到座位上去，现在警告一次，警告三次后我就记名。","林冲不耐烦地说，你要记不就记咯，我又不会拦你。可能是林冲的话有些过于嚣张，这时很多人都看了过来，飞哥也是翘着腿，双手放裤带里，然后还起哄说，记啊，记啊，人家都叫你记了。林冲瞪了他一眼，低声跟我说了声，我记住他了，妈的，大盘村附近的人就很吊啊。嘴那么贱迟早有一天我打的连他妈都不认识他。然后又接着说，不说这个先了，怎么样，走了没有。我心里还是有些害怕被记名的，更何况我是副班长，不过我也不犹豫太久，直接爽快地说，那走吧。先回宿舍。临走的时候，我就跟值周班请假，不管他听不听，反正我是说了，爱记就记吧，我也不是什么好学生。林月想问我去哪，我说，有事先走了。我们宿舍几个要好的也看了过来，其他小宿舍的则骂我们没有素质，竟然敢提前走。而飞哥晚上是在小宿舍住的，白天就回家，他那个表情真是欠揍，有实力了我一定打他，好像恨不得看到我们被处罚那样，这种人活在世界上就是渣，早点死了还好，我心里暗骂道。","走在宿舍的途中，微风瑟瑟，空中打着雷，树叶也摇摆不停，宿舍楼的窗啪啪的响，晾在宿舍的衣服也被风吹的飞舞，有几条底裤还被吹了下来，那场景真是漫天飞舞，比什么都壮观。估计是要下雨了，这时普通班也很多人提前走了，很多人都在狂呼，炎热之久，久违的雨水终于来临，不知要以怎样的心情来迎接才能不失这场雨，这注定不会平静。","强子说，看，还是我们机智，知道会下雨，所以提前回宿舍了。林冲说，别废话了，回宿舍收衣服吧。我们回到宿舍收了衣服，就坐在那里商量，我说，冲哥，等下要怎么说。他说，等下就直接跟他挑明了，单挑群挑随便他，就约好星期五放假那天下午。强子说，嗯，行。我说，那等下会不会打起来。他说，估计不会，敢再打我们他就等着见他祖宗吧。我深了口气，宿舍里就我们三个人，觉得挺沉重的，强子这时就掏出烟来，然后给了一支林冲，说，冲哥，先来支烟潇洒一下。","他很直接就接了过来然后点了起来，他们还是第一次在我面前抽烟。强子本来想给我的，却又收回去了，说副班长是三好学生。不能抽烟的。我一听就不乐意了，就直接抢了过来，说强子，都是兄弟，还谈什么三好学生。我也点了起来，然后深深地吸了一口，这味道让我感觉自己瞬间成熟了一点，心里也没有那么紧张，难怪那么多人喜欢抽烟，不禁可以装逼，还可以缓解心里压力。","我们又随便聊了一下女生，等待着这支烟抽完。这时我们宿舍的有一个人回来收衣服，他看了我们一眼，也没敢多说，估计也是胆小的，应该是老师派回来替宿舍的人收衣服的。我们没有管他，继续抽烟，毕竟人家也没有惹我们，正所谓人不犯我，我不犯人，人若犯我，我必逐加还之。","等烟抽完之后，我把他丢进了厕所，而林冲把它丢在地上，然后用脚狠狠地踩灭它，说准备好了没有，我们走。然后我们三个人就揣着裤带走上去了，林冲在中间，虽然他不高，但是他留着小平头，然后又叼着烟，就显得十分拽了，强子背稍稍弯曲，双手揣裤带里，走的时候还摔了下头发，而我换上了那天买的黑色上衣之后，一手房在裤带里，自然的走着，头微微昂起，眼神中带着愤怒和嚣张，表情里也混杂了紧张，激动和热血，九分帅，十分拽。","我们来到鸡哥宿舍门前，外面有几个人站着打闹，此时鸡哥正在和别人斗地主，玩的不亦乐乎，我们直接往宿舍门里揣了一脚，然后他们宿舍的人全都看了过来。","鸡哥张嘴就骂，操你妈，哪个踢的门。林冲就嚣张地走进去，我们也跟上，他点着烟说，是老子怎么着。","鸡哥一看是我们，立马就很拽地站起来，说他妈的，那天打你还不够啊……喂，小胖，看到没有，这个就是那天被我打的像狗一样趴下那个。旁边一个长得像猪一样的胖子就很贱地说，是吗？鸡哥，打的爽不爽？他说，肯定爽了，爽爆了。","林冲愤怒的止住了他们的对话，大声说，吵个鸡巴啊，别废话，那天是你们人多。这个星期放假在外面打怎么样？单挑群挑随便你，怕的是孙子。","能在别人宿舍这么吊的人恐怕只有林冲了，根本就是从气势上占了优势了，再加上他那脸，还有身手，他们宿舍的人都有些害怕了。几个胆小的更是假装睡着了。宿舍里充满了挑衅和浓浓的战意，鸡哥也不嬉皮笑脸了，反而是严肃地说，妈的，来就来。眼睛瞪的好大的看着我们，好像吃定我们的样子，他旁边几个也是一副狼的样子看着我们，在空气中僵持了一下，没有人敢说话，就互相看着对方，释放着挑衅，我的心跳的很快，这种场面还是第一次见，我只能见机行事，看着林冲和强子。强子就指着他，放声说，那天如果没有看到你来，你就是孙子。我也把下巴尖尖地抬起，对着鸡哥说，等着，别走啊。鸡哥说，我还怕你们不成，群挑怎么样？显然他也不是林冲的对手，那次惨痛的教训给他留下了深刻的印象，可是这狗就是不长记性，竟然找人来群殴我们，非得打他们一顿才肯好好做人。林冲也不甘示弱地说，得，记住你说的话。然后用手指着他的眼睛，两人的眼神在空气中磨出了火花，导火线已经点燃，剩下的就是等待。林冲拽了一下嘴，然后和我们说，走。","我们头也不回的就走了，留着鸡哥一副很不服的样子站在原地，然后用脚狠狠地踢了门一下。我们回到宿舍之后，林冲就问我，明峰，是不是刚才害怕了。我傻笑地说，有点，有点。不过有冲哥在我怕个毛啊。强子就拍我肩膀说，行，冲你这句话，够意思，我强子没有白认识你。我们三个就在宿舍里爽快地大笑起来，然后又刷牙清洗了一下烟味就上教室了。"],"chars":2342},{"no":"29","title":"大战前的平静","text":["我们回到教室以后，里面的人已经安静下来了，班主任也坐到了讲台上，我进门说了声报告就想出去，结果班主任直接就走过来，林冲就说，老师，不必你大驾光临了，我们自己回去就好了。全班的同学听了忍不住笑了起来，这个班就林冲最嚣张了。班主任没给我们好脸，直接就说，你们几个给我出去一下。我无所谓地走了出去，看我等下怎么辩他哑口无言。","出去时我低声地跟林冲他们说，这件事交给我，对付老师我最在行，我爸妈也经常这样，所以对于这种事情我可以轻松搞定，放心吧。我们三个站在门口没有说话，班主任说，你们为什么要逃课？","我说，老师我们只是提前几分钟而已，没有逃课，这是有区别的。","他说，就算没有逃课，你们为什么提前走，谁允许你们了。","我说，没有谁允许啊，所以我跟值周班请假了。","他说，请假要跟老师你不知道吗，值周班请假根本就不算数。","我也无所谓，转口说道，我这只是告知他而已，并不需要得到他的认可。难道我肚子痛也要得到老师的批准，然后写好请假条，等着老师确定这是事实，签字以后才去吗。这样……我会拉在裤子里的，老师。我自己说着也忍不住笑了起来，林冲他们更是笑的夸张。","班主任感觉颜面扫地，有失尊严，就发火说，这个不一样。那你们说一下你们去干什么，难道三个人同时肚子痛去拉屎啊？","我说，老师你说的还真差不多。我们只是回宿舍收衣服而已，刚才你也看见了，吹那么大的风，后面肚子有点痛还真的去拉屎了，这三个人轮流就久了点，嘿嘿。","他说，收衣服不能等到下课再去吗，等那几分钟都不可以嘛？","我笑了笑，摆摆手无奈地说，呵……再等几分钟估计我们的衣服就被吹掉了，我回去的时候已经看来我们宿舍有几件衣服被吹走了。读书固然重要，可是我们也要保护自己的东西，不能造成不必要的损失，对吧？老师。","班主任一时真的像是吃了翔一样有苦说不出，想想就好笑。他说，那好吧，这次原谅你们，下次有什么事情首先要告诉老师。我们三个很诚恳很诚恳地说，知道了，老师。进去的时候，林冲和强子就猛的锤我，说你小子，行啊，那么牛逼。不过当班主任站在门口时，我们又淡定地走回了座位。我也简单和林月说了一下，她和楚楚笑的肚子都痛了，却还一直在笑，说就你会说，连班主任也敢欺负。我一脸人畜无害地说，我也只是实话实说而已。后来我和林月和楚楚又小声聊了一下，不过值周班干假装咳嗽提醒了，我也不好继续讲话。","第二天依旧是无聊的上课，除了语文和数学，还有英语，其他我都是随便听听。至于原因，那就是因为我对语文兴趣还是蛮浓厚的，而数学只要上课认真听，做一下习题就可以考出好成绩，这我也不能解释，我只能说这是天赋。英语的话，有个美女老师，怎么能不努力学习呢。","而语文老师，则是一个断了右臂的中年男人，叫杨健华，虽说才四十多，却已经长了很多白发，脸也是有些臃肿，估计他这个样子生活肯定不方便吧，这一只手怎么上小便啊，更何况急了会是什么情况，我真的是难以想象。他的字刚健有力，气势磅礴，讲课也是滔滔不绝，知识渊博的他带动了班上的气氛，我也听的很入迷，从心里还是很佩服他的。有些古诗一些同学不知道的，脚马马就争的抢答，其实那些我也知道，毕竟小时候被我爸妈逼的也多。","有一句竟然全班除了我之外没有人可以回答出来，那问题是：问世间、情是何物，直教生死相许。请问后两句是什么？或许这两句千古传颂的名句很多人都知道，可是却没有人去了解过他的后面两句。我见迟迟没有人回答，就在老师快讲时，我站了起来，说：“","问世间、情是何物，直教生死相许。","天南地北双飞客，老翅几回寒暑。","欢乐趣，离别苦。就中更有痴儿女，君应有语，","渺万里层云，千山暮雪，只影为谁去。","横汾路，寂寞当年萧鼓。荒烟依旧平楚，招魂楚些何嗟及。","山鬼自啼风雨，天也妒。未信与、莺儿燕子俱黄土。","千秋万古。为留待骚人，狂歌痛饮，来访雁丘处。”","我还简单讲解了古诗的大意，他对我是很赞许，还说对诗歌蛮了解的，很不错。被自己佩服的他夸奖真是一种崇高的荣耀，很多女生也为了鼓掌，有个肥胖一点的女生竟然大声喊，明峰，好帅。忍得班上一阵狂笑。男生则是非常的不屑和讨厌，而林冲他们倒觉得没有什么，情歌王倒是嫉妒的想要把我毁尸灭迹，脚马马倒是痛苦死了，他的小燕子痴痴地看着我，为我鼓掌，搞得我都不好意思了。不过他可以放心，我没有他那么重口。我很享受这种感觉。","这几天下来很是平静，只是宿舍的东西偶尔被人偷，连老子的红色底裤都被偷了，他们也不嫌恶心，林冲的拖鞋可能是太老土了没有被偷，而情歌王的衣服被人偷，脚马马的牙刷竟然被偷了，天啊，估计偷的那个人会得病了，这个学校是有多烂啊。","体育课的时候，就和林冲他们一起打篮球，那家伙虽然不高，但是弹跳力超好，技术也厉害，强子好几次都被他大盖。而我算是初学者，他们就教我运球，教我过人的动作，刚开始不怎么习惯，可是过了十多分钟就觉得顺手多了，楚楚还夸我刚才上篮超帅的呢。他和强子后来要单挑，我就在旁边看着，真是帅爆了，一些女生坐在树底下看到这一幕不禁尖叫起来，随即尴尬的用手捂住了嘴。我在旁边看着他们的动作，把每一个细节都记住了下来，然后自己一个在那思考动作，自己练了起来。虽然没有他们厉害，但是我这学的也算蛮快了，投球也变得有手感了，我知道这种事情不能急，只能慢慢来。一节课下来又是满头大汗。上课的时候偶尔睡觉，有时又画画，这个星期过的很平静，可我知道这不会平静。越是担心时间就来的越快，转眼就是星期五放假的日子，林月又问我要不要一起回，我还是拒绝了。","放假那天下午，林月她爸爸依旧早早来了，而楚楚也跟着她一起回了，我们挥手告别，我说了声，叔叔再见，林月，楚楚，拜。汽车引擎一发动，她们就走了。"],"chars":2261},{"no":"30","title":"打群架","text":["我这时就上教室找林冲，他们这时空着手没有带东西回，我说，冲哥，现在怎么办？他说，我叫的人已经来了，我们现在去接他们。我说，好的，我们走吧。","学校外面有几个摆地摊的，已经很多学生在这里买东西了，出了校门，往路口走了不远我们就走到了大盘村附近的几颗桉树下，那里聚集了大概有十多人，有一大半是跟我差不多的初中生，有几个应该是初二的，这估计是别的中学的。我们三个去到那里的时候，就有一个手上有刀疤的人咬着竹子走了出来，旁边有几个估计初二样子的也跟着出来了，林冲就过去抱着他，说啊力，这一年你还是没有变啊，听说你在五中混的挺吊的是吗？","那刀疤就说，一般般吧，我现在是班上的扛把子，在学校还可以，认识年级扛把子的，这几个是初一的想跟我混，就带他们来见世面了。林冲拍他肩膀说，行啊，啊力。不多废话，先来支烟，你他妈的咬什么竹子啊。刀疤嘿嘿一笑，说谢谢冲哥。然后林冲给了我和强子一人又一支，本想给刀疤旁边几个的，刀疤拦住了，说冲哥，不用给他们了，他们现在还没有资格抽你的烟。他也没有啰嗦，说嗯。刀疤就问，冲哥，你这次叫我来打谁啊？","林冲就很愤怒地说，是一个鸡头，妈的，刚来这个学校没多久，就来我们宿舍闹事，上星期还群殴我和我兄弟。对了，这是强子，这是明峰。我们互相问候了一下，也熟悉起来，和这么爽快的人说话我也变得豁达起来，有这种兄弟真是什么也不用说了。我也叫他啊力，他却给我起了个外号叫峰子，开始我觉得挺不爽的，可是后来想想有个外号也不错，而却也算霸气，我说，啊力，这个外号起的不错啊。林冲也说，啊力，你这小子读书没厉害，倒是起了个这个霸气的外号啊。啊力不好意思地抽了口烟，说峰子喜欢就好。啊力又问，这个人背景怎么样？林冲说，放心，啊力，这都查好了，他就是在普通班混的一般而已，认识几个高中的，听说她妈为了她能在这个学校，还和校长有一腿。我就奇怪地问，冲哥，这他妈怎么样你都知道。他说，废话，我要想知道不简单。刀疤就说，得，有冲哥这句话就够了，敢打你，我让他后悔这辈子做人。兄弟们，等下下手狠点，如果他妈的害怕的话，乘早给老子滚蛋。后面的人齐声说，放心，力哥，我们保证打的他妈都不认识他。我们这边士气高昂，准备的也差不多的，这时啊力也从旁边拿出了几根木棒，我们就叼着烟在那等着，旁边有几个人迟点走的，走过时都害怕牵扯到赶紧跑了。","而这时，鸡哥也带人过来了，他带的基本就是他们班的，也有几个别的班的，他们手里也拿着家伙，旁边那个嘴贱的胖子我还记得，待会我就打得让他后悔那天说的话。他们大概有二十多人，显然他也是怕我们才带这么多人，他们人数占了优势，他就觉得胜券在握，很嚣张的把木棒放在肩膀上走过来，然后看了旁边的小弟，嘲笑着说，呵……小胖，我还以为他们不敢来呢。林冲没有废话，直接就说，我对你说过，如果你那天敢打我，我一定会让你加倍奉还。","鸡哥笑的很狂野，说对不起哦……我忘记了。我打了你又怎么样？兄弟们，你们听到没有，他说要加倍奉还给我，我还是第一次听到这么好笑的笑话。哈哈……旁边的小弟就也跟着笑了起来。","啊力就说，他妈的你再笑一个试试，敢打我兄弟，你活腻了啊。我拿着棍子也指着他们说，笑个鸡巴啊。可他们还是不停地笑，我知道这是打群架的导火线。啊力直接上去用木棒打在鸡哥肩膀上，他直接痛的就倒下了，然后在那乱喊，其他人也马上冲了上去，虽然他们人多，但是林冲有了木棒更加威武了，一个人连放倒好几个，即使对方人多，可是我们这边气势高昂，我们这边有几个初一的被打了一棒，却马上站起来了，然后发疯一样挥舞。而我则瞄准那个胖子，首先打他的手，他也没有料到是我，结果手一痛棒子就掉了。我就用力的打他，他边喊痛边跑，我就追上去，一脚把他踹倒，我打的他要多爽有多爽。而鸡哥明显没有他好受，啊力也算是混过的，下手比我狠多了，拿着木棒就是狠狠地打鸡哥，又用脚踹他，问他，他妈的，你还敢不敢？鸡哥在地上翻滚来翻滚去，说放过我吧，我不敢了。","啊力就说，长记性了没有，他说长了，记住了，记住了。场面一片混乱，林冲也被人打中了几下，可是以他那体型根本没有什么大问题，反而更凶猛，更狂妄，妈的，还有谁，没有一个能打的吗？倒是我们这边有几个初一的被人围着打，打的也是叫喊着厉害，林冲就去帮他们。而强子则是用棒子挡住，然后用脚踹了出去。我一时专注着看着这激烈的场面，却疏忽了胖子，他突然抢过我的棒子，然后往我手臂打了一棒，当时给我麻了一阵，真痛。我慢慢的转过来冷酷地看着他，这种眼神是从被我爸打那一刻就拥有了，看着他仿佛我就像一个冷血的狂魔，他手颤抖着握着木棒，说别过来。我渐渐靠近，他就用力乱打，我闪开了一下，这也算是林冲交给我的技巧，不要害怕敌人的进攻，用眼睛看清楚敌人攻击的方向，然后躲避他。","可是还是不小被他打中了，我用手挡了一下，当时痛的我直接往后退了几步。那胖子就变得嚣张起来，说刚才你不是挺牛的吗？来啊，怕你啊。他这种表情就是欠揍，刚才还求饶的，现在就敢这么嚣张。我也不管那么多，直接冲上去，突然一个林冲交给我的扫荡腿把他放倒了，我立马铺上去压着他，然后抢过木棒丢在一旁，用手揍他，他就用手抓着我，我就用力摆脱他，话说他身上的肉也不是白吃的，力气也挺大的。我知道这样下去肯定不行，就站起来用脚踹他，胖子的动作很慢，这是最好的攻击。后来鸡哥就求饶了，叫他们别打了，他们边的也被打的很惨，鼻青脸肿的，我们这边几个初一的也伤的厉害，可是并没有害怕，林冲和强子也受了点伤，而我被胖子打了那几下也挺痛的，我又踹了他几脚就过去。鸡哥就说，哥，哥，我不敢了。啊力就喊着，冲哥，这个人你说怎么办吧，小小年级就学别人打架，不给他教训是不行的了。妈的，敢打冲哥，也不去打听一下我五中的啊力，然后抓着他头发狠狠地撞了下地板。","鸡哥一听是五中的人也害怕了，嘴里说着我不敢了，不敢了。林冲上去踩着他的手指，说我说过让你加倍奉还的。你们几个一起打他。他指着对面几个初一的人说。那几个人犹豫了一下，林冲就说，这只给你们一次机会，我不是问你们，而是命令你们，不然后果自负。然后他们就过来用脚踢鸡哥，疼的鸡哥又是一阵杀猪般的喊着放过我吧。林冲说不够大力，用力点。那几个就加大力气踢了。打的差不多了，林冲就过去拍拍他的脸，他一副害怕的样子，林冲说，你要是还敢来，老子也陪你。不过下次你可没有这次那么幸运了。鸡哥赶紧说，哥，哥，我不敢了，不敢了，真的不敢，放过我吧。林冲可能气也消得差不多了，就问我要怎么样，我走过去也没给他面子，直接就往地上吐了口水，呸，他妈的，不要让老子看到你以后还是这个发型，见到一次我打一次。随后他们边的几个就扶着他走了，我和林冲他们就站在那里笑，林冲问我有没有事？我说，还可以，就是被那胖子打了几下，不过后面我也打的他求饶了。林冲说，行啊，几天不见，厉害多了，不像我认识那个小白脸了。我说，还不是因为这几天和冲哥一起跑步，又用了你教的几招。然后我们就一起哈哈大笑起来，这种兄弟情真是一辈子都难得。啊力就用手搭在林冲肩膀，对着他的小弟说，看到冲哥刚才的表现没有，一个打几个都没有问题。然后那一帮小弟就很佩服的称赞林冲，林冲就说，别废话了。今天的兄弟们，老子记住了，走，去喝酒去。","我们就一起走出外面搭车的地方一起喝酒。大家喝的很开心，这架打的痛快。我喝了几杯，就小声跟他说，冲哥，这么晚了我先回去了，改天再陪你。他也明白我的为难，就说行，要不我送你一下。我说，不用了，兄弟们喝好啊，有事先走了。我进去店里清洗了一下酒味，又买了口香糖就回家了。"],"chars":3038},{"no":"31","title":"风平浪静的日子","text":["回到家，吃完饭后我偷偷拿着药酒进了房间，这要是被我爸妈知道那肯定又得多挨一顿揍。说真的那胖子也下手挺狠的，我用了碰了碰受伤的地方，立刻斯的叫了一下。涂完药酒后，我用一只手枕着头躺在床上，久久不能平静。我的脑海中一直在浮现打架的场景，想着今天鸡哥的嘴脸，想着这场声势浩大的群架。说实话还好是林冲顶在前面，不然要是几个人打我一个，我肯定是被打得跟猪头一样。不过想起自己的今天的表现，心里算是证明了一次自己，也出了一口狠狠的恶气。接下来的日子，应该是会风平浪静吧。","不知为何，在家的日子总是过的很快 ，而且无聊，周日下午又到了回校的日子。 我简单收拾了一下便回到了学校，此时看到林冲也来了，便说，冲哥，可以啊，今天那么早来，不会是来学习吧？不会吧，不会吧。林冲猛的震惊了一下，说好小子，这你都知道。我说，冲哥，我就随口一说，这都能中。看你也不像爱学习的人啊。","林冲笑了笑，说学生来学校不读书干什么。后来我又从他口中得知，其实他的成绩也不算太差，只不过偏科，他只对一些历史，语文的感兴趣，对于像什么英语和生物都是抱着学来又没用的心态。他说，他从小对这历史的东西感兴趣，能从前人的身上得到很多经验教训，帮助自己做出更好的选择。我说，那数学也很有用啊，以后你搬砖画图什么的也要计算，怎么不学啊？林冲无奈的苦笑道，兄弟，你这是为难啊，数学这东西就跟天书一样，我是真的看不懂。","后来，我们边聊边走去教室。林冲虽然整体成绩并不好，但是却依然有自己的知识追求，知道自己需要什么知识，而这些知识于他而言都是有用的东西。而我呢，我又有什么对于我有用的知识呢，虽然我成绩还可以，但是这些知识在我的生活中用处并不大，我内心苦笑了一下，不去想，走进了教室。","此时，林月和楚楚已经在座位上开始看书了。她们的座山还放着作业本，我一想，糟了，忘记写作业了。赶紧一副死不要脸的求着林月说，班长大人，能不能借你的作业我抄一下，我忘记了。她哼了一声，鄙视地说道，不借，谁叫你不写了。我还没开口，楚楚先说，打住，我也不借。我的心一下就碎了，怎么关键时刻，你们谁都见死不救啊，我知道抄作业没戏，便无奈地说道，那要写什么作业好歹可以说一下吧。林月见我还挺有志气，懂得自己写，便给我指出了要写的作业。我随即看了几眼，其实作业内容并不多，毕竟刚开始正式上课不久，然后看了一下题目，感觉也很简答，便快速的写完了。","这时，林月和楚楚便一眼惊讶的看着我，楚楚说，明峰，你这就写完了。我说，是啊，不是很简单吗。她匪夷所思的看着我，说，哪里简单，我写了比你多半个钟才搞定。林月也附和说，是啊，我也差不多，感觉还是挺难的。楚楚不相信的抢了我的作业本过去，看了一下，佩服地说道，明峰，你真是数学小王子啊，这题我想了很久才解决，你这么快就想出来了。唉，人与人的差距。","说实话，其实我也不知道为什么一看到就马上想出来，也许这就是人们所说的天赋，可是我觉得这并没有什么值得钦佩的地方，无非就是比别人学的轻松而已，无非就只是一个成绩的东西，一个在初中时的我眼里，看起来虚无缥缈的东西。","————————","后面的日子，一切都很平静，我和林月，楚楚三个人每天都在一起聊天，学习。","直到中考结束那天，我的内心一下就崩塌了。林月把我叫到一个楼下，说本来想在中考前告诉我的，可是怕影响我的成绩，便考虑到现在才说。","她说，明峰，我要走了。","我内心一下紧张了，说，月月，你要去哪，难道留在这里不可以吗？","她说，不可以，已经没机会了，我爸想送我去怡州高中。","我说，你难道不想留在这里吗？","她低着头，轻声说嗯。","此刻，我感觉身体好累，我好想用尽全力留她下来，可是嘴里却说不出来一句话。我也没能力去怡州高中，也没能力带去玩，也没能力给她买喜欢的礼物，也没能力给她一个美好的未来，我讨厌这里无能的自己。她转身离开，我望着她离去的背影，泪不自觉地留在了心里。只有在放弃的时候我才会哭泣。","林月，如果有机会，我很想再见你。","————","后来，我在QQ上曾试图和林月聊，可是她却再也不像以前一样了，而是告诉我叫我以后别发消息给她了。她说，谢谢你曾经喜欢我，明峰。","我知道她内心很痛苦，她比我更现实，明白我们以后可能永远不会再见，而我却依然执迷不悟。直到后来，林月把我从QQ删了，而我那一刻却想离开这个世界，她把我从她世界抹掉的那一刻，也将她从我的世界留了下来。","后来的生活，没有了联络，我都是听别人说，再后来，我一气之下把楚楚也删了，就这样林月和楚楚像是消失在了我的世界，而我却永远记得和她们一起的日子。","再后来，我依然会经常想起林月，即便无法再相遇，也没有了她的消息。不知道她现在如何，是否为人妻，是否还早已放下了我。","她的青春，后来，没有我，而我再也回不到和她一起的青春。","没有物质和能力的喜欢，就像一盘散沙。","（作者注：2020年10月10日，想起了2014年自己写的小说，无意中输入了一个想起的密码，没想到竟然对了。看着曾经写过的小说，没有结局，于是便补了一个，希望给喜欢的读者一个结局 。文章纯属虚构，大家要好好学习，别学明峰打架，哈哈）"],"chars":2048}],"chars":92688};
+const CH = BOOK.chapters;
+const TOTAL = CH.length;
+
+/* ===== 存储 ===== */
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const K = { theme:'mbc.theme', size:'mbc.size', font:'mbc.font', width:'mbc.width', pos:'mbc.pos', read:'mbc.read' };
+
+/* ===== DOM ===== */
+const $ = s => document.querySelector(s);
+const views = { home:$('#view-home'), toc:$('#view-toc'), read:$('#view-read'), about:$('#view-about') };
+const readBar = $('#readBar');
+const fmt = n => n >= 10000 ? (n/10000).toFixed(1).replace(/\.0$/,'') + ' 万' : String(n);
+
+/* ===== 主题、字体与字号 ===== */
+const SIZE_MIN = 14, SIZE_MAX = 36;
+const FONT_MAP = { serif:'var(--serif)', sans:'var(--sans)', kai:'var(--kai)' };
+let theme = store.get(K.theme, 'paper');
+let size = Number(store.get(K.size, 18)) || 18;
+let font = store.get(K.font, 'serif');
+let chars = Number(store.get(K.width, 29)) || 29;
+
+function applyTheme(t){
+  theme = t;
+  document.documentElement.setAttribute('data-theme', t);
+  document.querySelectorAll('[data-theme-btn]').forEach(b => b.classList.toggle('is-on', b.dataset.themeBtn === t));
+  store.set(K.theme, t);
+}
+function applyFont(f){
+  if (!FONT_MAP[f]) f = 'serif';
+  font = f;
+  document.documentElement.style.setProperty('--read-family', FONT_MAP[f]);
+  document.querySelectorAll('[data-font]').forEach(b => b.classList.toggle('is-on', b.dataset.font === f));
+  store.set(K.font, f);
+}
+function applySize(n){
+  n = Math.round(Number(n));
+  if (!isFinite(n) || n <= 0) n = 18;
+  size = Math.min(SIZE_MAX, Math.max(SIZE_MIN, n));
+  document.documentElement.style.setProperty('--read-size', size + 'px');
+  const input = $('#fsInput');
+  if (input && document.activeElement !== input) input.value = size;
+  store.set(K.size, size);
+}
+function applyWidth(n){
+  n = Math.round(Number(n));
+  if (!isFinite(n) || n < 20) n = 29;
+  chars = Math.min(60, Math.max(20, n));
+  document.documentElement.style.setProperty('--read-chars', chars);
+  document.querySelectorAll('[data-width]').forEach(b => b.classList.toggle('is-on', Number(b.dataset.width) === chars));
+  store.set(K.width, chars);
+}
+
+/* ===== 渲染：首页 ===== */
+function renderHome(){
+  const last = store.get(K.pos, null);
+  const readSet = new Set(store.get(K.read, []));
+
+  $('#heroMeta').innerHTML =
+    '<span>' + TOTAL + ' 篇</span>' +
+    '<span>约 ' + fmt(BOOK.chars) + ' 字</span>' +
+    '<span>已完结</span>';
+
+  if (last && CH[last.i] && last.i > 0){
+    const c = CH[last.i];
+    const btn = $('#startBtn');
+    btn.textContent = '继续阅读';
+    btn.setAttribute('href', '#/read/' + last.i);
+    const pct = Math.round((last.pct || 0) * 100);
+    $('#resume').hidden = false;
+    $('#resume').innerHTML = '<span>上次读到</span><b>' + (c.no === '序' ? '序' : '第 ' + c.no + ' 章') + ' ' + esc(c.title) + '</b><span>· ' + pct + '%</span>';
+  } else {
+    $('#startBtn').textContent = '开始阅读';
+    $('#startBtn').setAttribute('href', '#/read/1');
+    $('#resume').hidden = true;
+  }
+
+  const preview = CH.slice(0, 12);
+  $('#homeToc').innerHTML = preview.map(c => itemHTML(c, CH.indexOf(c), readSet, last)).join('');
+  $('#allCount').textContent = '查看全部 ' + TOTAL + ' 篇 →';
+}
+
+function itemHTML(c, i, readSet, last){
+  const cls = ['toc-item'];
+  if (readSet.has(i)) cls.push('is-read');
+  if (last && last.i === i) cls.push('is-now');
+  const no = c.no === '序' ? '序' : '第 ' + c.no + ' 章';
+  return '<a class="' + cls.join(' ') + '" href="#/read/' + i + '">' +
+    '<span class="toc-no">' + no + '</span>' +
+    '<span class="toc-name">' + esc(c.title) + '</span>' +
+    '<span class="toc-chars">' + fmt(c.chars) + ' 字</span>' +
+  '</a>';
+}
+
+/* ===== 渲染：目录 ===== */
+function renderToc(){
+  $('#tocSub').textContent = '共 ' + TOTAL + ' 篇 · 约 ' + fmt(BOOK.chars) + ' 字 · 全文完';
+  const last = store.get(K.pos, null);
+  const readSet = new Set(store.get(K.read, []));
+  $('#tocList').innerHTML = CH.map((c, i) => itemHTML(c, i, readSet, last)).join('');
+  $('#tocList').dataset.ready = '1';
+}
+
+function filterToc(q){
+  q = q.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('#tocList .toc-item').forEach(el => {
+    const hit = !q || el.textContent.toLowerCase().includes(q);
+    el.hidden = !hit;
+    if (hit) shown++;
+  });
+  $('#tocEmpty').hidden = shown > 0;
+}
+
+/* ===== 渲染：阅读 ===== */
+let cur = 1;
+
+function esc(s){
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+function renderRead(i, restorePct){
+  if (!CH[i]) i = 1;
+  cur = i;
+  const c = CH[i];
+
+  $('#chNo').textContent = c.no === '序' ? '序' : '第 ' + c.no + ' 章';
+  $('#chTitle').textContent = c.title;
+  document.title = c.title + ' · ' + BOOK.title;
+
+  $('#prose').innerHTML = c.text.map((t, k) => {
+    const m = t.match(/^「(.{1,8})」$/);
+    if (m) return '<h3>' + esc(m[1]) + '</h3>';
+    return '<p' + (k === 0 ? ' class="lead"' : '') + '>' + esc(t) + '</p>';
+  }).join('');
+
+  const prev = i > 0 ? CH[i-1] : null;
+  const next = i < TOTAL - 1 ? CH[i+1] : null;
+  const titleOf = x => (x.no === '序' ? '序 · ' : '') + x.title;
+  $('#readerNav').innerHTML =
+    (prev
+      ? '<a class="rnav prev" href="#/read/' + (i-1) + '"><span class="rnav-k">上一章</span><span class="rnav-t">' + esc(titleOf(prev)) + '</span></a>'
+      : '<span class="rnav prev is-off"><span class="rnav-k">上一章</span><span class="rnav-t">已经是开头了</span></span>') +
+    '<a class="rnav toc" href="#/toc"><span class="rnav-k">目录</span></a>' +
+    (next
+      ? '<a class="rnav next" href="#/read/' + (i+1) + '"><span class="rnav-k">下一章</span><span class="rnav-t">' + esc(titleOf(next)) + '</span></a>'
+      : '<span class="rnav next is-off"><span class="rnav-k">下一章</span><span class="rnav-t">全文完</span></span>');
+
+  const readSet = new Set(store.get(K.read, []));
+  readSet.add(i);
+  store.set(K.read, Array.from(readSet).sort((a,b)=>a-b));
+
+  if (typeof restorePct === 'number' && restorePct > 0){
+    requestAnimationFrame(() => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      window.scrollTo(0, max * restorePct);
+    });
+  } else {
+    window.scrollTo(0, 0);
+  }
+  updateBar();
+}
+
+/* ===== 进度 ===== */
+let saveTimer = null;
+function updateBar(){
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = max > 20 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+  readBar.style.width = (views.read.hidden ? 0 : pct * 100) + '%';
+  if (!views.read.hidden){
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => store.set(K.pos, { i: cur, pct: pct, t: Date.now() }), 300);
+  }
+}
+
+/* ===== 路由 ===== */
+function show(name){
+  Object.keys(views).forEach(k => { views[k].hidden = k !== name; });
+  if (name !== 'read') readBar.style.width = '0';
+}
+
+function route(){
+  const h = (location.hash || '#/').replace(/^#/, '');
+  const mr = h.match(/^\/read\/(\d+)/);
+  let navKey = '';
+  if (mr){
+    const i = parseInt(mr[1], 10);
+    const last = store.get(K.pos, null);
+    const same = last && last.i === i;
+    renderRead(i, same ? last.pct : 0);
+    show('read');
+  } else if (h.indexOf('/toc') === 0){
+    renderToc();
+    show('toc');
+    window.scrollTo(0, 0);
+    navKey = 'toc';
+  } else if (h.indexOf('/about') === 0){
+    show('about');
+    window.scrollTo(0, 0);
+    navKey = 'about';
+  } else {
+    renderHome();
+    show('home');
+    window.scrollTo(0, 0);
+    navKey = 'home';
+  }
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('is-on', a.dataset.nav === navKey));
+  if (h.indexOf('/read') !== 0) document.title = BOOK.title;
+  const sp = document.getElementById('settings');
+  if (sp && !sp.hidden) togglePanel(false);
+}
+
+/* ===== 事件 ===== */
+window.addEventListener('hashchange', route);
+window.addEventListener('scroll', updateBar, { passive:true });
+window.addEventListener('resize', updateBar);
+
+/* 阅读设置面板 */
+const setBtn = $('#setBtn'), setPanel = $('#settings');
+function togglePanel(open){
+  const willOpen = typeof open === 'boolean' ? open : setPanel.hidden;
+  setPanel.hidden = !willOpen;
+  setBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+  setBtn.classList.toggle('is-on', willOpen);
+}
+setBtn.addEventListener('click', e => { e.stopPropagation(); togglePanel(); });
+document.addEventListener('click', e => {
+  if (setPanel.hidden) return;
+  if (!setPanel.contains(e.target)) togglePanel(false);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !setPanel.hidden) togglePanel(false);
+});
+
+$('#fsDown').addEventListener('click', () => applySize(size - 1));
+$('#fsUp').addEventListener('click', () => applySize(size + 1));
+$('#fsInput').addEventListener('input', e => {
+  const v = e.target.value;
+  if (v === '') return;
+  const n = Number(v);
+  if (!isFinite(n) || n <= 0) return;
+  size = Math.min(SIZE_MAX, Math.max(SIZE_MIN, Math.round(n)));
+  document.documentElement.style.setProperty('--read-size', size + 'px');
+  store.set(K.size, size);
+});
+$('#fsInput').addEventListener('change', e => applySize(e.target.value));
+$('#fsInput').addEventListener('blur', e => { e.target.value = size; });
+$('#setReset').addEventListener('click', () => { applySize(18); applyFont('serif'); applyWidth(29); applyTheme('paper'); });
+
+document.querySelectorAll('[data-width]').forEach(b => {
+  b.addEventListener('click', () => applyWidth(b.dataset.width));
+});
+
+document.querySelectorAll('[data-font]').forEach(b => {
+  b.addEventListener('click', () => applyFont(b.dataset.font));
+});
+document.querySelectorAll('[data-theme-btn]').forEach(b => {
+  b.addEventListener('click', () => applyTheme(b.dataset.themeBtn));
+});
+$('#tocSearch').addEventListener('input', e => filterToc(e.target.value));
+
+document.addEventListener('keydown', e => {
+  if (views.read.hidden) return;
+  if (e.target && e.target.matches && e.target.matches('input, textarea')) return;
+  if (e.key === 'ArrowLeft' && cur > 0) location.hash = '#/read/' + (cur - 1);
+  else if (e.key === 'ArrowRight' && cur < TOTAL - 1) location.hash = '#/read/' + (cur + 1);
+  else if (e.key === 'Escape') location.hash = '#/toc';
+});
+
+/* ===== 关于页 ===== */
+function initAbout(){
+  const facts = [
+    ['作者', BOOK.author],
+    ['首发', '17K · 2014'],
+    ['篇幅', TOTAL + ' 篇 / 约 ' + fmt(BOOK.chars) + ' 字'],
+    ['状态', '已完结'],
+  ];
+  $('#facts').innerHTML = facts.map(f => '<div class="fact"><dt>' + f[0] + '</dt><dd>' + f[1] + '</dd></div>').join('');
+}
+
+/* ===== 启动 ===== */
+applyTheme(theme);
+applyFont(font);
+applyWidth(chars);
+applySize(size);
+initAbout();
+route();
+</script>
+</body>
+</html>
